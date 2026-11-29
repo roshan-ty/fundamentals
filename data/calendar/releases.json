@@ -1,18 +1,6 @@
 {
-  "updated": "2026-11-28T21:03:24+00:00",
+  "updated": "2026-11-29T03:35:48+00:00",
   "releases": [
-    {
-      "country": "USD",
-      "dataPointId": "us_claims",
-      "dataPoint": "Unemployment Claims (Weekly)",
-      "weight": 0.5,
-      "direction": "lower_is_bullish",
-      "period": "2026-11-05T18:30+00:00",
-      "title": "Initial Jobless Claims OCT/31",
-      "actual": "189K",
-      "previous": "194K",
-      "forecast": "195.0K"
-    },
     {
       "country": "USD",
       "dataPointId": "us_cpi",
@@ -72,6 +60,18 @@
       "actual": "4.1%",
       "previous": "4.2%",
       "forecast": "4.2%"
+    },
+    {
+      "country": "USD",
+      "dataPointId": "us_claims",
+      "dataPoint": "Unemployment Claims (Weekly)",
+      "weight": 0.5,
+      "direction": "lower_is_bullish",
+      "period": "2026-11-05T18:30+00:00",
+      "title": "Initial Jobless Claims OCT/31",
+      "actual": "189K",
+      "previous": "194K",
+      "forecast": "195.0K"
     },
     {
       "country": "USD",
