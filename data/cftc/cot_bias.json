@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-02T18:10:54+00:00",
+    "updated": "2026-12-03T15:55:21+00:00",
     "note": "COT positioning tilt (secondary bias input)"
   },
   "instruments": {
@@ -214,48 +214,6 @@
         "short": 45358.0
       }
     },
-    "COPPER": {
-      "sym": "COPPER",
-      "market": "COPPER- #1",
-      "latest_week": "2026-11-24",
-      "tilt": {
-        "tilt": -1,
-        "net": 9607.0,
-        "delta": -8170.0,
-        "noncomm_long": 66808.0,
-        "noncomm_short": 57201.0,
-        "change_long": -9659.0,
-        "change_short": -1489.0,
-        "week": "2026-11-24",
-        "note": "non-commercial net exposure shrank"
-      },
-      "positions": {
-        "report_date": "2026-11-24",
-        "long": 66808.0,
-        "short": 57201.0
-      }
-    },
-    "XAGUSD": {
-      "sym": "XAGUSD",
-      "market": "SILVER",
-      "latest_week": "2026-11-24",
-      "tilt": {
-        "tilt": -1,
-        "net": 13022.0,
-        "delta": -5269.0,
-        "noncomm_long": 32508.0,
-        "noncomm_short": 19486.0,
-        "change_long": -415.0,
-        "change_short": 2009.0,
-        "week": "2026-11-24",
-        "note": "non-commercial net exposure shrank"
-      },
-      "positions": {
-        "report_date": "2026-11-24",
-        "long": 32508.0,
-        "short": 19486.0
-      }
-    },
     "OIL": {
       "sym": "OIL",
       "market": "CRUDE OIL, LIGHT SWEET-WTI",
@@ -338,6 +296,48 @@
         "report_date": "2026-11-24",
         "long": 31686.0,
         "short": 25836.0
+      }
+    },
+    "XAGUSD": {
+      "sym": "XAGUSD",
+      "market": "SILVER",
+      "latest_week": "2026-11-24",
+      "tilt": {
+        "tilt": -1,
+        "net": 15839.0,
+        "delta": -2452.0,
+        "noncomm_long": 35059.0,
+        "noncomm_short": 19220.0,
+        "change_long": -936.0,
+        "change_short": 1516.0,
+        "week": "2026-11-24",
+        "note": "non-commercial net exposure shrank"
+      },
+      "positions": {
+        "report_date": "2026-11-24",
+        "long": 35059.0,
+        "short": 19220.0
+      }
+    },
+    "COPPER": {
+      "sym": "COPPER",
+      "market": "COPPER- #1",
+      "latest_week": "2026-11-24",
+      "tilt": {
+        "tilt": -1,
+        "net": 10223.0,
+        "delta": -7554.0,
+        "noncomm_long": 67487.0,
+        "noncomm_short": 57264.0,
+        "change_long": -4559.0,
+        "change_short": 3230.0,
+        "week": "2026-11-24",
+        "note": "non-commercial net exposure shrank"
+      },
+      "positions": {
+        "report_date": "2026-11-24",
+        "long": 67487.0,
+        "short": 57264.0
       }
     },
     "CNY": {
