@@ -2244,7 +2244,7 @@
     "country": "USD",
     "date_utc": "2026-09-01T00:00:00+00:00",
     "impact": "High",
-    "actual": "60.0",
+    "actual": "3.0",
     "previous": "",
     "source_series": "PAYEMS",
     "period": "2026-09-01"
@@ -2444,7 +2444,7 @@
     "country": "USD",
     "date_utc": "2026-10-01T00:00:00+00:00",
     "impact": "High",
-    "actual": "165.0",
+    "actual": "144.0",
     "previous": "",
     "source_series": "PAYEMS",
     "period": "2026-10-01"
@@ -2558,6 +2558,26 @@
     "previous": "195000.0",
     "source_series": "ICSA",
     "period": "2026-10-31"
+  },
+  {
+    "title": "Non-Farm Employment Change",
+    "country": "USD",
+    "date_utc": "2026-11-01T00:00:00+00:00",
+    "impact": "High",
+    "actual": "-6.0",
+    "previous": "",
+    "source_series": "PAYEMS",
+    "period": "2026-11-01"
+  },
+  {
+    "title": "Unemployment Rate",
+    "country": "USD",
+    "date_utc": "2026-11-01T00:00:00+00:00",
+    "impact": "High",
+    "actual": "4.0",
+    "previous": "4.1",
+    "source_series": "UNRATE",
+    "period": "2026-11-01"
   },
   {
     "title": "Initial Jobless Claims",
