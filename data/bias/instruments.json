@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-05T21:24:19+00:00",
+    "updated": "2026-12-07T04:05:46+00:00",
     "method": "verdict v3"
   },
   "instruments": {
@@ -39,14 +39,14 @@
     },
     "XPDUSD": {
       "verdict": "Very Bearish",
-      "halo": "signal -2",
+      "halo": "signal -4",
       "notes": [
-        "institutional flow leans supportive",
+        "institutional flow leans adverse",
         "real-yield rising (headwind)",
         "2Y yield rising (headwind)",
         "USD strong — inverse headwind"
       ],
-      "cot_tilt": 1.0
+      "cot_tilt": -1.0
     },
     "OIL": {
       "verdict": "Bearish",
