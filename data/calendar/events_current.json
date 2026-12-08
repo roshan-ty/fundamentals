@@ -46884,7 +46884,7 @@
   {
     "title": "Lloyds HPI m/m",
     "country": "GBP",
-    "date_utc": "2026-12-07T07:00+00:00",
+    "date_utc": "2026-12-07T07:04+00:00",
     "impact": "Low",
     "forecast": "0.2%",
     "previous": "-0.6%",
@@ -46954,17 +46954,6 @@
     "impact": "Low",
     "forecast": "0.4%",
     "previous": "0.4%",
-    "actual": "",
-    "revision": "",
-    "source": "ff-feed"
-  },
-  {
-    "title": "MPC Member Breeden Speaks",
-    "country": "GBP",
-    "date_utc": "2026-12-07T10:30+00:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": "",
     "actual": "",
     "revision": "",
     "source": "ff-feed"
@@ -47421,6 +47410,17 @@
     "source": "ff-feed"
   },
   {
+    "title": "MPC Member Breeden Speaks",
+    "country": "GBP",
+    "date_utc": "2026-12-09T10:00+00:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": "",
+    "actual": "",
+    "revision": "",
+    "source": "ff-feed"
+  },
+  {
     "title": "BOC Rate Statement",
     "country": "CAD",
     "date_utc": "2026-12-09T14:45+00:00",
@@ -47744,7 +47744,7 @@
     "country": "USD",
     "date_utc": "2026-12-10T19:00+00:00",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "-264.7B",
     "previous": "-404.1B",
     "actual": "",
     "revision": "",
@@ -47757,6 +47757,17 @@
     "impact": "Low",
     "forecast": "",
     "previous": "54.9",
+    "actual": "",
+    "revision": "",
+    "source": "ff-feed"
+  },
+  {
+    "title": "Mid-Year Economic and Fiscal Outlook",
+    "country": "AUD",
+    "date_utc": "2026-12-11T00:03+00:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": "",
     "actual": "",
     "revision": "",
     "source": "ff-feed"

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T04:05:46+00:00",
+  "updated": "2026-12-08T03:03:08+00:00",
   "releases": [
     {
       "country": "USD",
@@ -907,10 +907,10 @@
       "dataPoint": "2-Year Treasury Yield (21-day trend)",
       "weight": 1.0,
       "direction": "higher_is_bullish",
-      "period": "2026-12-03T00:00:00+00:00",
+      "period": "2026-12-04T00:00:00+00:00",
       "title": "2-Year Treasury Yield",
-      "actual": "4.86",
-      "previous": "4.71",
+      "actual": "4.79",
+      "previous": "4.72",
       "forecast": ""
     }
   ]
