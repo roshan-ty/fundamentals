@@ -1024,7 +1024,7 @@
     "country": "USD",
     "date_utc": "2026-04-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "-52883.0",
+    "actual": "-56224.0",
     "previous": "-53657.0",
     "source_series": "BOPGSTB",
     "period": "2026-04-01"
@@ -1244,8 +1244,8 @@
     "country": "USD",
     "date_utc": "2026-05-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "-75752.0",
-    "previous": "-52883.0",
+    "actual": "-75817.0",
+    "previous": "-56224.0",
     "source_series": "BOPGSTB",
     "period": "2026-05-01"
   },
@@ -1464,8 +1464,8 @@
     "country": "USD",
     "date_utc": "2026-06-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "-71182.0",
-    "previous": "-75752.0",
+    "actual": "-71905.0",
+    "previous": "-75817.0",
     "source_series": "BOPGSTB",
     "period": "2026-06-01"
   },
@@ -1684,8 +1684,8 @@
     "country": "USD",
     "date_utc": "2026-07-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "-92826.0",
-    "previous": "-71182.0",
+    "actual": "-88827.0",
+    "previous": "-71905.0",
     "source_series": "BOPGSTB",
     "period": "2026-07-01"
   },
@@ -1914,8 +1914,8 @@
     "country": "USD",
     "date_utc": "2026-08-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "-105737.0",
-    "previous": "-92826.0",
+    "actual": "-105341.0",
+    "previous": "-88827.0",
     "source_series": "BOPGSTB",
     "period": "2026-08-01"
   },
@@ -2114,8 +2114,8 @@
     "country": "USD",
     "date_utc": "2026-09-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "-105047.0",
-    "previous": "-105737.0",
+    "actual": "-104535.0",
+    "previous": "-105341.0",
     "source_series": "BOPGSTB",
     "period": "2026-09-01"
   },
@@ -2307,6 +2307,16 @@
     "actual": "1297.0",
     "previous": "1398.0",
     "source_series": "PERMIT",
+    "period": "2026-10-01"
+  },
+  {
+    "title": "Trade Balance",
+    "country": "USD",
+    "date_utc": "2026-10-01T00:00:00+00:00",
+    "impact": "Medium",
+    "actual": "-120267.0",
+    "previous": "-104535.0",
+    "source_series": "BOPGSTB",
     "period": "2026-10-01"
   },
   {
