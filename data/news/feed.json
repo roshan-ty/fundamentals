@@ -1,5 +1,545 @@
 [
   {
+    "headline": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
+    "snippet": "Southwest is planning a 70,000-square-foot airport lounge in Denver, which would be the biggest in the Americas.",
+    "url": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
+    "source": "markets",
+    "published": "2026-12-09T15:11",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "November home sales plunge nearly 15%, even as prices finally fall",
+    "snippet": "Existing home sales dropped sharply in November, as mortgage rates remained elevated and supply stayed lower. Prices, however, finally started to drop.",
+    "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
+    "source": "markets",
+    "published": "2026-12-09T15:02",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "US Wholesale inventories 1.0% vs 0.9% estimate. Sales 1.1% vs 2.4% estimate",
+    "snippet": "<ul><li>Prior</li></ul> This article was written by Greg Michalowski at investinglive.com.",
+    "url": "https://investinglive.com/news/us-wholesale-inventories-1-0-vs-0-9-estimate-sales-1-1-vs-2-4-estimate/",
+    "source": "markets",
+    "published": "2026-12-09T15:00",
+    "tags": [],
+    "kind": "forex",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Saudi Kingdom Tower damaged, 13 wounded in latest Houthi attack on a Riyadh landmark - Reuters",
+    "snippet": "Saudi Kingdom Tower damaged, 13 wounded in latest Houthi attack on a Riyadh landmark Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T14:49",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Polymarket says funding commitments exceed target amid delay report",
+    "snippet": "Polymarket says secured capital and investor commitments exceed its financing target amid reported concerns over competition and political backlash.",
+    "url": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "markets",
+    "published": "2026-12-09T14:41",
+    "tags": [],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+    "snippet": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware.",
+    "url": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "markets",
+    "published": "2026-12-09T14:16",
+    "tags": [
+      "BTCUSD",
+      "ETHUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+    "snippet": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
+    "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+    "source": "markets",
+    "published": "2026-12-09T14:14",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+    "snippet": "It's Fed Day, and we need to talk about encryption standards.",
+    "url": "https://www.cnbc.com/investingclub/2026/12/09/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+    "source": "markets",
+    "published": "2026-12-09T13:49",
+    "tags": [
+      "USD",
+      "US500"
+    ],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "UK-Iranian national in court charged with spying on UK Foreign Office staff - Reuters",
+    "snippet": "UK-Iranian national in court charged with spying on UK Foreign Office staff Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHBtenV3UlNMczBPMGdTNkN5bHVEd2JtNzdVUS12dV9mc2JzNFo2Z0trSHEwLTJTcW4wZGFTc2FrWFlVVU5vTC1rNU5aTGFXaGRENGMtT0JYaG5PTW0yLUNXRThIckFsZFduMFpCNVJNUkJ6RFktc3k1RGE3Q2VSTTIzMWEwcFBoYm1rQS1pb1dENjJxcFYxcE5DbXdDdTE1V1BueS1n?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T13:46",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "EU to target magnets, inverters as first step to cut reliance on China - Reuters",
+    "snippet": "EU to target magnets, inverters as first step to cut reliance on China Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzZKem9tU19xdDEzSW03QWZQTWZhUG8xR09Xa0RPazlldHFCNWdfUmwwZ2M2dUdPWElWeXRteHE4bGN5RnJiWGYwM1lMNG9fSGxrV000RDdhVXBQOXBCelNhYnNqb0ZzQS12ZWJKWEZaTU9hQk5iODRxbzQ2NGRmZm9FUWViLS1JRzlPSnMteW41cllSQllxRU04aVZHaFhsX25UY2ZPN0loV2U1ZWNGbGRaNC1HSzdyTktjU2QwNm5EUQ?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T13:35",
+    "tags": [
+      "AUD",
+      "CNY"
+    ],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Iran opposition leader urges EU to tie Tehran relations to end of executions - Reuters",
+    "snippet": "Iran opposition leader urges EU to tie Tehran relations to end of executions Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcVpIMDBTRzJQSm53R3dyc0VMTGdQRlR6NmRYcGFSRVJKMUMwT3FMVk9HRHRGUy1IRFcybXdfcnZ2Nnh2ZEhHX05sVUZSMHFGNlg1RWU4QTlQMmZRQjZQQzU1XzdlellrdlBRVmZnbWw4cHJuWXRraFk2MTdkemhOc1phdkY4Qm5IQ0NVV2ZRQWpxMjFCckxqcHZjbnNaSWlqckRKdkt2RTVBY1dFdXc?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T13:32",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
+    "snippet": "The Decentralization Research Center’s 2027 backing comes as US and European regulators debate decentralization criteria.",
+    "url": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "markets",
+    "published": "2026-12-09T13:30",
+    "tags": [
+      "EUR",
+      "ETHUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Bitcoin’s race to PQAI: Will it upgrade in time?",
+    "snippet": "‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.",
+    "url": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "markets",
+    "published": "2026-12-09T13:30",
+    "tags": [
+      "BTCUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Oil little changed as US stock builds offset Hormuz shipping risks - Reuters",
+    "snippet": "Oil little changed as US stock builds offset Hormuz shipping risks Reuters",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T13:19",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist",
+    "snippet": "",
+    "url": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist",
+    "source": "markets",
+    "published": "2026-12-09T13:13",
+    "tags": [
+      "BTCUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Why this investment could be a 'safe harbor'",
+    "snippet": "Healthcare real estate is seeing a new wave of investment, as vacancies drop and demand rises.",
+    "url": "https://www.cnbc.com/2026/12/09/why-this-investment-could-be-a-safe-harbor.html",
+    "source": "markets",
+    "published": "2026-12-09T13:11",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Israel's Eisenkot seals coalition deal with Ultra-Orthodox party in major step toward ousting Netanyahu - Reuters",
+    "snippet": "Israel's Eisenkot seals coalition deal with Ultra-Orthodox party in major step toward ousting Netanyahu Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOemNEanFPTFZHUlhqNUV6MkNCemRhay1wcmpnZjVXMW9yX1lzT1RKUzIwbVpvMDhaRXVIWmpwZWd4OEo2alNMVkZUc2hrN2V2dXRrS2RNcERRQVBzajZhTmJjSVEyMld4UGtRZFNYc3ktT3ZTYUFReVlNeEtFWHJiOTNldTNjNWNvYWhqMzcyR0tRbzJWTnJ6dERSZnlwUlFFaUhrY3ZteGRmZnRIXzdnMG1OVm9TVDBabEdfYkpWMm1UdFptVm5F?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T13:05",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Live updates: Bitcoin challenges $50,000 ahead of Fed rate hike",
+    "snippet": "",
+    "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+    "source": "markets",
+    "published": "2026-12-09T13:02",
+    "tags": [
+      "USD",
+      "BTCUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+    "snippet": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
+    "url": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
+    "source": "markets",
+    "published": "2026-12-09T13:00",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "AI anxiety and housing costs push young US adults toward speculation",
+    "snippet": "Rising barriers to homeownership and AI-driven job uncertainty may be making speculative bets more appealing to young Americans.",
+    "url": "https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "markets",
+    "published": "2026-12-09T12:59",
+    "tags": [],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "The Economist asks if bitcoin is dead. Its record says otherwise",
+    "snippet": "",
+    "url": "https://www.coindesk.com/daybook-us/2026/12/09/the-economist-asks-if-bitcoin-is-dead-its-record-says-otherwise",
+    "source": "markets",
+    "published": "2026-12-09T12:25",
+    "tags": [
+      "BTCUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Polymarket's $1 billion raise stalls as Kalshi widens lead and regulatory risks mount",
+    "snippet": "",
+    "url": "https://www.coindesk.com/business/2026/12/09/polymarket-s-usd1-billion-raise-stalls-as-kalshi-widens-lead-and-regulatory-risks-mount",
+    "source": "markets",
+    "published": "2026-12-09T12:24",
+    "tags": [],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Options traders see historic earnings move for this Nvidia-linked giant",
+    "snippet": "Oracle options are implying an historically large move when it reports next week",
+    "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
+    "source": "markets",
+    "published": "2026-12-09T12:21",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Iran’s sanctions-busting oil trader is off death row and back in business in London - Reuters",
+    "snippet": "Iran’s sanctions-busting oil trader is off death row and back in business in London Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTNrWkN4d2RTYUs2N25UUUxsaTBIbUdBempzeTUzaEdtb0ZXdEc5LXI0bzRzN0ZfSXlHaTVJd2haWE56YXpzRldhall3VVkxRGp6M0NLTUdqN1p1Y0x6TW56RVNKdFQ0NmRWcE53dGIyd0RJaW14aWJ3dDJBbGxiSG91RnZ1RjZzNEdzQmQ4QkNOdGw5MEZtTEYtOW5pc1R6UWdTcERkNlVaOGRQbUdkYUdDVlh2TkU0VVM1OEZiRFM?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T12:04",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "The AI industry’s era of ‘tremendous self-policing’ is over",
+    "snippet": "In the 10 weeks since President Trump hosted a lunch for leaders in AI, the regulatory outlook for those in attendance has dramatically stiffened.",
+    "url": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
+    "source": "markets",
+    "published": "2026-12-09T12:00",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+    "snippet": "Mortgage rates moved higher again last week, but demand held steady. Refinance demand did rise week-to-week, but is still around a historically low level.",
+    "url": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
+    "source": "markets",
+    "published": "2026-12-09T12:00",
+    "tags": [
+      "USD"
+    ],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook",
+    "snippet": "",
+    "url": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook",
+    "source": "markets",
+    "published": "2026-12-09T11:54",
+    "tags": [
+      "USD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Beirut road closures widen as Hezbollah supporters keep up pressure - Reuters",
+    "snippet": "Beirut road closures widen as Hezbollah supporters keep up pressure Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU0cxV2loSEl0QnBDcE1kRm9sZVFycWZYUldDcXdtZGMyRWdhcENRUHdqV09zWUUxaV9BS2doZHgzU1UtS1hMUzBMY0dhNlpyVjNNbmdjamlIRktIckNiSV9tTXBvcHFMcHBtWHBHTjhsY01GS1ZXMzVVb1RmY0x1elltYjZwQUVvS0lWTXRmRDJWSEJXQTNTV20temJEeEdnbUoxZHNOcUR6SHNPSUUxMF9xejZBSXJUSFE?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T11:41",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Solana rebounds as quantum-resistant developments accelerate, but the Fed holds the key to further gains",
+    "snippet": "<p class=\"MsoNormal\" style=\"margin: 0 0 11px; font-family: Aptos, sans-serif; font-size: 15px;\">Solana, like many other major cryptocurrencies, has been slowly recovering losses since late Saturday as quantum computing fears eased amid broad short-covering and the acceleration in quantum-resistant p",
+    "url": "https://investinglive.com/cryptocurrency/solana-rebounds-as-quantum-resistant-developments-accelerate-but-the-fed-holds-the-key-to-further-gains/",
+    "source": "markets",
+    "published": "2026-12-09T11:39",
+    "tags": [
+      "USD",
+      "SOLUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Britain says Iran highly likely behind cyberattack on UK company - Reuters",
+    "snippet": "Britain says Iran highly likely behind cyberattack on UK company Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU29NeUlpaVpDb2JoS0k4Qmg4T21GYW1yWlI3VmV6dkZlRjRyUDhmZmVrZHkyMDE2MjRHU2EwNEFtcjZ4amRGbDVWbTlkeG1wdW9ubDhrWWxWOHZnb3JOZVU3cWRLTmJQTzlKSVlyaDFZWGEteDlOVjVHZm5lM3Vna0wtYnRCaUNLMzVNVmFhNzk4VHR5dGpmTkkxU21qOGNqMTRVMTc2NExrUmFCcUlLMmNOOUpNWEdF?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T11:38",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now - Reuters",
+    "snippet": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFlMGc3YU9oYmpsYWp4ZHdvYUs0QndqMFhBTGpxM0IxM1ZjYU1lRnF4ZDZUdnA3VWNYRU1BemE0dkx5UDBxMU1WdS1BZFF3SURqeThNVmNHSW03T1JCZmwtMFI1Ul9NYWkxY0NlVEZkQVpjX2J3OWtIbDY0YUpUUlZzVlc1OTlYU21KMXBWN1FZX1dWaUluUWpFdGd1UnlMamJZT1Y5dmJhODFlUzdoZ0xTRmljbFJP?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T11:31",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Bitcoin institutions unlikely to lead quantum-related coin freeze, says privacy expert",
+    "snippet": "",
+    "url": "https://www.coindesk.com/markets/2026/12/09/bitcoin-institutions-unlikely-to-lead-quantum-related-coin-freeze-says-privacy-expert",
+    "source": "markets",
+    "published": "2026-12-09T11:09",
+    "tags": [
+      "BTCUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Bitcoin’s realized price fell for a month before crash to $40.8K",
+    "snippet": "Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years.",
+    "url": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "markets",
+    "published": "2026-12-09T11:05",
+    "tags": [
+      "BTCUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Iraq's media regulator bans Grand Theft Auto VI, state media reports - Reuters",
+    "snippet": "Iraq's media regulator bans Grand Theft Auto VI, state media reports Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGt6TTlmcjdxV19seEUyNkc1cWdaY0lWOVI1SFExbFphV21uTWUxazZCeGFrc3kxbVNyYUx4cjJLT2xsWmlUY0RsQnpaajY5SEowSzZlREdYWDd4M0NEd2swMGJrRklfZkN3V04xdE9PMXlFS3c3cFBhdExHSm94QVdhdWhFU3drQzVra2doeWlHNG1ZWXoza0ZDbmM2WjhEbmM4SHRuTkczcEczbFdzTnNIVW1POGE5YWFtZg?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T10:54",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
+    "snippet": "Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days.",
+    "url": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "markets",
+    "published": "2026-12-09T10:51",
+    "tags": [
+      "US500",
+      "US30"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Bitcoin 'implied volatility' cools after a panic spike to 170%",
+    "snippet": "",
+    "url": "https://www.coindesk.com/markets/2026/12/09/bitcoin-implied-volatility-retreats-from-a-panic-spike-to-170",
+    "source": "markets",
+    "published": "2026-12-09T10:21",
+    "tags": [
+      "BTCUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Fed is about to make a big mistake, experts say. Bitcoin tops $48,000",
+    "snippet": "",
+    "url": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
+    "source": "markets",
+    "published": "2026-12-09T10:19",
+    "tags": [
+      "USD",
+      "BTCUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
+    "snippet": "Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain for eligible investors overseas.",
+    "url": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "markets",
+    "published": "2026-12-09T10:01",
+    "tags": [
+      "GBP"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "US House tees up Wednesday vote to extend government funding and avert shutdown - Reuters",
+    "snippet": "US House tees up Wednesday vote to extend government funding and avert shutdown Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUowRDdVbWJTVU5Ed2dwRXZ0ZzRmb3BTa01zN09NckhPS3JlZnlBdzdfeWRjWW5VYVRteVBrSjRiMDFoM0dlWXVrVHFMMmE5M2ZMRUJQdXdfc1JMeGVrYXJ2SXh1YVBWZ1hONXZOQ3pidV8ySzBtVVY1S2pfcUVoWC0xWnIzWHVKNTRydk9kQm0wSEc5MlBQbEcyNUM0cWhZRW9NX0hqZjhiNW14VEpLdmZpTFkzaUREaUQtcUU3OVZYWUU?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T09:55",
+    "tags": [
+      "US500",
+      "US30"
+    ],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Global stocks steady ahead of Fed, AI jitters persist - Reuters",
+    "snippet": "Global stocks steady ahead of Fed, AI jitters persist Reuters",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pEQXRRWEVodDc3WlRrYVQ4YnZrcWoyd2tMYW1CYXdiZklmVEVEVU9QdjRZM01xbnA2VjNmLWhRQkFFeTBxaFBoVXdadlgxS0RwYk5ZSjZoX0FKU0c0dGpFRGF1MkExNXg2d25XWTBwU1RGSi1tX1J4azllVWVsb01sUQ?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T09:24",
+    "tags": [
+      "USD",
+      "GLOBAL"
+    ],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "ECB would only help France if market panics, Lane says - Reuters",
+    "snippet": "ECB would only help France if market panics, Lane says Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb0FybktsYllzdFgydzhXMG1nZjl5dUZHUEd4QUZydGVXY0dGOW5TMVpNc3VZTDlaNkZzdjhXUUJJc3pjcFFMTWhZLUJZNHNOQ0tJeGljdDhSZ1lzNFI2RmMwbGtnUDk5RXIxZGtMMnBfZzV6dzJuVjlvaU1HLUJRU1RHYnY2b1dIdjZ1YS1rYktsY1daeGZZZC1rNnU1cEI0MHN1RmZ0QWpnUQ?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T09:03",
+    "tags": [
+      "EUR"
+    ],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
+    "snippet": "The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer against quantum and AI threats.",
+    "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "markets",
+    "published": "2026-12-09T08:56",
+    "tags": [
+      "ETHUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Australia's Woolworths says online services remain offline after cyberattack - Reuters",
+    "snippet": "Australia's Woolworths says online services remain offline after cyberattack Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV1ZmdmJIV2pGaVdyaVJBZXFFTXRlblkxR3lwUGlfTUJ6eTM5OHZROUROeGFOSS12ckl2SVU4US1SVGlLM09fV2F0bDVSM2huQTc3NnU1U3lSeEVJQVJEcVVad1ZPZmV0SHllY1BSY1AtTGNhTVVmbTF5eEg5S1M0TDhYVEdPODRwYXlVcFJlZW45cXBtMVdOM2p6T3ozZHdBdUZYMjNXMlFTcHN4UDZ0UGtmYUsxT2tFay1WZDRfVjlLNjh3cjgtQldR?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T08:21",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+    "snippet": "US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.",
+    "url": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "markets",
+    "published": "2026-12-09T08:20",
+    "tags": [
+      "BTCUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Afghanistan, Pakistan say they launched strikes on each other after Barrick mine attack - Reuters",
+    "snippet": "Afghanistan, Pakistan say they launched strikes on each other after Barrick mine attack Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T08:14",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "XRP Ledger catches a flaw that could have charged borrowers twice before lending launch",
+    "snippet": "",
+    "url": "https://www.coindesk.com/tech/2026/12/09/xrp-ledger-catches-a-flaw-that-could-have-charged-borrowers-twice-before-lending-launch",
+    "source": "markets",
+    "published": "2026-12-09T08:07",
+    "tags": [
+      "XRPUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "France's GDP growth likely at 0.2% in 2026, 0.5% in 2027, Finance Minister says - Reuters",
+    "snippet": "France's GDP growth likely at 0.2% in 2026, 0.5% in 2027, Finance Minister says Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOckJ5ekVaRUVfbU1OM3p4R3FsckF4dnJldVJCbzllMmpIT3BZTURWZl9ad1FGTzFMSmZhSzFpUVBZVmZ3LTZQZldXRTY3RVU2ZmlJOVUxRFNkWmdicFVrVVo1Sl9xMWtjRkJXTDBCZW5ua2ZIQkgxM01Hb1FpYmh4RmlGX3V5WFM4Y1lkb1A1RGpwNmQ3S1NCVlN1M1B0NHBQWWQ3cENDWFA?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T07:40",
+    "tags": [
+      "EUR"
+    ],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks",
+    "snippet": "",
+    "url": "https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks",
+    "source": "markets",
+    "published": "2026-12-09T07:22",
+    "tags": [
+      "ETHUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
     "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
     "snippet": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark Reuters",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
@@ -10,14 +550,72 @@
     "collected_at": "2026-12-09T07:32:40+00:00"
   },
   {
-    "headline": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now - Reuters",
-    "snippet": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFlMGc3YU9oYmpsYWp4ZHdvYUs0QndqMFhBTGpxM0IxM1ZjYU1lRnF4ZDZUdnA3VWNYRU1BemE0dkx5UDBxMU1WdS1BZFF3SURqeThNVmNHSW03T1JCZmwtMFI1Ul9NYWkxY0NlVEZkQVpjX2J3OWtIbDY0YUpUUlZzVlc1OTlYU21KMXBWN1FZX1dWaUluUWpFdGd1UnlMamJZT1Y5dmJhODFlUzdoZ0xTRmljbFJP?oc=5",
+    "headline": "A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange",
+    "snippet": "",
+    "url": "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange",
     "source": "markets",
-    "published": "2026-12-09T06:17",
+    "published": "2026-12-09T07:09",
+    "tags": [
+      "BTCUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Vietnam says talks on trade deal with US are completed - Reuters",
+    "snippet": "Vietnam says talks on trade deal with US are completed Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWEJhV092dG5YN0c3NlV0RmZfdl9uQUh2c3BMb1EzRzY3YVI1OTFaN3RRRHdsR3BIUGJWSDl3UWlvTXk3R2xnZmlIdFo3MEM2Rko1S2VkckVMUVhuUDZ4cFB3bXdudnVYQkptVmxQRFJwZTVyLWxkdm44TzBOd0p0Zkd6RFM1M19RSEFzeC1relFSdzdMZ0NmcUt1TWhhWU5ya2RPei1lSlZ3UQ?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T07:01",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-09T07:32:40+00:00"
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Russian strikes injure seven people in Ukraine's Zaporizhzhia, official says - Reuters",
+    "snippet": "Russian strikes injure seven people in Ukraine's Zaporizhzhia, official says Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2w3aFVBVXRENVlzMUZqU3doY3JHME9WWXZXQUdXcDRjVWZQV0syR1hkMU1nb2NNVkoxOUg0aHgzWDZxSkNqYkRnTzFxX0xIeUpoenpFSWx3TnV1MFdZak5IajcxR0JmSlNSb1hqN1ItZ2VwNE5oZk53SU1QMVFmQklwQVJJbVpVdEp6NnF5eDFHa3BsczEwM2VCWWI2YnRzYkNDZFdpLUdwMTZZdG5YU3g3VQ?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T06:57",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Senate military bill bans troops and spies from trading classified info on prediction markets, includes sports in definition",
+    "snippet": "",
+    "url": "https://www.coindesk.com/policy/2026/12/09/u-s-military-bill-bars-soldiers-from-using-classified-information-to-trade-on-prediction-markets-includes-sports-in-definition",
+    "source": "markets",
+    "published": "2026-12-09T06:53",
+    "tags": [],
+    "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "China displays swarm and strike drones at air show as rivals assess capabilities - Reuters",
+    "snippet": "China displays swarm and strike drones at air show as rivals assess capabilities Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTFZqUG1YR2FEZTlPbWpoVnNYSXdWSTdFbmRSNnFQLXA2QWFQQVpaOWFkblU0N3hQdU55R2M0VEFpSXljRjRTeGl4MWthLXo1QVBWbkNJMHpzNE0zbnFJOGZMZWJUYnZUTmhvaHV3dzNFelk1dnZFZGl5TkplZGJscVgtb29TbW1vb190QzZDMXZVSjh5MlBoYkoxd2RBV0pucXMzcjQ0YkVScjBSazY3LUtlU1VrVjF5S01uYkJQUGpfZ0VTcjdhNE5IUUg2dw?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T06:39",
+    "tags": [
+      "AUD",
+      "CNY"
+    ],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Gold subdued with Fed rate decision on tap - Reuters",
+    "snippet": "Gold subdued with Fed rate decision on tap Reuters",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T06:39",
+    "tags": [
+      "XAUUSD",
+      "USD"
+    ],
+    "kind": "general",
+    "collected_at": "2026-12-09T16:14:41+00:00"
   },
   {
     "headline": "Syrians brave winter cold to celebrate two years since Assad's fall - Reuters",
@@ -52,16 +650,6 @@
     "collected_at": "2026-12-09T07:32:40+00:00"
   },
   {
-    "headline": "US government plane returns to London after second Russia trip in three days - Reuters",
-    "snippet": "US government plane returns to London after second Russia trip in three days Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVjJ5MUxqdGprWXB6TnZzRUlDWUxyUldQT1RWbmloY2drNGU5THJYbFFnclk4alc5TFBnRlhZVWpXdXV6SmhxVEp4am5yR3lsQzlwaTQzNXZqQU4yNnRjanNfNV9fd0FwSldOUml0UUdwZUNXbGI1dXY0YkI1QWVWTUNCZjVUbmhrX0gyZm9IdjRCNFdBdGRUUHp6QV9Rc21NdE9ScjV4MkpZRDVWVmpLMGpYQnRlMm1QaXVNeFBaUFdQWC13MUh2dQ?oc=5",
-    "source": "markets",
-    "published": "2026-12-09T05:44",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-09T07:32:40+00:00"
-  },
-  {
     "headline": "Ethereum’s post-quantum testnet hums along for 18 hours and counting",
     "snippet": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.",
     "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -73,6 +661,16 @@
       "US30"
     ],
     "kind": "crypto",
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "US government plane returns to London after second Russia trip in three days - Reuters",
+    "snippet": "US government plane returns to London after second Russia trip in three days Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVjJ5MUxqdGprWXB6TnZzRUlDWUxyUldQT1RWbmloY2drNGU5THJYbFFnclk4alc5TFBnRlhZVWpXdXV6SmhxVEp4am5yR3lsQzlwaTQzNXZqQU4yNnRjanNfNV9fd0FwSldOUml0UUdwZUNXbGI1dXY0YkI1QWVWTUNCZjVUbmhrX0gyZm9IdjRCNFdBdGRUUHp6QV9Rc21NdE9ScjV4MkpZRDVWVmpLMGpYQnRlMm1QaXVNeFBaUFdQWC13MUh2dQ?oc=5",
+    "source": "markets",
+    "published": "2026-12-09T05:44",
+    "tags": [],
+    "kind": "general",
     "collected_at": "2026-12-09T07:32:40+00:00"
   },
   {
@@ -83,7 +681,7 @@
     "published": "2026-12-09T05:16",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-09T07:32:40+00:00"
+    "collected_at": "2026-12-09T16:14:41+00:00"
   },
   {
     "headline": "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says - Reuters",
@@ -103,7 +701,7 @@
     "published": "2026-12-09T04:42",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-09T07:32:40+00:00"
+    "collected_at": "2026-12-09T16:14:41+00:00"
   },
   {
     "headline": "Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters",
@@ -154,7 +752,7 @@
     "published": "2026-12-09T04:25",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-09T07:32:40+00:00"
+    "collected_at": "2026-12-09T16:14:41+00:00"
   },
   {
     "headline": "Gold ticks up with Fed rate decision on tap - Reuters",
@@ -179,7 +777,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-09T07:32:40+00:00"
+    "collected_at": "2026-12-09T16:14:41+00:00"
   },
   {
     "headline": "India allows refiners to use Chinese ships for Gulf oil, gas imports - Reuters",
@@ -227,7 +825,7 @@
       "SOLUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-09T07:32:40+00:00"
+    "collected_at": "2026-12-09T16:14:41+00:00"
   },
   {
     "headline": "Senate releases text of temporary spending bill to avert December 12 US government shutdown - Reuters",
@@ -264,7 +862,7 @@
     "published": "2026-12-09T02:17",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-09T07:32:40+00:00"
+    "collected_at": "2026-12-09T16:14:41+00:00"
   },
   {
     "headline": "South Korean won remains undervalued despite rally to a two-year high, S&P economist says - Reuters",
@@ -362,27 +960,83 @@
     "collected_at": "2026-12-09T07:32:40+00:00"
   },
   {
-    "headline": "US House tees up Wednesday vote to extend government funding and avert shutdown - Reuters",
-    "snippet": "US House tees up Wednesday vote to extend government funding and avert shutdown Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUowRDdVbWJTVU5Ed2dwRXZ0ZzRmb3BTa01zN09NckhPS3JlZnlBdzdfeWRjWW5VYVRteVBrSjRiMDFoM0dlWXVrVHFMMmE5M2ZMRUJQdXdfc1JMeGVrYXJ2SXh1YVBWZ1hONXZOQ3pidV8ySzBtVVY1S2pfcUVoWC0xWnIzWHVKNTRydk9kQm0wSEc5MlBQbEcyNUM0cWhZRW9NX0hqZjhiNW14VEpLdmZpTFkzaUREaUQtcUU3OVZYWUU?oc=5",
-    "source": "markets",
-    "published": "2026-12-08T23:56",
-    "tags": [
-      "US500",
-      "US30"
-    ],
-    "kind": "general",
-    "collected_at": "2026-12-09T07:32:40+00:00"
+    "headline": "EPD deploys over 2,000 cops for anti-corruption rally, vows maximum tolerance",
+    "snippet": "More than 2,000 Eastern Police District (EPD) personnel were deployed across Metro East on Wednesday, Dec. 9, to maintain security during the anti-corruption indignation rally and ensure a peaceful and orderly public assembly. EPD chief Brig. Gen. Roman C. Arugay was also on the ground with the deployed personnel, emphasizing transparency and accountability in the district's operations. He also ensured that open lines of communication remained active to keep members of the press and the public informed of key developments as the deployment continued. Arugay also stressed that police personnel must observe maximum tolerance and respect the people's constitutional right to peacefully assemble and express their grievances, while ensuring the safety and mobility of motorists, commuters, and bystanders not involved in the assembly. The security deployment also includes specialized support units tasked with traffic management, arrests and investigations, medical assistance, intelligence, and tactical operations. \"The Eastern Police District remains faithful in its sworn duty to the public in ensuring a peaceful, safe, and orderly White Ribbon March. We are on the ground not only to maintain law and order, but to protect every citizen's right to safety, mobility, and peaceful expression,\" Arugay said. Earlier, the Catholic Bishops’ Conference of the Philippines (CBCP) called on Filipinos to stand against corruption and demand accountability ahead of the interfaith rally at the People Power Monument in Quezon City, held in observance of International Anti-Corruption Day on Dec. 9. This year's International Anti-Corruption Day has the theme “Connecting the Dots: Exposing the Links between Corruption and Crime.” The interfaith rally, organized by the Inter-Religious Leaders Council for National Transformation and the White Ribbon Movement, is expected to be a peaceful, non-partisan gathering. The activity will begin with a noon Mass at the Our Lady of Peace EDSA Shrine, followed by a procession to the People Power Monument, where the rally is scheduled from 2 p.m. to 5 p.m. Participants are encouraged to wear white. The CBCP also encouraged dioceses in Metro Manila to join the Mass, procession, and rally, while dioceses nationwide were asked to organize meaningful activities to mark the international observance.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-09 04:14:00",
+    "tags": [],
+    "collected_at": "2026-12-09T16:14:41+00:00"
   },
   {
-    "headline": "Australia's Woolworths says online services remain offline after cyberattack - Reuters",
-    "snippet": "Australia's Woolworths says online services remain offline after cyberattack Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV1ZmdmJIV2pGaVdyaVJBZXFFTXRlblkxR3lwUGlfTUJ6eTM5OHZROUROeGFOSS12ckl2SVU4US1SVGlLM09fV2F0bDVSM2huQTc3NnU1U3lSeEVJQVJEcVVad1ZPZmV0SHllY1BSY1AtTGNhTVVmbTF5eEg5S1M0TDhYVEdPODRwYXlVcFJlZW45cXBtMVdOM2p6T3ozZHdBdUZYMjNXMlFTcHN4UDZ0UGtmYUsxT2tFay1WZDRfVjlLNjh3cjgtQldR?oc=5",
-    "source": "markets",
-    "published": "2026-12-08T23:50",
+    "headline": "Khabarovsk Gold Miners Ordered to Pay Millions for River Pollution",
+    "snippet": "Courts in the Khabarovsk Territory have ordered gold mining companies to pay 29.8 million rubles in damages for the pollution of local river systems. Of this amount, 18.3 million rubles have already been transferred to the federal budget. These funds are earmarked for the restoration of ecosystems damaged by the extraction and washing of precious metals, rather than serving as general regional revenue. The degradation stems from the mechanics of alluvial gold mining, which often functions as an open-loop system. To isolate gold, miners use vast quantities of water; in these documented cases, the effluent-dense with suspended solids and production sludge-was discharged directly into streams and rivers without prior filtration. This process effectively turned natural waterways into industrial settling ponds. Environmental inspectors identified these violations across several districts, including Ulchsky, Nikolaevsky, Tuguro-Chumikansky, and the districts named after Lazo and Polina Osipenko. The Nevagli River and the Perevalny and Khon streams were among the most severely impacted. While the current recovery is roughly 30 million rubles, the total estimated ecological damage across all identified episodes exceeds 433 million rubles. Legal proceedings to recover the remaining balance are ongoing.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-09 04:14:00",
+    "tags": [
+      "XAUUSD",
+      "USD"
+    ],
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "ARIA Chart Week of December 7, 2026: Oils Album Debuts at No. 3",
+    "snippet": "The ARIA Chart for the week of December 7, 2026 features Oils debuting at No. 3, Northlane entering at No. 13 and sombr as the only new Top 50 Singles entry.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-09 04:14:00",
     "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-09T07:32:40+00:00"
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "53 Manosphere Rules So Absurd That You Might Wonder How Anyone Could Take Them Seriously At All",
+    "snippet": "Men don't cry. Pink is for girls. And apparently, even wearing rain boots can make a man less masculine. Yes, rain boots. Who knew keeping your feet dry could be such a problem? It's funny how something as simple as clothing or showing emotion can become a question of masculinity.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-09 04:14:00",
+    "tags": [
+      "ETHUSD"
+    ],
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Trails, Rails, and Automobiles: The Routes That Shaped Chicago’s Northern Suburbs",
+    "snippet": "When you picture an American suburb, you might imagine tree-lined streets, white picket fences, and, of course, a car or two parked in the driveways. The automobile – and all the infrastructure and traffic that came with it – indelibly shaped suburban life.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-09 04:14:00",
+    "tags": [
+      "AUD"
+    ],
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Enterprise community thanked as veterans return home after 2025 fire",
+    "snippet": "The home hosted a thank-you lunch for first responders, staff and community members who supported the veterans through the evacuation, relocation and repairs.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-09 04:14:00",
+    "tags": [],
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "How a Winnetka Dinner Party Gave the World the Jungle Gym",
+    "snippet": "Tucked into the backyard of a stately Winnetka mansion is a simple metal structure familiar to anyone who spent a sunny childhood afternoon on a playground. A grid of metal bars arranged into three-dimensional cubes, this old jungle gym has a special connection to Chicago’s northern suburbs: It was invented in Winnetka.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-09 04:14:00",
+    "tags": [],
+    "collected_at": "2026-12-09T16:14:41+00:00"
+  },
+  {
+    "headline": "Pelosi Delivers Farewell Speech as Johnson and Select Republicans Attend",
+    "snippet": "Nancy Pelosi concluded her nearly four-decade congressional career with a farewell speech in which she endorsed Hakeem Jeffries as the next Speaker of the House. Representative Mike Johnson attended and hugged Pelosi after the speech but did not join the standing ovation, while Tim Burchett praised Pelosi as a trailblazer and expressed support for a woman president.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-09 04:14:00",
+    "tags": [],
+    "collected_at": "2026-12-09T16:14:41+00:00"
   },
   {
     "headline": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
@@ -1364,18 +2018,6 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-08T16:27:59+00:00"
-  },
-  {
-    "headline": "ECB would only help France if market panics, Lane says - Reuters",
-    "snippet": "ECB would only help France if market panics, Lane says Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb0FybktsYllzdFgydzhXMG1nZjl5dUZHUEd4QUZydGVXY0dGOW5TMVpNc3VZTDlaNkZzdjhXUUJJc3pjcFFMTWhZLUJZNHNOQ0tJeGljdDhSZ1lzNFI2RmMwbGtnUDk5RXIxZGtMMnBfZzV6dzJuVjlvaU1HLUJRU1RHYnY2b1dIdjZ1YS1rYktsY1daeGZZZC1rNnU1cEI0MHN1RmZ0QWpnUQ?oc=5",
-    "source": "markets",
-    "published": "2026-12-08T08:10",
-    "tags": [
-      "EUR"
-    ],
-    "kind": "general",
     "collected_at": "2026-12-08T16:27:59+00:00"
   },
   {
@@ -3746,601 +4388,5 @@
     "published": "2026-12-07 15:03:00",
     "tags": [],
     "collected_at": "2026-12-08T03:03:07+00:00"
-  },
-  {
-    "headline": "Rockwell demonstrates offline AI for industrial automation",
-    "snippet": "Rockwell Automation has demonstrated offline artificial intelligence for controller programming. Its integration with NVIDIA generates programmable logic controller code locally using industrial engineering software and a restricted execution environment. The post Rockwell demonstrates offline AI for industrial automation appeared first on Industrial News.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-07 15:03:00",
-    "tags": [],
-    "collected_at": "2026-12-08T03:03:07+00:00"
-  },
-  {
-    "headline": "Thousands more Scottish businesses to benefit from expanded rates relief",
-    "snippet": "Around 8,500 additional Scottish shops, pubs and restaurants are expected to pay no business rates under an expansion of the Small Business Bonus Scheme from April 2027.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-07 15:03:00",
-    "tags": [],
-    "collected_at": "2026-12-08T03:03:07+00:00"
-  },
-  {
-    "headline": "Triumph Bonneville T100 Launched In India For ₹9.69 Lakh: Gets Cornering-Sensitive ABS And More",
-    "snippet": "The new Triumph Bonneville has been launched in India for ₹969 lakh ex-showroom The new model comes equipped with a slew of advanced features including cornering-sensitive ABS switchable traction control and more",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-07 11:19:00",
-    "tags": [],
-    "collected_at": "2026-12-07T23:19:40+00:00"
-  },
-  {
-    "headline": "Naim century anchors Bangladesh to 271-9",
-    "snippet": "",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-07 11:19:00",
-    "tags": [],
-    "collected_at": "2026-12-07T23:19:40+00:00"
-  },
-  {
-    "headline": "Child sexual abuse 'hidden and under-identified' in Wiltshire",
-    "snippet": "Children experiencing sexual abuse may not disclose what is happening to them, Wiltshire safeguarding chiefs have warned.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-07 11:19:00",
-    "tags": [],
-    "collected_at": "2026-12-07T23:19:40+00:00"
-  },
-  {
-    "headline": "Bangladesh wins toss and bat first",
-    "snippet": "",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-07 11:19:00",
-    "tags": [],
-    "collected_at": "2026-12-07T23:19:40+00:00"
-  },
-  {
-    "headline": "Yemen's Houthis hit power station on Saudi Red Sea island: Riyadh-led coalition",
-    "snippet": "The Saudi-led military coalition fighting the Houthis in Yemen said Sunday the Iran-backed group had struck a power station on Saudi Arabia's Farasan Island in the Red Sea, with no injuries repor...",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-07 11:19:00",
-    "tags": [],
-    "collected_at": "2026-12-07T23:19:40+00:00"
-  },
-  {
-    "headline": "Bangladesh win toss and bat first",
-    "snippet": "",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-07 11:19:00",
-    "tags": [],
-    "collected_at": "2026-12-07T23:19:40+00:00"
-  },
-  {
-    "headline": "Tina O'Brien Poses in Racy Outfit at Coronation Street Christmas Party",
-    "snippet": "Coronation Street star Tina O'Brien shares stunning photos from the annual Christmas party. The actress, 43, reveals her latest fashion statement while navigating post-split life and on-screen drama.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-07 11:19:00",
-    "tags": [],
-    "collected_at": "2026-12-07T23:19:40+00:00"
-  },
-  {
-    "headline": "Expert demands host communities’ inclusion in NNPCL-China refinery deal",
-    "snippet": "ENERGY expert and university lecturer, Dr Joseph Dada Obele, has called on the Nigerian National Petroleum Company Limited (NNPCL) and its proposed Chinese partners to ensure the inclusion of host communities in the planned technical equity partnership for the Port Harcourt and Warri refineries. The post Expert demands host communities’ inclusion in NNPCL-China refinery deal appeared first on Tribune Online.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-07 02:57:00",
-    "tags": [
-      "AUD",
-      "CNY"
-    ],
-    "collected_at": "2026-12-07T14:57:12+00:00"
-  },
-  {
-    "headline": "Lakers Defeat Shorthanded Thunder 117-113 Behind Luka Doncic's 27 Points and Austin Reaves' 26",
-    "snippet": "Luka Doncic had 27 points, 10 rebounds and eight assists despite a right leg injury, and Austin Reaves scored 26 as the Lakers ended a nine-game losing streak to the Thunder with a 117-113 road win.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-07 02:57:00",
-    "tags": [],
-    "collected_at": "2026-12-07T14:57:12+00:00"
-  },
-  {
-    "headline": "Astrological Birth Dates Reveal Core Family Values",
-    "snippet": "Discover how your specific birth date influences traditional values like integrity, hospitality, and gratitude. Read the astrological guide to understanding generational customs.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-07 02:57:00",
-    "tags": [],
-    "collected_at": "2026-12-07T14:57:12+00:00"
-  },
-  {
-    "headline": "Lakers beat Thunder 117-113 as Doncic plays through leg injury and Reaves scores 26",
-    "snippet": "Luka Doncic had 27 points, 10 rebounds and eight assists despite a right leg injury, and Austin Reaves scored 26 as the Lakers ended a nine-game losing streak to the Thunder with a 117-113 road win.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-07 02:57:00",
-    "tags": [],
-    "collected_at": "2026-12-07T14:57:12+00:00"
-  },
-  {
-    "headline": "The Short List: Dec. 7",
-    "snippet": "Here is what's happening in Bryan-College Station this week.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-07 02:57:00",
-    "tags": [],
-    "collected_at": "2026-12-07T14:57:12+00:00"
-  },
-  {
-    "headline": "Fixing NVIDIA NVML Driver/Library Mismatch Without Rebooting (And Setting Up Persistent GNOME RDP on Ubuntu)",
-    "snippet": "If you run an Ubuntu desktop or GPU workstation remotely over Tailscale or SSH, you have probably run into this frustrating error after a background apt update: Failed to initialize NVML: Driver/library version mismatch NVML library version: 595.112 Normally, the quickest fix is sudo reboot. But when you are in the middle of work and want to reload the NVIDIA kernel modules live—especially on a machine running GNOME and gnome-remote-desktop—unloading the driver triggers a chain reaction that can drop your RDP session and lock you behind gnome-keyring. Here is the complete guide to reloading the NVIDIA driver without rebooting, recovering from a locked GNOME keyring over SSH, and switching to persistent system-level RDP so you never lose remote access again. 1. Why the Mismatch Happens Ubuntu's unattended-upgrades frequently updates user-space NVIDIA libraries (libnvidia-compute, nvidia-utils) in the background while the older NVIDIA kernel module remains loaded in memory. You can confirm the mismatch by comparing the running kernel module against the installed module on disk: cat /proc/driver/nvidia/version modinfo -F version nvidia If /proc/driver/nvidia/version shows an older version than modinfo, the kernel module simply needs to be unloaded and reloaded. 2. Reloading NVIDIA Kernel Modules Live (Over SSH) Important: Do not run these commands inside an RDP session. Stopping the display manager (gdm3) will immediately close your graphical session. Always connect over SSH first. If you try to run sudo modprobe -r nvidia right away, Linux will refuse because active processes are holding /dev/nvidia* open. Check what is using the GPU: sudo fuser -v /dev/nvidia* On a standard Ubuntu GNOME desktop, you will typically see nvidia-powerd, gnome-shell, and gnome-remote-desktop. Simply killing their PIDs won't work because systemd automatically respawns them. Instead, stop the services cleanly in order: # 1. Stop the user-level remote desktop service (run without sudo) systemctl --user stop gnome-remote-desktop.service # 2. Stop the display manager and NVIDIA power daemon sudo systemctl stop gdm3 nvidia-powerd # 3. Unload the NVIDIA kernel modules in dependency order sudo modprobe -r nvidia_uvm nvidia_drm nvidia_modeset nvidia Now trigger nvidia-smi to automatically load the new kernel module from disk, then bring your services back up: nvidia-smi sudo systemctl start nvidia-powerd gdm3 3. Recovering RDP When gnome-keyring Locks Up Once gdm3 restarts, you may notice two issues when trying to reconnect via Remmina or another RDP client: Port 3389 is not listening because gnome-remote-desktop needs an active graphical session. Even if GDM auto-login is enabled, RDP fails with [RDP] Credentials are not set, denying client in journalctl, and running grdctl rdp set-credentials over SSH hangs indefinitely. Why grdctl Hangs Over SSH User-level gnome-remote-desktop stores its RDP password inside gnome-keyring via D-Bus (org.freedesktop.secrets). When GDM auto-logs in without a password prompt, gnome-keyring-daemon stays locked—causing any grdctl command over SSH to freeze while waiting for a GUI unlock dialog. The SSH Keyring Fix Attach to your user D-Bus session, replace the locked keyring daemon with an unlocked instance using your Ubuntu login password, and re-apply your RDP credentials: export XDG_RUNTIME_DIR=/run/user/\\$(id -u) export DBUS_SESSION_BUS_ADDRESS=unix:path=\\$XDG_RUNTIME_DIR/bus killall -9 gnome-keyring-daemon 2>/dev/null echo -n 'YourUbuntuLoginPassword' | gnome-keyring-daemon --replace --unlock --components=secrets grdctl rdp set-credentials your_username 'YourRDPPassword' systemctl --user restart gnome-remote-desktop.service Check grdctl status to confirm Username is populated and port 3389 is listening again: sudo ss -tulpn | grep 3389 4. The Permanent Fix: Persistent System-Level RDP Relying on user-level Desktop Sharing means RDP only works after a user logs in and unlocks their keyring. On Ubuntu 24.04+, GNOME supports system-level Remote Login (grdctl --system), which runs directly on the GDM login screen and stores credentials in /etc/gnome-remote-desktop/credentials.ini—completely independent of gnome-keyring. Step 1: Disable User-Level Desktop Sharing Disable the user service first so it doesn't compete for port 3389: systemctl --user disable --now gnome-remote-desktop.service Step 2: Generate TLS Certificates for System RDP Create the system configuration directory, generate a self-signed certificate, and assign ownership to the gnome-remote-desktop system user: sudo mkdir -p /etc/gnome-remote-desktop sudo openssl req -new -newkey rsa:4096 -days 3650 -nodes -x509 \\ -subj \"/C=US/ST=State/L=City/O=GNOME/CN=\\$(hostname)\" \\ -keyout /etc/gnome-remote-desktop/tls.key \\ -out /etc/gnome-remote-desktop/tls.crt sudo chown -R gnome-remote-desktop:gnome-remote-desktop /etc/gnome-remote-desktop sudo chmod 600 /etc/gnome-remote-desktop/tls.key Step 3: Enable System RDP Credentials Configure the TLS paths, set your RDP credentials, and enable the system daemon: sudo grdctl --system rdp set-tls-key /etc/gnome-remote-desktop/tls.key sudo grdctl --system rdp set-tls-cert /etc/gnome-remote-desktop/tls.crt sudo grdctl --system rdp set-credentials your_username 'YourRDPPassword' sudo grdctl --system rdp enable sudo systemctl enable --now gnome-remote-desktop.service Verify that the system service is active: sudo grdctl --system status From now on, whenever your GPU machine reboots—or whenever you restart gdm3 over SSH—port 3389 will immediately present the Ubuntu GDM login screen over RDP without requiring auto-login or manual keyring workarounds. Bonus Tip: Prevent Surprise NVML Mismatches If you prefer to control when NVIDIA drivers update so background upgrades never break active CUDA workloads, place an apt hold on the packages: sudo apt-mark hold \"*nvidia*\" Whenever you are ready to upgrade and reboot, release the hold with sudo apt-mark unhold \"*nvidia*\".",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-07 02:56:58",
-    "tags": [
-      "CH20"
-    ],
-    "collected_at": "2026-12-07T14:57:12+00:00"
-  },
-  {
-    "headline": "Bloomberg: Offshore yuan traders step up hedges against further losses",
-    "snippet": "Bloomberg reports a $13.3 billion November trading gap favoring options that benefit from a weaker offshore yuan.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-07 02:56:56",
-    "tags": [
-      "CNY"
-    ],
-    "collected_at": "2026-12-07T14:57:12+00:00"
-  },
-  {
-    "headline": "2 juveniles killed, 2 injured in north Alabama crash",
-    "snippet": "The crash occurred on Alabama 53 near the 339 mile marker, approximately three miles south of Ardmore.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-07 02:56:55",
-    "tags": [],
-    "collected_at": "2026-12-07T14:57:12+00:00"
-  },
-  {
-    "headline": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-    "snippet": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.",
-    "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "markets",
-    "published": "2026-12-06T23:49",
-    "tags": [
-      "ETHUSD"
-    ],
-    "kind": "crypto",
-    "collected_at": "2026-12-07T14:57:12+00:00"
-  },
-  {
-    "headline": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-    "snippet": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA.",
-    "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "markets",
-    "published": "2026-12-06T23:18",
-    "tags": [],
-    "kind": "crypto",
-    "collected_at": "2026-12-07T14:57:12+00:00"
-  },
-  {
-    "headline": "Gambia's Barrow holds off six challengers to win third term as president - Reuters",
-    "snippet": "Gambia's Barrow holds off six challengers to win third term as president Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTUMyOHBLaFFZZTZwbUFNTVFVc3lRd284RV8yVDVONEZjRFk5YzN1MmlwYXlZZG52THMySnV4dENBcGZsbXlaODdpWC1HVXk1d3dhck5VLVo2TS1tRmVFaGhFbGMtbWVaTEJwYnBEVnZDMHQzU2pKUDRIdWhMQVRPdnVhMkVLLW5kV0NWdG5TTEFTRktydHlCVl9LeldDbWpaRFhVcGprTlg1Z2VVXzBmY2ViOTk?oc=5",
-    "source": "markets",
-    "published": "2026-12-06T23:10",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-07T09:42:56+00:00"
-  },
-  {
-    "headline": "KuCoin Launches Crypto Cup With Up to 1,400,000 USDT Reward Pool During Global Football Season",
-    "snippet": "PROVIDENCIALES, Turks and Caicos Islands, June 11, 2026 /PRNewswire/ –KuCoin, a leading global crypto platform built on trust, today announced the launch of KuCoin Crypto Cup, a global football-season trading campaign running from June 11 to July 20, 2026, featuring a reward pool of up to 1,400,000 ",
-    "url": "https://cryptocurrencynews.com/crypto/kucoin-launches-crypto-cup-with-up-to-1400000-usdt-reward-pool-during-global-football-season/",
-    "source": "markets",
-    "published": "2026-12-06T22:42",
-    "tags": [
-      "USD",
-      "GLOBAL"
-    ],
-    "kind": "crypto",
-    "collected_at": "2026-12-07T01:01:54+00:00"
-  },
-  {
-    "headline": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
-    "snippet": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
-    "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
-    "source": "markets",
-    "published": "2026-12-06T20:36",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-07T09:42:56+00:00"
-  },
-  {
-    "headline": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
-    "snippet": "",
-    "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
-    "source": "markets",
-    "published": "2026-12-06T19:30",
-    "tags": [],
-    "kind": "crypto",
-    "collected_at": "2026-12-07T14:57:12+00:00"
-  },
-  {
-    "headline": "Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters",
-    "snippet": "Israel's Eisenkot announces new government, set to unseat Netanyahu Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzNtZ3AteEFjWHJkMERQX2ZVbHR3UHlYNTFVSU1yUlQ0dHM1RHNjZzdQYVE3TGg4V2dQQ3VuZmFUNzJzTVFCQzc3SUVrbmdPR200RG5FVk1XUEZlOGdrazNtMHBzdWZPSzk2Y0dPWXJMdEtDZ3hMcnRyc3VGOW5ycnI0UGZvVHlWYlR2ZnA5d1ZuUUM5MHAyVDNnaHU1RlBfbVJRdVlpTzBzdTZwd29fVEtIV2pSb3M?oc=5",
-    "source": "markets",
-    "published": "2026-12-06T19:23",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-07T09:42:56+00:00"
-  },
-  {
-    "headline": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives - Reuters",
-    "snippet": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlVKeTZIdmFXWHhVTGIyMW40T2xiOUwwWFBMZG9sSUNrMnROWUNlQWRGdk9uSnJ5Vm1ZMTNhNy1Ua1lNM0J5eXRxVXJscUlWNWI2czZMeU10Mmc0ZEstSVhoQnBlTEtpb3VGVGVvZHpxZ2gzLTJPYTdmcWVHTEdySVFXanhYUXI0NThvbTZuVGQ1RVgzcFdaZVNuVEc4U0FzYkVubG81MU5mbEhIMFVYTThmVHVmVkZEdHdV?oc=5",
-    "source": "markets",
-    "published": "2026-12-06T19:12",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-07T09:42:56+00:00"
-  },
-  {
-    "headline": "Meloni and Le Pen meet to mend ties as Europe's right seeks gains - Reuters",
-    "snippet": "Meloni and Le Pen meet to mend ties as Europe's right seeks gains Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYW1XMVAzbVB3UHNLeE53cTF0WlRCWXExb1VHMWdWb3hQYlZqRFdkTE1ZSnZTN0VJcVVlSzlHV1dDS3BNNVNxWXRtNndmVGJjOFg1SlZDQWhIbnNpTzhYYmRRSnNpTTFNYm51cVRpUTdDU2ZiYl94WEN3cW5NLUNKU1BvU0NxWHZ5OThWVDJQVkpYbkJiTXBMSnlDZ3huM0JtSXRibXJJQnE?oc=5",
-    "source": "markets",
-    "published": "2026-12-06T18:08",
-    "tags": [
-      "EUR"
-    ],
-    "kind": "general",
-    "collected_at": "2026-12-07T09:42:56+00:00"
-  },
-  {
-    "headline": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
-    "snippet": "Schumer's retirement will set off a rare open primary to replace him in New York.",
-    "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
-    "source": "markets",
-    "published": "2026-12-06T17:21",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-07T09:42:56+00:00"
-  },
-  {
-    "headline": "Iran launches long-delayed motorcycle licensing scheme for women - Reuters",
-    "snippet": "Iran launches long-delayed motorcycle licensing scheme for women Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjdsNkwzOC16WkpSM3RJWXpIajBsNDltWXVleEJvY0ZhY0xFLUZBdGVZQ05oNDdxS2ZudG4xRXBKSm5Lc3dBc0l5dUFoR1lyanYxT2JCbWpiTUxrOGpRRlUzV1J3cTRjMmV5ZWtQd3VxNlY1SktTbDlSNHRsYWFTX2V0M0lOWlBKUXZZYWJBbVY2NFRmQy02OEFfamFpZ2gtVjFTbS1jX3FJU202amViTng3WmY?oc=5",
-    "source": "markets",
-    "published": "2026-12-06T16:51",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-07T09:42:56+00:00"
-  },
-  {
-    "headline": "Riyadh's Faisaliah Tower struck by drone in Houthi attack - Reuters",
-    "snippet": "Riyadh's Faisaliah Tower struck by drone in Houthi attack Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
-    "source": "markets",
-    "published": "2026-12-06T16:50",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-06T21:15:17+00:00"
-  },
-  {
-    "headline": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
-    "snippet": "",
-    "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
-    "source": "markets",
-    "published": "2026-12-06T16:31",
-    "tags": [
-      "BTCUSD"
-    ],
-    "kind": "crypto",
-    "collected_at": "2026-12-07T14:57:12+00:00"
-  },
-  {
-    "headline": "5 big things we're watching in the stock market in the week ahead",
-    "snippet": "Eli Lilly and J&J hold investor days. Costco reports earnings. Plus, the Fed's last rate decision of 2026.",
-    "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-    "source": "markets",
-    "published": "2026-12-06T16:09",
-    "tags": [
-      "USD",
-      "US500"
-    ],
-    "kind": "general",
-    "collected_at": "2026-12-07T09:42:56+00:00"
-  },
-  {
-    "headline": "PODCAST: Witnessing the Fort Hood execution, Schumer and Oman's smugglers coves - Reuters",
-    "snippet": "PODCAST: Witnessing the Fort Hood execution, Schumer and Oman's smugglers coves Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb1h4NTNUODhCYkZENDNYQ0RvRElmQWpSVWpVWUVVRzdMREptRVNYNVVYS1ZFcld0amJkN1dVS2ZFX2p5dWJpLVB5UWpRZDJ3VnFuVnRSYlBNdTJreTFxVkNiclByTTM5TThkdFk5eGZDaXJ2elBPLXE2U3pyMGZqTV9qTHE5ZExJQWpzRTJqbnZKaHh6WlJqRy0yejdmb3FvbFg4MXZLRTM?oc=5",
-    "source": "markets",
-    "published": "2026-12-06T15:26",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-07T09:42:56+00:00"
-  },
-  {
-    "headline": "Payward wins conditional OCC approval for US national trust bank",
-    "snippet": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.",
-    "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "markets",
-    "published": "2026-12-06T14:08",
-    "tags": [
-      "USD"
-    ],
-    "kind": "crypto",
-    "collected_at": "2026-12-07T14:57:12+00:00"
-  },
-  {
-    "headline": "France’s DeFi liability proposal could leave platforms paying",
-    "snippet": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.",
-    "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "markets",
-    "published": "2026-12-06T14:00",
-    "tags": [
-      "EUR"
-    ],
-    "kind": "crypto",
-    "collected_at": "2026-12-07T14:57:12+00:00"
-  },
-  {
-    "headline": "I've studied over 200 kids: 6 ways parents accidentally make school way more stressful—what to do instead",
-    "snippet": "\"Your child spends all day being evaluated. Home shouldn't feel like another place they have to perform,\" says parenting coach Reem Raouda.",
-    "url": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
-    "source": "markets",
-    "published": "2026-12-06T13:53",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-07T09:42:56+00:00"
-  },
-  {
-    "headline": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
-    "snippet": "Opportunity Zone rules change Jan. 1, 2027, adding a five-year deferral, a new map and a larger basis increase for qualifying rural funds.",
-    "url": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
-    "source": "markets",
-    "published": "2026-12-06T13:50",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-07T04:05:46+00:00"
-  },
-  {
-    "headline": "The execution of Nidal Hasan: a Reuters eyewitness account - Reuters",
-    "snippet": "The execution of Nidal Hasan: a Reuters eyewitness account Reuters",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZElYeEhOYnNJQjdYT29GQS02SjlVWV9FTXd2V0VYbDh3Z0JaSldZVmZMZm9hRlpPeEZ6Zkt0ekdyQTVReFF3bWp4NjJnWGRhQVdsUzNmaXZMSXo5enJ3d1UtNnJKU25ZcGthQ3RsdnFMTDhCQmpudjN3UlFtaS0yX3J5bmhjUVByYnJ4MlZIalIxX2F3c09pbA?oc=5",
-    "source": "markets",
-    "published": "2026-12-06T13:36",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-07T04:05:46+00:00"
-  },
-  {
-    "headline": "Saudi-Houthi hostilities weigh on most Gulf markets - Reuters",
-    "snippet": "Saudi-Houthi hostilities weigh on most Gulf markets Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUXpEd2hwQ1BXenNYTm54V0VtTGEyRl9tTU5kN1RJdUJIM09vYlYtZlY4Z1pQNHNUZnR5ZlhqcXpVdl9KQW9mVHRVYUdUVUlLWU1jVmtSNmN6dXZsV2ZLOHFjd1dQVE1xVEQ0aDJTZnBPVEw2aEpGU3cwRWNpc1hwdWRiQzFsU3VvOE5yUkh6UWx0NVhQQ1FWSUJBbFk3WXJ1T0tGdw?oc=5",
-    "source": "markets",
-    "published": "2026-12-06T13:19",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-07T04:05:46+00:00"
-  },
-  {
-    "headline": "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer—now her events draw thousands of readers",
-    "snippet": "After a health scare, Charity Herndon decided to chase her lifelong dream of opening a bookstore — and Jane Austen gave her the courage to do it.",
-    "url": "https://www.cnbc.com/make-it/2026/12/06/jane-austen-bookstore-charity-herndon.html",
-    "source": "markets",
-    "published": "2026-12-06T13:15",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-07T04:05:46+00:00"
-  },
-  {
-    "headline": "South Africa's Transnet declares force majeure after cybersecurity incident - Reuters",
-    "snippet": "South Africa's Transnet declares force majeure after cybersecurity incident Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjdMNE52bHVmVFB3cUV2N3UxUmVtQmtRZkZhbDhLN3JSbnkzeThqdkhrQkNKcFdqdGk3a3ZSSU5ZLXhRZVhidXR1Q216YnFmek5jX0JscmpVYndQVExaYkw5anJ2STRvSlIwNUFRTHp2M1h3VDZuZ1NrSUxrT3BLNk5jWHUzcHNCUUQ4dk5OR2EzSS1MVGJ2b3FWZHpsTW4zd2xLZGUtODg1QnlNUEZUd2Z0R05LdVBsSFRUeHdMS28?oc=5",
-    "source": "markets",
-    "published": "2026-12-06T12:09",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-07T04:05:46+00:00"
-  },
-  {
-    "headline": "Israel's Eisenkot faces deadline in bid to end Netanyahu era - Reuters",
-    "snippet": "Israel's Eisenkot faces deadline in bid to end Netanyahu era Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5",
-    "source": "markets",
-    "published": "2026-12-06T11:38",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-06T21:15:17+00:00"
-  },
-  {
-    "headline": "PODCAST: US pilot rescued, Gambia votes, heat storms create monster fires - Reuters",
-    "snippet": "PODCAST: US pilot rescued, Gambia votes, heat storms create monster fires Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMjhsSF94UGQzMjNOT3JtZXRGbHlwYU5GZzEwTFNzN1VVdFdSTVNVMWNwVkUzcjRibTQtT1poQ2Q4a1kyOHpJUldFc05tdUlHU2V6WDJvblZxQ0RNMHYxUnpHcmg4RS1oU3VNSTM1N21BQWFXWGl2Sk94emtZLU1PcUpENTl4MndLbGxabTNwOVNkMzM5aDlKR1YwZEN0dXhYenY2VTYyZm1hYkk?oc=5",
-    "source": "markets",
-    "published": "2026-12-06T11:14",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-07T03:11:59+00:00"
-  },
-  {
-    "headline": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-    "snippet": "Regulations went into effect last December to address concerns about children’s health.",
-    "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "markets",
-    "published": "2026-12-06T10:40",
-    "tags": [],
-    "kind": "crypto",
-    "collected_at": "2026-12-07T14:57:12+00:00"
-  },
-  {
-    "headline": "Ukrainian drones strike factory in Russia's Tver region - Reuters",
-    "snippet": "Ukrainian drones strike factory in Russia's Tver region Reuters",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWljd2E1QzB2b3ljSTdfZGlXUkczd3RzTmQ3Qm12ak5zc3RKWUpYQjE1TWl6V2FjVkd3cWdIaVo1M2x1bl9iX3kzd2w4cGplWkpLd3I4alB0QUQxNnh4R2t0RlJnQXNNaGRzcWZ1Q0o1VjZtUk5TNjdCcEdobGRmNzkxTXBPOU1teFVUdVBLRzRmR2Vnd3FlTA?oc=5",
-    "source": "markets",
-    "published": "2026-12-06T10:05",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-07T04:05:46+00:00"
-  },
-  {
-    "headline": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters - Reuters",
-    "snippet": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjJvd1VEaHFrTnFhVzg0NUJYYmtVQmtXSVJ4RTR2Ni11S2R0RFpQbExQSmhlQWdUWk1vTDEtQWJxS3laa2JTbXZwcnItbzNFVGIyc2trSTZYVHlNRk1DUGlQaURNQ3EzMHRvVHVpWUJoRVRLUUsxczQ0RmZuRWwzX3Mza1BEU3RRb2JvUkNsNUV6YXBXZmNmQnNSa2tyNlgtb3gyYXdPbjRQTllRVW15Rk9QV0FiMGU0TVdXWE9hcDBoNE1kbXlDTE5jOA?oc=5",
-    "source": "markets",
-    "published": "2026-12-06T09:12",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-07T04:05:46+00:00"
-  },
-  {
-    "headline": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua - Reuters",
-    "snippet": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLWk0b2Z4WXdaWTBUanhFbXlFZ1JFNk95bnpqN3M1QlRldnhhVDExbjZhc1FnUC1xYzZZNzB3eWFpdWZ3OUpNYktKN1pHTGVTNHhjYTlpNU5ZbVY4OUIyNDZYMzFYSW54MXFFbi1DenhKdkE4T0xORVFONEJ6bDVhM3A2LUgzWFRFZEozZjVpRl9QUVQ4V0N4eXdvbEFGVmEzMlY4N25HVXVsYjA2eGdJSVFOci14TkJ3NmlrNjNzVQ?oc=5",
-    "source": "markets",
-    "published": "2026-12-06T09:07",
-    "tags": [
-      "JPY",
-      "AUD",
-      "CNY"
-    ],
-    "kind": "general",
-    "collected_at": "2026-12-07T04:05:46+00:00"
-  },
-  {
-    "headline": "Bitcoin outlook: BTC crashes towards $40k. Can crypto survive the AI cryptography threat?",
-    "snippet": "<p>Bitcoin plunged toward $40,000 as AI threatens digital security. Is this a crisis of trust or a historic buying opportunity?</p><p>OpenAI and Anthropic have confirmed discoveries of mathematical weaknesses in existing cryptographic systems. But Bitcoin developers are already accelerating work on ",
-    "url": "https://investinglive.com/cryptocurrency/bitcoin-outlook-btc-crashes-towards-40k-can-crypto-survive-the-ai-cryptography-threat/",
-    "source": "markets",
-    "published": "2026-12-06T08:08",
-    "tags": [
-      "BTCUSD"
-    ],
-    "kind": "crypto",
-    "collected_at": "2026-12-06T21:15:17+00:00"
-  },
-  {
-    "headline": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-    "snippet": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
-    "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "markets",
-    "published": "2026-12-06T07:40",
-    "tags": [],
-    "kind": "crypto",
-    "collected_at": "2026-12-07T14:57:12+00:00"
-  },
-  {
-    "headline": "North Korea says China summit concludes most significant year in bilateral ties - Reuters",
-    "snippet": "North Korea says China summit concludes most significant year in bilateral ties Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMEFDSk81UmdBdU9rVU05UDl2RzA4V3VickZnRU9rUzh4VHMtYm5SQW11aGFBTXZsYVBRRS1TQkFzWlZtcmZUaEtJWm5HbkJoenUtbkZ3aEFXM0d5RnFHRlBEaTFUVWUxTElxLS0xRnNNbHBoT3RyMERrVC1GY1BNZ1Nmb1Y4THlJbnRWSW1qNl9YM1RnN0FCSkRsNWc4QXZLN1d2UDNTLW40TXpxUTd4SHVoTEZiNFZsb2hMZlVyWG8xQQ?oc=5",
-    "source": "markets",
-    "published": "2026-12-06T07:37",
-    "tags": [
-      "AUD",
-      "CNY"
-    ],
-    "kind": "general",
-    "collected_at": "2026-12-07T04:05:46+00:00"
-  },
-  {
-    "headline": "New Zealand acting Prime Minister Luxon to be acting finance minister - Reuters",
-    "snippet": "New Zealand acting Prime Minister Luxon to be acting finance minister Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFGeUludldTSVFyVF9qQ2FMSnpHQmJhZmN2ZnRPaWd6MmZwMWRJUklyR0V0S0tjVXdPdmZYU050b1g2WWhOS2s0TnJPNDFqYm9kTGNvZnBwREhKc21tbzkwczFGb0pDZ2lwSFVpQUR4V294bTB1U0VILXE4TFhNeklBSERnVVotY2hrZGdjQ2J1YUR1MnBFb1Zaamt0S09BdlRuZkJCU3VycXhKSzl4ejVUNDZFaFdPN043MzJR?oc=5",
-    "source": "markets",
-    "published": "2026-12-06T03:45",
-    "tags": [
-      "NZD"
-    ],
-    "kind": "general",
-    "collected_at": "2026-12-07T04:05:46+00:00"
-  },
-  {
-    "headline": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
-    "snippet": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
-    "source": "markets",
-    "published": "2026-12-06T02:08",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-07T04:05:46+00:00"
-  },
-  {
-    "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
-    "snippet": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
-    "source": "markets",
-    "published": "2026-12-06T01:22",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-06T21:15:17+00:00"
-  },
-  {
-    "headline": "US defense chief presses for massive Pentagon spending boost - Reuters",
-    "snippet": "US defense chief presses for massive Pentagon spending boost Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTdVTEszNHk5T2hzekZzWlFUMGhka2tncUFUeS1uUWI0UFdUSm1vYXE4cUZEc1E2Tk0wcVhFYkxZanFnVl80dW42NU83dWk5MzhtNGMtMmo1X1hCTzZ5SkJPRzJCRWV1Q1JtZnM1Q0FtR3paUUsya2dMakxKSzI1azg3QTFFa3dmdTA5S2FzZVZNUG9Wb3VkWUMyZ055NlhHa3c2TTVtcDZ6VjY1UGMwRG5QR3NVSXFCQ25j?oc=5",
-    "source": "markets",
-    "published": "2026-12-06T00:25",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-07T04:05:46+00:00"
-  },
-  {
-    "headline": "Blanche says there is no evidence Huang or Nvidia broke laws as lawmakers continue to cast doubts over the company",
-    "snippet": "By Logan Schiciano(CNN) — Attorney General Todd Blanche reemphasized the Trump administration’s defense of Nvidia on Sunday, saying there is no evidence that the company or its CEO Jensen Huang committed",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-06 21:42:00",
-    "tags": [],
-    "collected_at": "2026-12-07T09:42:56+00:00"
-  },
-  {
-    "headline": "Christmas celebrated in Gillsville",
-    "snippet": "",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-06 21:42:00",
-    "tags": [],
-    "collected_at": "2026-12-07T09:42:56+00:00"
-  },
-  {
-    "headline": "5 takeaways from Packers’ road win over Saints",
-    "snippet": "Green Bay’s defense forced a pair of turnovers and quarterback Jordan Love threw for three touchdowns to earn a comfortable victory in New Orleans.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-06 21:42:00",
-    "tags": [
-      "AUD",
-      "US500",
-      "US30"
-    ],
-    "collected_at": "2026-12-07T09:42:56+00:00"
-  },
-  {
-    "headline": "Amnesty raises alarm over fresh bodies found in Plateau",
-    "snippet": "Amnesty International has called on the Nigerian government to take urgent action to stop the recurring killings in Plateau State following the discovery of more dead bodies in Barkin Ladi Local Government Area. The organisation said the latest discovery came a day after 72 people were reportedly killed in attacks on seven villages in the […] Amnesty raises alarm over fresh bodies found in Plateau",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-06 21:41:58",
-    "tags": [],
-    "collected_at": "2026-12-07T09:42:56+00:00"
-  },
-  {
-    "headline": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
-    "snippet": "A radar-confirmed tornado destroyed or damaged more than 200 buildings early Sunday in Siloam Springs, a city of under 25,000 people near the Arkansas line with Oklahoma. The post Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South appeared first on Boston.com.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-06 21:41:56",
-    "tags": [],
-    "collected_at": "2026-12-07T09:42:56+00:00"
   }
 ]
