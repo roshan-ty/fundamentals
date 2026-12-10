@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-10T04:11:07+00:00",
+    "updated": "2026-12-10T11:11:12+00:00",
     "note": "COT positioning tilt (secondary bias input)"
   },
   "instruments": {
@@ -256,48 +256,6 @@
         "short": 20607.0
       }
     },
-    "XPTUSD": {
-      "sym": "XPTUSD",
-      "market": "PLATINUM",
-      "latest_week": "2026-12-01",
-      "tilt": {
-        "tilt": -1,
-        "net": 4073.0,
-        "delta": -1777.0,
-        "noncomm_long": 30467.0,
-        "noncomm_short": 26394.0,
-        "change_long": -1219.0,
-        "change_short": 558.0,
-        "week": "2026-12-01",
-        "note": "non-commercial net exposure shrank"
-      },
-      "positions": {
-        "report_date": "2026-12-01",
-        "long": 30467.0,
-        "short": 26394.0
-      }
-    },
-    "XPDUSD": {
-      "sym": "XPDUSD",
-      "market": "PALLADIUM",
-      "latest_week": "2026-12-01",
-      "tilt": {
-        "tilt": -1,
-        "net": -13329.0,
-        "delta": -122.0,
-        "noncomm_long": 10583.0,
-        "noncomm_short": 23912.0,
-        "change_long": -26.0,
-        "change_short": 97.0,
-        "week": "2026-12-01",
-        "note": "non-commercial net exposure shrank"
-      },
-      "positions": {
-        "report_date": "2026-12-01",
-        "long": 10583.0,
-        "short": 23912.0
-      }
-    },
     "BRENT": {
       "sym": "BRENT",
       "market": "BRENT LAST DAY",
@@ -338,6 +296,48 @@
         "report_date": "2026-12-01",
         "long": 66549.0,
         "short": 61470.0
+      }
+    },
+    "XPDUSD": {
+      "sym": "XPDUSD",
+      "market": "PALLADIUM",
+      "latest_week": "2026-12-01",
+      "tilt": {
+        "tilt": 1,
+        "net": -13126.0,
+        "delta": 81.0,
+        "noncomm_long": 10713.0,
+        "noncomm_short": 23839.0,
+        "change_long": -94.0,
+        "change_short": 51.0,
+        "week": "2026-12-01",
+        "note": "non-commercial net exposure expanded"
+      },
+      "positions": {
+        "report_date": "2026-12-01",
+        "long": 10713.0,
+        "short": 23839.0
+      }
+    },
+    "XPTUSD": {
+      "sym": "XPTUSD",
+      "market": "PLATINUM",
+      "latest_week": "2026-12-01",
+      "tilt": {
+        "tilt": -1,
+        "net": 4393.0,
+        "delta": -1457.0,
+        "noncomm_long": 30996.0,
+        "noncomm_short": 26603.0,
+        "change_long": -1181.0,
+        "change_short": 582.0,
+        "week": "2026-12-01",
+        "note": "non-commercial net exposure shrank"
+      },
+      "positions": {
+        "report_date": "2026-12-01",
+        "long": 30996.0,
+        "short": 26603.0
       }
     },
     "CNY": {
