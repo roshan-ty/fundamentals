@@ -1,5 +1,15 @@
 [
   {
+    "headline": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+    "snippet": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.",
+    "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+    "source": "markets",
+    "published": "2026-12-11T16:07",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-11T16:24:53+00:00"
+  },
+  {
     "headline": "Jim Cramer's top 10 things to watch in the stock market Friday",
     "snippet": "Futures mixed this morning after the S&P 500 and Nasdaq each sank more than 3% yesterday.",
     "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html",
@@ -10,7 +20,7 @@
       "US100"
     ],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "We're trimming our position in a stock that is in the Federal Reserve's crosshairs",
@@ -22,7 +32,21 @@
       "USD"
     ],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
+  },
+  {
+    "headline": "Morning Kickstart: USD and yields move lower as stocks stabilize after Thursday’s rout",
+    "snippet": "<p>The US dollar is lower across the board as traders enter the final trading day of what has been an eventful week. US yields are also moving lower, while US stocks are trying to find their footing after yesterday’s broad-based rout.</p><p>How bad was it yesterday?</p><p>The Dow industrial average,",
+    "url": "https://investinglive.com/technical-analysis/morning-kickstart-usd-and-yields-move-lower-as-stocks-stabilize-after-thursday-s-rout/",
+    "source": "markets",
+    "published": "2026-12-11T13:20",
+    "tags": [
+      "USD",
+      "US500",
+      "US30"
+    ],
+    "kind": "forex",
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
@@ -32,7 +56,7 @@
     "published": "2026-12-11T13:15",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "investingLive European session wrap: US futures fight back as oil prices tumble",
@@ -57,7 +81,7 @@
     "published": "2026-12-11T12:41",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
@@ -67,7 +91,17 @@
     "published": "2026-12-11T12:39",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
+  },
+  {
+    "headline": "PODCAST: Israel's new era, Anthropic's warning and last call for cannabis drinks - Reuters",
+    "snippet": "PODCAST: Israel's new era, Anthropic's warning and last call for cannabis drinks Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVmZ3bTNTQ3FjNHNqTEd2N0ZBaFU3V0dpenBLN0JoRWE3bzhVaVVQZUpVd2lZaTVKc3dWc0hfOC1BVkpiOG5LVl9FdUpPU3RSckZseHVwUEVoU3VlQnBGQ2I3YWxvR2FKRHRNeWpISE9STDU5NDN5bjlNbmtwMzhJV1c5ZFdLeVFJM29ZYzltTGpmQkNKbmkzWVpRS2lQbm05NnpNMk1SeFI?oc=5",
+    "source": "markets",
+    "published": "2026-12-11T12:21",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Iran threats loom over ex-Trump adviser John Bolton's impending prison term - Reuters",
@@ -77,7 +111,7 @@
     "published": "2026-12-11T12:18",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
@@ -89,7 +123,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "US Senate poised to pass spending bill to avert government shutdown - Reuters",
@@ -102,7 +136,7 @@
       "US30"
     ],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Last-mile delivery companies gain ground as retailers diversify carriers",
@@ -112,7 +146,7 @@
     "published": "2026-12-11T12:00",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Ledger says Bitcoin Taproot flaw was patched in November",
@@ -124,7 +158,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
@@ -144,7 +178,7 @@
     "published": "2026-12-11T11:34",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Solana under pressure as growth fears mount, but improving geopolitical outlook could turn the tide",
@@ -158,7 +192,7 @@
       "GLOBAL"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "French PM rams another budget bill through parliament after surviving no-confidence votes - Reuters",
@@ -168,7 +202,7 @@
     "published": "2026-12-11T11:21",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "UN chief encouraged after Cyprus leaders agree to open more border crossings - Reuters",
@@ -178,7 +212,7 @@
     "published": "2026-12-11T11:17",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
@@ -188,7 +222,7 @@
     "published": "2026-12-11T11:16",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "THORChain proposal offers nodes a way to turn away illicit funds",
@@ -198,7 +232,7 @@
     "published": "2026-12-11T11:08",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
@@ -210,7 +244,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "FX chart of the day: USD/JPY down but buyers aren't throwing in the towel just yet",
@@ -238,7 +272,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Indian rupee gains on week as oil prices drop, AI worries draw foreign flows - Reuters",
@@ -251,7 +285,7 @@
       "BRENT"
     ],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Dollar set for seventh consecutive weekly rise as investors sour on AI trade - Reuters",
@@ -263,7 +297,7 @@
       "USD"
     ],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
@@ -275,7 +309,7 @@
       "GE40"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Four killed in Kyiv car blast, police say - Reuters",
@@ -285,7 +319,7 @@
     "published": "2026-12-11T09:58",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
@@ -295,7 +329,7 @@
     "published": "2026-12-11T09:56",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Ethereum caught between hawkish Fed and hopes of Middle East de-escalation. What's next?",
@@ -318,7 +352,7 @@
     "published": "2026-12-11T09:14",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
@@ -328,7 +362,7 @@
     "published": "2026-12-11T09:00",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Indonesia parliament picks agriculture minister as new vice president - Reuters",
@@ -338,7 +372,7 @@
     "published": "2026-12-11T08:11",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "The challenges awaiting Gadi Eisenkot, Israel's new leader - Reuters",
@@ -348,7 +382,7 @@
     "published": "2026-12-11T07:59",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T12:04:10+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Bitcoin extends losses as AI financing fears hit Asian stocks",
@@ -360,7 +394,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "US House backs resolution seeking to end Iran war - Reuters",
@@ -370,7 +404,7 @@
     "published": "2026-12-11T07:54",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "China's Xi will attend G20 summit in Florida, Beijing says - Reuters",
@@ -383,7 +417,7 @@
       "CNY"
     ],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "China, Britain agree to expand military cooperation - Reuters",
@@ -396,7 +430,7 @@
       "CNY"
     ],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Putin sticks to Ukraine war demands as Russians ask when it will end - Reuters",
@@ -406,7 +440,7 @@
     "published": "2026-12-11T07:10",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Netanyahu may face October 7 reckoning as Eisenkot lines up state probe - Reuters",
@@ -416,7 +450,7 @@
     "published": "2026-12-11T06:59",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government - Reuters",
@@ -436,7 +470,7 @@
     "published": "2026-12-11T06:52",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "No one is immune: New Zealand central bank pulls website offline, citing vulnerabilities",
@@ -448,7 +482,7 @@
       "NZD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks - Reuters",
@@ -474,7 +508,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
@@ -487,7 +521,7 @@
       "US100"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
@@ -500,7 +534,7 @@
       "XRPUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "South Africa offers US minerals deal, LNG buys to reset ties, FT reports - Reuters",
@@ -510,7 +544,7 @@
     "published": "2026-12-11T05:21",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "KuCoin calls EU sanctions plan confusing, says it was never heard",
@@ -520,7 +554,7 @@
     "published": "2026-12-11T05:09",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
@@ -532,7 +566,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "investingLive Asia-Pacific market news: Asia catches Wall Street's perfect storm",
@@ -581,7 +615,7 @@
     "published": "2026-12-11T03:51",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
@@ -591,7 +625,7 @@
     "published": "2026-12-11T02:43",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Texas grid operator disqualifies 18 data center projects after review - Reuters",
@@ -601,7 +635,7 @@
     "published": "2026-12-11T01:19",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
@@ -614,7 +648,7 @@
       "ETHUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Ledger users warned of potential Bitcoin Taproot security flaw",
@@ -626,7 +660,83 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
+  },
+  {
+    "headline": "Indonesia's Parliament is choosing a new VP as president seeks to fend off challenges to his power",
+    "snippet": "Indonesian lawmakers are holding a special session to elect a new vice president.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-11 04:24:00",
+    "tags": [],
+    "collected_at": "2026-12-11T16:24:53+00:00"
+  },
+  {
+    "headline": "China promotes its model of desertification control in Mongolia",
+    "snippet": "Many Chinese delegates at UNCCD COP17 emphasised top-down, technological solutions, while Chinese civil society invoked community-based resource management.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-11 04:24:00",
+    "tags": [
+      "AUD",
+      "CNY",
+      "US500",
+      "US30"
+    ],
+    "collected_at": "2026-12-11T16:24:53+00:00"
+  },
+  {
+    "headline": "Festive tractor run returns with special guests and £10,000 fundraising goal",
+    "snippet": "CLAAS Western Festive Farmers tractor run returns to Wiltshire on December 19, with 44+ decorated tractors aiming to raise £10,000 for MND support.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-11 04:24:00",
+    "tags": [],
+    "collected_at": "2026-12-11T16:24:53+00:00"
+  },
+  {
+    "headline": "Punch The Monkey Dies, Japan's Ichikawa Zoo Announces",
+    "snippet": "(MENAFN - Khaleej Times) Punch the baby snow monkey, whose cuddling of a stuffed orangutan captured hearts around the world, died on Friday, a zoo in Ichikawa city, near Tokyo, said. The zoo ...",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-11 04:24:00",
+    "tags": [
+      "USD",
+      "JPY"
+    ],
+    "collected_at": "2026-12-11T16:24:53+00:00"
+  },
+  {
+    "headline": "Indian Wrestler Vinesh Phogat Banned For 6 Months, Stalling Comeback Efforts",
+    "snippet": "(MENAFN - Khaleej Times) Indian wrestler Vinesh Phogat, who spearheaded protests against the country's wrestling federation three years ago, has been suspended for six months, dealing a fresh blow ...",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-11 04:24:00",
+    "tags": [
+      "USD"
+    ],
+    "collected_at": "2026-12-11T16:24:53+00:00"
+  },
+  {
+    "headline": "US House Demands End To Iran War In Fresh Rebuke To Trump",
+    "snippet": "(MENAFN - Khaleej Times) The US House of Representatives voted Thursday to demand an end to President Donald Trump's war with Iran, delivering a fresh, largely symbolic rebuke in the first ...",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-11 04:24:00",
+    "tags": [],
+    "collected_at": "2026-12-11T16:24:53+00:00"
+  },
+  {
+    "headline": "At least 17 state unemployment systems struck by AI cyberattacks",
+    "snippet": "A spree of cyberattacks driven by artificial intelligence has hit unemployment systems in states across the country, causing outages and forcing some states to take down their websites.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-11 04:24:00",
+    "tags": [
+      "US500",
+      "US30"
+    ],
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Pistons crush East-leading 76ers after long layoff",
@@ -778,7 +888,7 @@
     "published": "2026-12-10T23:50",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "S&P 500 futures today: Three trade ideas for prop traders",
@@ -800,7 +910,7 @@
     "published": "2026-12-10T23:29",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill - Reuters",
@@ -823,7 +933,7 @@
     "published": "2026-12-10T23:16",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Stocks sell off with AI shares, bonds get safe-haven bid - Reuters",
@@ -833,7 +943,7 @@
     "published": "2026-12-10T23:00",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Don McLean, who sang folk-rock epic 'American Pie', dies at 81 - Reuters",
@@ -843,7 +953,7 @@
     "published": "2026-12-10T22:57",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Venezuela says no significant damage from shallow quake, logged as 4.6 magnitude by USGS - Reuters",
@@ -853,7 +963,7 @@
     "published": "2026-12-10T22:49",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "FTSE 100 ends lower as financial, commodity-linked stocks drag - Reuters",
@@ -920,7 +1030,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "New York law firm Cahill to merge with Hogan Lovells Cadwalader - Reuters",
@@ -950,7 +1060,7 @@
     "published": "2026-12-10T21:14",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Salman Rushdie attacker is sentenced to additional 10 years in prison - Reuters",
@@ -1005,7 +1115,7 @@
       "ETHUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
@@ -1047,7 +1157,7 @@
     "published": "2026-12-10T20:05",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Crypto has more blockchains than it can pay for. 2027 might close more of them",
@@ -1057,7 +1167,7 @@
     "published": "2026-12-10T19:55",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "EU to sanction 3 Iranians, entity over French supermarket cyber attack, diplomats say - Reuters",
@@ -1111,7 +1221,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-11T14:29:11+00:00"
+    "collected_at": "2026-12-11T16:24:53+00:00"
   },
   {
     "headline": "Nvidia stock sinks below where it stood before Huang’s surprise comeback",
@@ -4273,120 +4383,5 @@
     "tags": [],
     "kind": "general",
     "collected_at": "2026-12-09T05:02:01+00:00"
-  },
-  {
-    "headline": "Bitcoin Technicals: Bitcoin remains between support near $40K and resistance under $50K",
-    "snippet": "<p>Bitcoin bounced after Friday’s selloff carried into Saturday, taking the price down to $40,782. That low came at the upper edge of a swing area between $39,531 and $40,782 that dates back to late 2023 and early 2024 (see the daily chart below). Buyers leaned against the area, where risk could be ",
-    "url": "https://investinglive.com/cryptocurrency/bitcoin-technicals-bitcoin-remains-between-support-near-40k-and-resistance-under-50k/",
-    "source": "markets",
-    "published": "2026-12-08T14:30",
-    "tags": [
-      "BTCUSD",
-      "US500",
-      "US30"
-    ],
-    "kind": "crypto",
-    "collected_at": "2026-12-08T20:37:09+00:00"
-  },
-  {
-    "headline": "What plans does Germany's far-right AfD have for Saxony-Anhalt? - Reuters",
-    "snippet": "What plans does Germany's far-right AfD have for Saxony-Anhalt? Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWTMtV3cxa0hmbGp0Z2VlU1BEYS1ORjctY1ZNQ0EySDJ0T2o5am9DaUxyU2tTclpCaTQwTXZhQTZzTGJDcG80LTgyU2JOY0stbU5VbVg5cXRCMGxJeXljZk1ZUm4wRExHVW5fY0dTc1RmcHJxdkNJZEc1TmpnVEQ2X21PQVhER3hIdXFZLU9XRmR5dUhISGkxelRLSzRwajJma2N6UWZtWXYyTm14VWNBLUVyVGxnSDQ?oc=5",
-    "source": "markets",
-    "published": "2026-12-08T14:27",
-    "tags": [
-      "EUR"
-    ],
-    "kind": "general",
-    "collected_at": "2026-12-09T05:02:01+00:00"
-  },
-  {
-    "headline": "EU earmarks 19 strategic critical mineral projects outside the bloc - Reuters",
-    "snippet": "EU earmarks 19 strategic critical mineral projects outside the bloc Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1RucUd1ZmNDalJ0ZFB4eDNlZUNEeDFjeU9MUGxFRDJPeDlmd19qUFlNanhoOEZMY0pBVmlER2JTeEhOeDN0Z1hkS0FQQmstV3FxVTkwLUFFWGF0SU9FaXJsTTNySE9jWmwtUGpHSkRwT2g3Nkl0Mkg5NmQ4WkRnUllyb1d6UG1QWkFBMGd5NkJ1Rk9JWHh0amZiVTZ5UjNXMjBtelhlRVhyRU5zaDlmVA?oc=5",
-    "source": "markets",
-    "published": "2026-12-08T14:27",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-09T05:02:01+00:00"
-  },
-  {
-    "headline": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny",
-    "snippet": "",
-    "url": "https://www.coindesk.com/policy/2026/12/08/the-crypto-congress-honeymoon-is-over-next-up-in-2027-scrutiny",
-    "source": "markets",
-    "published": "2026-12-08T14:21",
-    "tags": [],
-    "kind": "crypto",
-    "collected_at": "2026-12-09T07:32:40+00:00"
-  },
-  {
-    "headline": "ECB to start Pontes testing on May 3, 2027, as participants reach 34",
-    "snippet": "A mid-2027 upgrade will add settlement finality in the Eurosystem DLT and extend settlement hours. The Appia blueprint is targeted for later 2028.",
-    "url": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "markets",
-    "published": "2026-12-08T14:20",
-    "tags": [
-      "EUR"
-    ],
-    "kind": "crypto",
-    "collected_at": "2026-12-09T07:32:40+00:00"
-  },
-  {
-    "headline": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine - Reuters",
-    "snippet": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM1pjUFFIR2d4ckNHVjN3dW1Zb2dmQnVjWm91cWh6TEYtSGhISjFTME84Qms4ejVpN3hBY3VrbjFhejFCZG83dFNvYk5ZWFJwVV9kakxjSTJ1dS1OSF9yRWtBamRIZmFuQ1lHeVBkUnVzUHM0OUF6YXdfbjFBMDU2anpLNGQ4aWR3UE8xb1oycnNxZjVOVG5iVXpiRUtReVkzc3BmRXRFUENBSVNSMXRPNnNneFZxb2dnZjlXWmh6QndNbjIta29NQnRB?oc=5",
-    "source": "markets",
-    "published": "2026-12-08T14:19",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-09T05:02:01+00:00"
-  },
-  {
-    "headline": "Jim Cramer's Top 10 things to watch in the stock market Tuesday",
-    "snippet": "Stock futures are bouncing back, and Johnson & Johnson holds an investor day.",
-    "url": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
-    "source": "markets",
-    "published": "2026-12-08T14:08",
-    "tags": [
-      "US500"
-    ],
-    "kind": "general",
-    "collected_at": "2026-12-09T02:25:21+00:00"
-  },
-  {
-    "headline": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
-    "snippet": "Amazon signs Kai Cenat to a multiyear creator deal spanning Twitch, Prime Video, original shows, livestreams and ad sales.",
-    "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
-    "source": "markets",
-    "published": "2026-12-08T14:00",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-09T00:10:44+00:00"
-  },
-  {
-    "headline": "KKR's Eric Mogelof: The Blue Wave won't stop the rising tide of alts",
-    "snippet": "Eric Mogelof, head of global client solutions at KKR, on why the long-term growth of alternative investments is likely to continue.",
-    "url": "https://www.cnbc.com/2026/12/08/kkrs-eric-mogelof-the-blue-wave-wont-stop-the-rising-tide-of-alts.html",
-    "source": "markets",
-    "published": "2026-12-08T14:00",
-    "tags": [
-      "GLOBAL"
-    ],
-    "kind": "general",
-    "collected_at": "2026-12-09T00:10:44+00:00"
-  },
-  {
-    "headline": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
-    "snippet": "",
-    "url": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
-    "source": "markets",
-    "published": "2026-12-08T13:56",
-    "tags": [
-      "XAUUSD",
-      "ETHUSD"
-    ],
-    "kind": "crypto",
-    "collected_at": "2026-12-09T07:32:40+00:00"
   }
 ]
