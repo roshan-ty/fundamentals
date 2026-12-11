@@ -34997,7 +34997,7 @@
     "impact": "High",
     "forecast": "0.2%",
     "previous": "0.3%",
-    "actual": "",
+    "actual": "0.24",
     "revision": "",
     "source": "ff-feed"
   },
@@ -35008,7 +35008,7 @@
     "impact": "High",
     "forecast": "0.3%",
     "previous": "0.6%",
-    "actual": "",
+    "actual": "-0.08",
     "revision": "",
     "source": "ff-feed"
   },
@@ -46807,6 +46807,16 @@
     "previous": "",
     "actual": "",
     "source": "te"
+  },
+  {
+    "title": "Initial Jobless Claims",
+    "country": "USD",
+    "date_utc": "2026-12-05T00:00:00+00:00",
+    "impact": "Medium",
+    "actual": "193000.0",
+    "previous": "181000.0",
+    "source_series": "ICSA",
+    "period": "2026-12-05"
   },
   {
     "title": "Reuters Tankan Index DEC",

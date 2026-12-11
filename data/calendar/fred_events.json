@@ -2390,6 +2390,26 @@
     "period": "2026-10-31"
   },
   {
+    "title": "CPI m/m",
+    "country": "USD",
+    "date_utc": "2026-11-01T00:00:00+00:00",
+    "impact": "High",
+    "actual": "-0.08",
+    "previous": "",
+    "source_series": "CPIAUCSL",
+    "period": "2026-11-01"
+  },
+  {
+    "title": "Core CPI m/m",
+    "country": "USD",
+    "date_utc": "2026-11-01T00:00:00+00:00",
+    "impact": "High",
+    "actual": "0.24",
+    "previous": "",
+    "source_series": "CPILFESL",
+    "period": "2026-11-01"
+  },
+  {
     "title": "Non-Farm Employment Change",
     "country": "USD",
     "date_utc": "2026-11-01T00:00:00+00:00",
@@ -2448,5 +2468,15 @@
     "previous": "191000.0",
     "source_series": "ICSA",
     "period": "2026-11-28"
+  },
+  {
+    "title": "Initial Jobless Claims",
+    "country": "USD",
+    "date_utc": "2026-12-05T00:00:00+00:00",
+    "impact": "Medium",
+    "actual": "193000.0",
+    "previous": "181000.0",
+    "source_series": "ICSA",
+    "period": "2026-12-05"
   }
 ]
