@@ -1,343 +1,343 @@
 {
   "meta": {
-    "updated": "2026-12-11T12:04:10+00:00",
+    "updated": "2026-12-12T06:37:25+00:00",
     "note": "COT positioning tilt (secondary bias input)"
   },
   "instruments": {
     "JP225": {
       "sym": "JP225",
       "market": "NIKKEI STOCK AVERAGE YEN DENOM",
-      "latest_week": "2026-12-01",
+      "latest_week": "2026-12-08",
       "tilt": {
-        "tilt": 1,
-        "net": 214.0,
-        "delta": 119.0,
-        "noncomm_long": 6015.0,
-        "noncomm_short": 5801.0,
-        "change_long": 1062.0,
-        "change_short": 943.0,
-        "week": "2026-12-01",
-        "note": "non-commercial net exposure expanded"
+        "tilt": -1,
+        "net": -627.0,
+        "delta": -841.0,
+        "noncomm_long": 5383.0,
+        "noncomm_short": 6010.0,
+        "change_long": -632.0,
+        "change_short": 209.0,
+        "week": "2026-12-08",
+        "note": "non-commercial net exposure shrank"
       },
       "positions": {
-        "report_date": "2026-12-01",
-        "long": 6015.0,
-        "short": 5801.0
+        "report_date": "2026-12-08",
+        "long": 5383.0,
+        "short": 6010.0
       }
     },
     "AUD": {
       "sym": "AUD",
       "market": "AUSTRALIAN DOLLAR",
-      "latest_week": "2026-12-01",
+      "latest_week": "2026-12-08",
       "tilt": {
         "tilt": 1,
-        "net": -176756.0,
-        "delta": 8072.0,
-        "noncomm_long": 56548.0,
-        "noncomm_short": 233304.0,
-        "change_long": -14609.0,
-        "change_short": -32212.0,
-        "week": "2026-12-01",
+        "net": -95822.0,
+        "delta": 71559.0,
+        "noncomm_long": 54173.0,
+        "noncomm_short": 149995.0,
+        "change_long": -7304.0,
+        "change_short": -78863.0,
+        "week": "2026-12-08",
         "note": "non-commercial net exposure expanded"
       },
       "positions": {
-        "report_date": "2026-12-01",
-        "long": 56548.0,
-        "short": 233304.0
+        "report_date": "2026-12-08",
+        "long": 54173.0,
+        "short": 149995.0
       }
     },
     "BRL": {
       "sym": "BRL",
       "market": "BRAZILIAN REAL",
-      "latest_week": "2026-12-01",
+      "latest_week": "2026-12-08",
       "tilt": {
-        "tilt": 1,
-        "net": 42424.0,
-        "delta": 3898.0,
-        "noncomm_long": 71147.0,
-        "noncomm_short": 28723.0,
-        "change_long": -2595.0,
-        "change_short": -6493.0,
-        "week": "2026-12-01",
-        "note": "non-commercial net exposure expanded"
+        "tilt": -1,
+        "net": 16486.0,
+        "delta": -25938.0,
+        "noncomm_long": 50455.0,
+        "noncomm_short": 33969.0,
+        "change_long": -20692.0,
+        "change_short": 5246.0,
+        "week": "2026-12-08",
+        "note": "non-commercial net exposure shrank"
       },
       "positions": {
-        "report_date": "2026-12-01",
-        "long": 71147.0,
-        "short": 28723.0
+        "report_date": "2026-12-08",
+        "long": 50455.0,
+        "short": 33969.0
       }
     },
     "EUR": {
       "sym": "EUR",
-      "market": "EURO FX/BRITISH POUND XRATE",
-      "latest_week": "2026-12-01",
+      "market": "EURO FX/JAPANESE YEN XRATE",
+      "latest_week": "2026-12-08",
       "tilt": {
-        "tilt": 1,
-        "net": -134729.0,
-        "delta": 22213.0,
-        "noncomm_long": 199621.0,
-        "noncomm_short": 334350.0,
-        "change_long": -22.0,
-        "change_short": -22235.0,
-        "week": "2026-12-01",
-        "note": "non-commercial net exposure expanded"
+        "tilt": -1,
+        "net": -118753.0,
+        "delta": -23659.0,
+        "noncomm_long": 184531.0,
+        "noncomm_short": 303284.0,
+        "change_long": -15090.0,
+        "change_short": -31066.0,
+        "week": "2026-12-08",
+        "note": "non-commercial net exposure shrank"
       },
       "positions": {
-        "report_date": "2026-12-01",
-        "long": 199621.0,
-        "short": 334350.0
-      }
-    },
-    "GBP": {
-      "sym": "GBP",
-      "market": "EURO FX/BRITISH POUND XRATE",
-      "latest_week": "2026-12-01",
-      "tilt": {
-        "tilt": 1,
-        "net": -36015.0,
-        "delta": 7980.0,
-        "noncomm_long": 65930.0,
-        "noncomm_short": 101945.0,
-        "change_long": -463.0,
-        "change_short": -1061.0,
-        "week": "2026-12-01",
-        "note": "non-commercial net exposure expanded"
-      },
-      "positions": {
-        "report_date": "2026-12-01",
-        "long": 65930.0,
-        "short": 101945.0
+        "report_date": "2026-12-08",
+        "long": 184531.0,
+        "short": 303284.0
       }
     },
     "JPY": {
       "sym": "JPY",
       "market": "EURO FX/JAPANESE YEN XRATE",
-      "latest_week": "2026-12-01",
+      "latest_week": "2026-12-08",
       "tilt": {
         "tilt": -1,
-        "net": 85643.0,
-        "delta": -54591.0,
-        "noncomm_long": 235518.0,
-        "noncomm_short": 149875.0,
-        "change_long": -39508.0,
-        "change_short": 15084.0,
-        "week": "2026-12-01",
+        "net": 38402.0,
+        "delta": -52213.0,
+        "noncomm_long": 171171.0,
+        "noncomm_short": 132769.0,
+        "change_long": -64347.0,
+        "change_short": -17106.0,
+        "week": "2026-12-08",
         "note": "non-commercial net exposure shrank"
       },
       "positions": {
-        "report_date": "2026-12-01",
-        "long": 235518.0,
-        "short": 149875.0
+        "report_date": "2026-12-08",
+        "long": 171171.0,
+        "short": 132769.0
       }
     },
-    "MXN": {
-      "sym": "MXN",
-      "market": "MEXICAN PESO",
-      "latest_week": "2026-12-01",
+    "GBP": {
+      "sym": "GBP",
+      "market": "EURO FX/BRITISH POUND XRATE",
+      "latest_week": "2026-12-08",
       "tilt": {
         "tilt": 1,
-        "net": 27410.0,
-        "delta": 1803.0,
-        "noncomm_long": 101058.0,
-        "noncomm_short": 73648.0,
-        "change_long": 3197.0,
-        "change_short": 1393.0,
-        "week": "2026-12-01",
+        "net": -10735.0,
+        "delta": 35812.0,
+        "noncomm_long": 88842.0,
+        "noncomm_short": 99577.0,
+        "change_long": 22912.0,
+        "change_short": -2368.0,
+        "week": "2026-12-08",
         "note": "non-commercial net exposure expanded"
       },
       "positions": {
-        "report_date": "2026-12-01",
-        "long": 101058.0,
-        "short": 73648.0
-      }
-    },
-    "CHF": {
-      "sym": "CHF",
-      "market": "SWISS FRANC",
-      "latest_week": "2026-12-01",
-      "tilt": {
-        "tilt": -1,
-        "net": -10327.0,
-        "delta": -4616.0,
-        "noncomm_long": 24713.0,
-        "noncomm_short": 35040.0,
-        "change_long": -11127.0,
-        "change_short": -6511.0,
-        "week": "2026-12-01",
-        "note": "non-commercial net exposure shrank"
-      },
-      "positions": {
-        "report_date": "2026-12-01",
-        "long": 24713.0,
-        "short": 35040.0
-      }
-    },
-    "CAD": {
-      "sym": "CAD",
-      "market": "CANADIAN DOLLAR",
-      "latest_week": "2026-12-01",
-      "tilt": {
-        "tilt": -1,
-        "net": -65095.0,
-        "delta": -30482.0,
-        "noncomm_long": 70597.0,
-        "noncomm_short": 135692.0,
-        "change_long": -41148.0,
-        "change_short": -11024.0,
-        "week": "2026-12-01",
-        "note": "non-commercial net exposure shrank"
-      },
-      "positions": {
-        "report_date": "2026-12-01",
-        "long": 70597.0,
-        "short": 135692.0
-      }
-    },
-    "XAUUSD": {
-      "sym": "XAUUSD",
-      "market": "GOLD",
-      "latest_week": "2026-12-01",
-      "tilt": {
-        "tilt": -1,
-        "net": 151238.0,
-        "delta": -147.0,
-        "noncomm_long": 205002.0,
-        "noncomm_short": 53764.0,
-        "change_long": 2295.0,
-        "change_short": 8406.0,
-        "week": "2026-12-01",
-        "note": "non-commercial net exposure shrank"
-      },
-      "positions": {
-        "report_date": "2026-12-01",
-        "long": 205002.0,
-        "short": 53764.0
-      }
-    },
-    "COPPER": {
-      "sym": "COPPER",
-      "market": "COPPER- #1",
-      "latest_week": "2026-12-01",
-      "tilt": {
-        "tilt": -1,
-        "net": 8199.0,
-        "delta": -2024.0,
-        "noncomm_long": 63659.0,
-        "noncomm_short": 55460.0,
-        "change_long": -3149.0,
-        "change_short": -1741.0,
-        "week": "2026-12-01",
-        "note": "non-commercial net exposure shrank"
-      },
-      "positions": {
-        "report_date": "2026-12-01",
-        "long": 63659.0,
-        "short": 55460.0
-      }
-    },
-    "XAGUSD": {
-      "sym": "XAGUSD",
-      "market": "SILVER",
-      "latest_week": "2026-12-01",
-      "tilt": {
-        "tilt": -1,
-        "net": 11517.0,
-        "delta": -4322.0,
-        "noncomm_long": 32124.0,
-        "noncomm_short": 20607.0,
-        "change_long": -384.0,
-        "change_short": 1121.0,
-        "week": "2026-12-01",
-        "note": "non-commercial net exposure shrank"
-      },
-      "positions": {
-        "report_date": "2026-12-01",
-        "long": 32124.0,
-        "short": 20607.0
-      }
-    },
-    "XPTUSD": {
-      "sym": "XPTUSD",
-      "market": "PLATINUM",
-      "latest_week": "2026-12-01",
-      "tilt": {
-        "tilt": -1,
-        "net": 4073.0,
-        "delta": -1777.0,
-        "noncomm_long": 30467.0,
-        "noncomm_short": 26394.0,
-        "change_long": -1219.0,
-        "change_short": 558.0,
-        "week": "2026-12-01",
-        "note": "non-commercial net exposure shrank"
-      },
-      "positions": {
-        "report_date": "2026-12-01",
-        "long": 30467.0,
-        "short": 26394.0
-      }
-    },
-    "XPDUSD": {
-      "sym": "XPDUSD",
-      "market": "PALLADIUM",
-      "latest_week": "2026-12-01",
-      "tilt": {
-        "tilt": -1,
-        "net": -13329.0,
-        "delta": -122.0,
-        "noncomm_long": 10583.0,
-        "noncomm_short": 23912.0,
-        "change_long": -26.0,
-        "change_short": 97.0,
-        "week": "2026-12-01",
-        "note": "non-commercial net exposure shrank"
-      },
-      "positions": {
-        "report_date": "2026-12-01",
-        "long": 10583.0,
-        "short": 23912.0
+        "report_date": "2026-12-08",
+        "long": 88842.0,
+        "short": 99577.0
       }
     },
     "BRENT": {
       "sym": "BRENT",
       "market": "BRENT LAST DAY",
-      "latest_week": "2026-12-01",
+      "latest_week": "2026-12-08",
       "tilt": {
         "tilt": -1,
-        "net": -38216.0,
-        "delta": -1119.0,
-        "noncomm_long": 31876.0,
-        "noncomm_short": 70092.0,
-        "change_long": 693.0,
-        "change_short": 1813.0,
-        "week": "2026-12-01",
+        "net": -41234.0,
+        "delta": -3018.0,
+        "noncomm_long": 28591.0,
+        "noncomm_short": 69825.0,
+        "change_long": -2087.0,
+        "change_short": -624.0,
+        "week": "2026-12-08",
         "note": "non-commercial net exposure shrank"
       },
       "positions": {
-        "report_date": "2026-12-01",
-        "long": 31876.0,
-        "short": 70092.0
+        "report_date": "2026-12-08",
+        "long": 28591.0,
+        "short": 69825.0
       }
     },
     "OIL": {
       "sym": "OIL",
       "market": "CRUDE OIL, LIGHT SWEET-WTI",
-      "latest_week": "2026-12-01",
+      "latest_week": "2026-12-08",
+      "tilt": {
+        "tilt": -1,
+        "net": -3701.0,
+        "delta": -8780.0,
+        "noncomm_long": 62758.0,
+        "noncomm_short": 66459.0,
+        "change_long": -3791.0,
+        "change_short": 4989.0,
+        "week": "2026-12-08",
+        "note": "non-commercial net exposure shrank"
+      },
+      "positions": {
+        "report_date": "2026-12-08",
+        "long": 62758.0,
+        "short": 66459.0
+      }
+    },
+    "XPDUSD": {
+      "sym": "XPDUSD",
+      "market": "PALLADIUM",
+      "latest_week": "2026-12-08",
       "tilt": {
         "tilt": 1,
-        "net": 5079.0,
-        "delta": 23434.0,
-        "noncomm_long": 66549.0,
-        "noncomm_short": 61470.0,
-        "change_long": -4585.0,
-        "change_short": -8225.0,
-        "week": "2026-12-01",
+        "net": -12396.0,
+        "delta": 730.0,
+        "noncomm_long": 10157.0,
+        "noncomm_short": 22553.0,
+        "change_long": -425.0,
+        "change_short": -1359.0,
+        "week": "2026-12-08",
         "note": "non-commercial net exposure expanded"
       },
       "positions": {
-        "report_date": "2026-12-01",
-        "long": 66549.0,
-        "short": 61470.0
+        "report_date": "2026-12-08",
+        "long": 10157.0,
+        "short": 22553.0
+      }
+    },
+    "XPTUSD": {
+      "sym": "XPTUSD",
+      "market": "PLATINUM",
+      "latest_week": "2026-12-08",
+      "tilt": {
+        "tilt": -1,
+        "net": 3074.0,
+        "delta": -1319.0,
+        "noncomm_long": 31516.0,
+        "noncomm_short": 28442.0,
+        "change_long": 1049.0,
+        "change_short": 2048.0,
+        "week": "2026-12-08",
+        "note": "non-commercial net exposure shrank"
+      },
+      "positions": {
+        "report_date": "2026-12-08",
+        "long": 31516.0,
+        "short": 28442.0
+      }
+    },
+    "XAGUSD": {
+      "sym": "XAGUSD",
+      "market": "SILVER",
+      "latest_week": "2026-12-08",
+      "tilt": {
+        "tilt": -1,
+        "net": 9043.0,
+        "delta": -5484.0,
+        "noncomm_long": 31109.0,
+        "noncomm_short": 22066.0,
+        "change_long": -1015.0,
+        "change_short": 1459.0,
+        "week": "2026-12-08",
+        "note": "non-commercial net exposure shrank"
+      },
+      "positions": {
+        "report_date": "2026-12-08",
+        "long": 31109.0,
+        "short": 22066.0
+      }
+    },
+    "COPPER": {
+      "sym": "COPPER",
+      "market": "COPPER- #1",
+      "latest_week": "2026-12-08",
+      "tilt": {
+        "tilt": 1,
+        "net": 11814.0,
+        "delta": 3628.0,
+        "noncomm_long": 64410.0,
+        "noncomm_short": 52596.0,
+        "change_long": 784.0,
+        "change_short": -2844.0,
+        "week": "2026-12-08",
+        "note": "non-commercial net exposure expanded"
+      },
+      "positions": {
+        "report_date": "2026-12-08",
+        "long": 64410.0,
+        "short": 52596.0
+      }
+    },
+    "XAUUSD": {
+      "sym": "XAUUSD",
+      "market": "GOLD",
+      "latest_week": "2026-12-08",
+      "tilt": {
+        "tilt": 1,
+        "net": 156456.0,
+        "delta": 11600.0,
+        "noncomm_long": 204137.0,
+        "noncomm_short": 47681.0,
+        "change_long": 6165.0,
+        "change_short": -5435.0,
+        "week": "2026-12-08",
+        "note": "non-commercial net exposure expanded"
+      },
+      "positions": {
+        "report_date": "2026-12-08",
+        "long": 204137.0,
+        "short": 47681.0
+      }
+    },
+    "CAD": {
+      "sym": "CAD",
+      "market": "CANADIAN DOLLAR",
+      "latest_week": "2026-12-08",
+      "tilt": {
+        "tilt": -1,
+        "net": -105031.0,
+        "delta": -40804.0,
+        "noncomm_long": 30914.0,
+        "noncomm_short": 135945.0,
+        "change_long": -39683.0,
+        "change_short": 253.0,
+        "week": "2026-12-08",
+        "note": "non-commercial net exposure shrank"
+      },
+      "positions": {
+        "report_date": "2026-12-08",
+        "long": 30914.0,
+        "short": 135945.0
+      }
+    },
+    "CHF": {
+      "sym": "CHF",
+      "market": "SWISS FRANC",
+      "latest_week": "2026-12-08",
+      "tilt": {
+        "tilt": -1,
+        "net": -20487.0,
+        "delta": -12235.0,
+        "noncomm_long": 7764.0,
+        "noncomm_short": 28251.0,
+        "change_long": -17407.0,
+        "change_short": -5172.0,
+        "week": "2026-12-08",
+        "note": "non-commercial net exposure shrank"
+      },
+      "positions": {
+        "report_date": "2026-12-08",
+        "long": 7764.0,
+        "short": 28251.0
+      }
+    },
+    "MXN": {
+      "sym": "MXN",
+      "market": "MEXICAN PESO",
+      "latest_week": "2026-12-08",
+      "tilt": {
+        "tilt": -1,
+        "net": 21174.0,
+        "delta": -6212.0,
+        "noncomm_long": 104589.0,
+        "noncomm_short": 83415.0,
+        "change_long": 3531.0,
+        "change_short": 9767.0,
+        "week": "2026-12-08",
+        "note": "non-commercial net exposure shrank"
+      },
+      "positions": {
+        "report_date": "2026-12-08",
+        "long": 104589.0,
+        "short": 83415.0
       }
     },
     "CNY": {

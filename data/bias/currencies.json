@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-11T12:04:10+00:00",
+    "updated": "2026-12-12T06:37:25+00:00",
     "method": "verdict v3 (forecast-first, released-only)"
   },
   "currencies": {
@@ -16,9 +16,9 @@
         {
           "dataPoint": "2-Year Treasury Yield (21-day trend)",
           "title": "2-Year Treasury Yield",
-          "period": "2026-12-09T00:00:00+00:00",
+          "period": "2026-12-10T00:00:00+00:00",
           "actual": "4.78",
-          "previous": "4.76",
+          "previous": "4.77",
           "forecast": "",
           "direction": "higher_is_bullish",
           "verdict": "bullish",
@@ -1191,11 +1191,11 @@
     "dxy_sig": 0,
     "m2_sig": 1,
     "china_pmi_sig": 0,
-    "yield2y_sig": 1,
+    "yield2y_sig": 0,
     "oil_direction": "flat",
     "risk_mode": "flat",
     "yield2y_level": 4.78,
-    "yield2y_sma": 4.757,
+    "yield2y_sma": 4.768,
     "dxy_level": 104.89,
     "gold_level": 4390.39382
   }
