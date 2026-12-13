@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-13T05:18:33+00:00",
+    "updated": "2026-12-13T10:04:49+00:00",
     "note": "COT positioning tilt (secondary bias input)"
   },
   "instruments": {
@@ -115,19 +115,19 @@
       "latest_week": "2026-12-08",
       "tilt": {
         "tilt": 1,
-        "net": -20065.0,
-        "delta": 26482.0,
-        "noncomm_long": 85513.0,
-        "noncomm_short": 105578.0,
-        "change_long": 23384.0,
-        "change_short": -3098.0,
+        "net": -10735.0,
+        "delta": 35812.0,
+        "noncomm_long": 88842.0,
+        "noncomm_short": 99577.0,
+        "change_long": 22912.0,
+        "change_short": -2368.0,
         "week": "2026-12-08",
         "note": "non-commercial net exposure expanded"
       },
       "positions": {
         "report_date": "2026-12-08",
-        "long": 85513.0,
-        "short": 105578.0
+        "long": 88842.0,
+        "short": 99577.0
       }
     },
     "BRENT": {
