@@ -1584,7 +1584,7 @@
     "country": "USD",
     "date_utc": "2026-07-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "-0.34",
+    "actual": "-0.31",
     "previous": "",
     "source_series": "PPIACO",
     "period": "2026-07-01"
@@ -1594,7 +1594,7 @@
     "country": "USD",
     "date_utc": "2026-07-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "0.28",
+    "actual": "0.33",
     "previous": "",
     "source_series": "PPIFES",
     "period": "2026-07-01"
@@ -1814,7 +1814,7 @@
     "country": "USD",
     "date_utc": "2026-08-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "0.94",
+    "actual": "0.98",
     "previous": "",
     "source_series": "PPIACO",
     "period": "2026-08-01"
@@ -1824,7 +1824,7 @@
     "country": "USD",
     "date_utc": "2026-08-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "0.19",
+    "actual": "0.18",
     "previous": "",
     "source_series": "PPIFES",
     "period": "2026-08-01"
@@ -2024,7 +2024,7 @@
     "country": "USD",
     "date_utc": "2026-09-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "2.42",
+    "actual": "2.47",
     "previous": "",
     "source_series": "PPIACO",
     "period": "2026-09-01"
@@ -2034,7 +2034,7 @@
     "country": "USD",
     "date_utc": "2026-09-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "0.82",
+    "actual": "0.84",
     "previous": "",
     "source_series": "PPIFES",
     "period": "2026-09-01"
@@ -2224,7 +2224,7 @@
     "country": "USD",
     "date_utc": "2026-10-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "-0.19",
+    "actual": "0.19",
     "previous": "",
     "source_series": "PPIACO",
     "period": "2026-10-01"
@@ -2234,7 +2234,7 @@
     "country": "USD",
     "date_utc": "2026-10-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "0.33",
+    "actual": "-0.01",
     "previous": "",
     "source_series": "PPIFES",
     "period": "2026-10-01"
@@ -2397,6 +2397,26 @@
     "actual": "0.24",
     "previous": "",
     "source_series": "CPILFESL",
+    "period": "2026-11-01"
+  },
+  {
+    "title": "PPI m/m",
+    "country": "USD",
+    "date_utc": "2026-11-01T00:00:00+00:00",
+    "impact": "Medium",
+    "actual": "-1.52",
+    "previous": "",
+    "source_series": "PPIACO",
+    "period": "2026-11-01"
+  },
+  {
+    "title": "Core PPI m/m",
+    "country": "USD",
+    "date_utc": "2026-11-01T00:00:00+00:00",
+    "impact": "Medium",
+    "actual": "0.44",
+    "previous": "",
+    "source_series": "PPIFES",
     "period": "2026-11-01"
   },
   {

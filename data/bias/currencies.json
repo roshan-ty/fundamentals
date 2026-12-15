@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-15T10:54:37+00:00",
+    "updated": "2026-12-15T16:31:26+00:00",
     "method": "verdict v3 (forecast-first, released-only)"
   },
   "currencies": {
@@ -22,6 +22,18 @@
           "forecast": "",
           "direction": "higher_is_bullish",
           "verdict": "bearish",
+          "weight": 1.0,
+          "note": ""
+        },
+        {
+          "dataPoint": "PPI & Core PPI (m/m)",
+          "title": "Core PPI m/m",
+          "period": "2026-11-13T13:30+00:00",
+          "actual": "0.44",
+          "previous": "0.7%",
+          "forecast": "0.3%",
+          "direction": "higher_is_bullish",
+          "verdict": "bullish",
           "weight": 1.0,
           "note": ""
         },
@@ -188,18 +200,6 @@
           "actual": "0.8%",
           "previous": "1.2%",
           "forecast": "0.1%",
-          "direction": "higher_is_bullish",
-          "verdict": "bullish",
-          "weight": 1.0,
-          "note": ""
-        },
-        {
-          "dataPoint": "PPI & Core PPI (m/m)",
-          "title": "PPI MoM SEP",
-          "period": "2026-10-15T16:30+00:00",
-          "actual": "1.3%",
-          "previous": "0.4%",
-          "forecast": "0.5%",
           "direction": "higher_is_bullish",
           "verdict": "bullish",
           "weight": 1.0,

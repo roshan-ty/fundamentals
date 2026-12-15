@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T10:54:37+00:00",
+  "updated": "2026-12-15T16:31:25+00:00",
   "releases": [
     {
       "country": "USD",
@@ -31,11 +31,11 @@
       "dataPoint": "PPI & Core PPI (m/m)",
       "weight": 1.0,
       "direction": "higher_is_bullish",
-      "period": "2026-10-15T16:30+00:00",
-      "title": "PPI MoM SEP",
-      "actual": "1.3%",
-      "previous": "0.4%",
-      "forecast": "0.5%"
+      "period": "2026-11-13T13:30+00:00",
+      "title": "Core PPI m/m",
+      "actual": "0.44",
+      "previous": "0.7%",
+      "forecast": "0.3%"
     },
     {
       "country": "USD",
