@@ -1,71 +1,78 @@
 {
   "meta": {
-    "updated": "2026-12-14T10:34:56+00:00",
+    "updated": "2026-12-15T10:54:37+00:00",
     "method": "verdict v3"
   },
   "instruments": {
     "XAUUSD": {
-      "verdict": "Bearish",
-      "halo": "signal -1",
+      "verdict": "Neutral",
+      "halo": "signal +0",
       "notes": [
         "institutional flow leans supportive",
         "real-yield rising (headwind)",
+        "2Y yield falling (supportive)",
         "USD strong — inverse headwind"
       ],
       "cot_tilt": 1.0
     },
     "XAGUSD": {
       "verdict": "Very Bearish",
-      "halo": "signal -3",
+      "halo": "signal -2",
       "notes": [
         "institutional flow leans adverse",
         "real-yield rising (headwind)",
+        "2Y yield falling (supportive)",
         "USD strong — inverse headwind"
       ],
       "cot_tilt": -1.0
     },
     "XPTUSD": {
       "verdict": "Very Bearish",
-      "halo": "signal -3",
+      "halo": "signal -2",
       "notes": [
         "institutional flow leans adverse",
         "real-yield rising (headwind)",
+        "2Y yield falling (supportive)",
         "USD strong — inverse headwind"
       ],
       "cot_tilt": -1.0
     },
     "XPDUSD": {
-      "verdict": "Bearish",
-      "halo": "signal -1",
+      "verdict": "Neutral",
+      "halo": "signal +0",
       "notes": [
         "institutional flow leans supportive",
         "real-yield rising (headwind)",
+        "2Y yield falling (supportive)",
         "USD strong — inverse headwind"
       ],
       "cot_tilt": 1.0
     },
     "OIL": {
-      "verdict": "Very Bearish",
-      "halo": "signal -2",
+      "verdict": "Bearish",
+      "halo": "signal -1",
       "notes": [
+        "2Y yield falling (supportive)",
         "institutional flow leans adverse",
         "USD strong — inverse headwind"
       ],
       "cot_tilt": -1.0
     },
     "BRENT": {
-      "verdict": "Very Bearish",
-      "halo": "signal -2",
+      "verdict": "Bearish",
+      "halo": "signal -1",
       "notes": [
+        "2Y yield falling (supportive)",
         "institutional flow leans adverse",
         "USD strong — inverse headwind"
       ],
       "cot_tilt": -1.0
     },
     "COPPER": {
-      "verdict": "Neutral",
-      "halo": "signal +0",
+      "verdict": "Bullish",
+      "halo": "signal +1",
       "notes": [
+        "2Y yield falling (supportive)",
         "institutional flow leans supportive",
         "USD strong — inverse headwind"
       ],
@@ -168,73 +175,81 @@
       "cot_tilt": 0
     },
     "BTCUSD": {
-      "verdict": "Neutral",
-      "halo": "signal +0",
+      "verdict": "Bullish",
+      "halo": "signal +1",
       "notes": [
         "liquidity expanding",
+        "2Y yield falling (supportive)",
         "USD strong — inverse headwind"
       ],
       "cot_tilt": 0
     },
     "ETHUSD": {
-      "verdict": "Neutral",
-      "halo": "signal +0",
+      "verdict": "Bullish",
+      "halo": "signal +1",
       "notes": [
         "liquidity expanding",
+        "2Y yield falling (supportive)",
         "USD strong — inverse headwind"
       ],
       "cot_tilt": 0
     },
     "LTCUSD": {
-      "verdict": "Neutral",
-      "halo": "signal +0",
+      "verdict": "Bullish",
+      "halo": "signal +1",
       "notes": [
         "liquidity expanding",
+        "2Y yield falling (supportive)",
         "USD strong — inverse headwind"
       ],
       "cot_tilt": 0
     },
     "SOLUSD": {
-      "verdict": "Neutral",
-      "halo": "signal +0",
+      "verdict": "Bullish",
+      "halo": "signal +1",
       "notes": [
         "liquidity expanding",
+        "2Y yield falling (supportive)",
         "USD strong — inverse headwind"
       ],
       "cot_tilt": 0
     },
     "SUIUSD": {
-      "verdict": "Neutral",
-      "halo": "signal +0",
+      "verdict": "Bullish",
+      "halo": "signal +1",
       "notes": [
         "liquidity expanding",
+        "2Y yield falling (supportive)",
         "USD strong — inverse headwind"
       ],
       "cot_tilt": 0
     },
     "XLMUSD": {
-      "verdict": "Neutral",
-      "halo": "signal +0",
+      "verdict": "Bullish",
+      "halo": "signal +1",
       "notes": [
         "liquidity expanding",
+        "2Y yield falling (supportive)",
         "USD strong — inverse headwind"
       ],
       "cot_tilt": 0
     },
     "XRPUSD": {
-      "verdict": "Neutral",
-      "halo": "signal +0",
+      "verdict": "Bullish",
+      "halo": "signal +1",
       "notes": [
         "liquidity expanding",
+        "2Y yield falling (supportive)",
         "USD strong — inverse headwind"
       ],
       "cot_tilt": 0
     },
     "AVAXUSD": {
-      "verdict": "Neutral",
-      "halo": "signal +0",
+      "verdict": "Bullish",
+      "halo": "signal +1",
       "notes": [
         "liquidity expanding",
+        "2Y yield falling (supportive)",
         "USD strong — inverse headwind"
       ],
       "cot_tilt": 0

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-14T10:34:56+00:00"
+    "updated": "2026-12-15T10:54:37+00:00"
   },
   "setups": [
     {
@@ -103,13 +103,13 @@
       "rationale": "Very Bearish"
     },
     {
-      "symbol": "OIL",
-      "name": "OIL",
-      "verdict": "Very Bearish",
+      "symbol": "EURUSD",
+      "name": "EURUSD",
+      "verdict": "Bearish",
       "direction": "Sell",
-      "confidence": 0.4,
-      "importance": 2,
-      "rationale": "Very Bearish"
+      "confidence": 1.0,
+      "importance": 1,
+      "rationale": "Bearish — EUR: Neutral · USD: Bullish"
     }
   ]
 }
