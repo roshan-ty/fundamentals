@@ -104,7 +104,7 @@
     "country": "USD",
     "date_utc": "2025-12-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "0.11",
+    "actual": "0.22",
     "previous": "",
     "source_series": "RSAFS",
     "period": "2025-12-01"
@@ -2084,7 +2084,7 @@
     "country": "USD",
     "date_utc": "2026-09-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "0.83",
+    "actual": "0.82",
     "previous": "",
     "source_series": "RSAFS",
     "period": "2026-09-01"
@@ -2284,7 +2284,7 @@
     "country": "USD",
     "date_utc": "2026-10-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "0.21",
+    "actual": "0.29",
     "previous": "",
     "source_series": "RSAFS",
     "period": "2026-10-01"
@@ -2477,6 +2477,16 @@
     "actual": "4.0",
     "previous": "4.1",
     "source_series": "UNRATE",
+    "period": "2026-11-01"
+  },
+  {
+    "title": "Retail Sales m/m",
+    "country": "USD",
+    "date_utc": "2026-11-01T00:00:00+00:00",
+    "impact": "Medium",
+    "actual": "0.01",
+    "previous": "",
+    "source_series": "RSAFS",
     "period": "2026-11-01"
   },
   {

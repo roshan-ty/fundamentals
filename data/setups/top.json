@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-16T10:13:51+00:00"
+    "updated": "2026-12-16T21:46:54+00:00"
   },
   "setups": [
     {
@@ -85,8 +85,8 @@
       "rationale": "Very Bearish — CAD: Bearish · JPY: Bullish"
     },
     {
-      "symbol": "XAGUSD",
-      "name": "XAGUSD",
+      "symbol": "XPTUSD",
+      "name": "XPTUSD",
       "verdict": "Very Bearish",
       "direction": "Sell",
       "confidence": 0.4,
@@ -94,8 +94,8 @@
       "rationale": "Very Bearish"
     },
     {
-      "symbol": "XPTUSD",
-      "name": "XPTUSD",
+      "symbol": "XPDUSD",
+      "name": "XPDUSD",
       "verdict": "Very Bearish",
       "direction": "Sell",
       "confidence": 0.4,

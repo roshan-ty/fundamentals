@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-16T10:13:51+00:00",
+    "updated": "2026-12-16T21:46:54+00:00",
     "method": "verdict v3"
   },
   "instruments": {
@@ -16,15 +16,15 @@
       "cot_tilt": 1.0
     },
     "XAGUSD": {
-      "verdict": "Very Bearish",
-      "halo": "signal -2",
+      "verdict": "Neutral",
+      "halo": "signal +0",
       "notes": [
-        "institutional flow leans adverse",
+        "institutional flow leans supportive",
         "real-yield rising (headwind)",
         "2Y yield falling (supportive)",
         "USD strong — inverse headwind"
       ],
-      "cot_tilt": -1.0
+      "cot_tilt": 1.0
     },
     "XPTUSD": {
       "verdict": "Very Bearish",
@@ -38,25 +38,25 @@
       "cot_tilt": -1.0
     },
     "XPDUSD": {
-      "verdict": "Neutral",
-      "halo": "signal +0",
+      "verdict": "Very Bearish",
+      "halo": "signal -2",
       "notes": [
-        "institutional flow leans supportive",
+        "institutional flow leans adverse",
         "real-yield rising (headwind)",
         "2Y yield falling (supportive)",
         "USD strong — inverse headwind"
       ],
-      "cot_tilt": 1.0
+      "cot_tilt": -1.0
     },
     "OIL": {
-      "verdict": "Bearish",
-      "halo": "signal -1",
+      "verdict": "Bullish",
+      "halo": "signal +1",
       "notes": [
         "2Y yield falling (supportive)",
-        "institutional flow leans adverse",
+        "institutional flow leans supportive",
         "USD strong — inverse headwind"
       ],
-      "cot_tilt": -1.0
+      "cot_tilt": 1.0
     },
     "BRENT": {
       "verdict": "Bearish",
@@ -140,7 +140,7 @@
       "notes": [
         "real-yield rising (headwind)"
       ],
-      "cot_tilt": -1.0
+      "cot_tilt": 1.0
     },
     "HK50": {
       "verdict": "Bearish",

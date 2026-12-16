@@ -1,14 +1,14 @@
 {
   "meta": {
-    "updated": "2026-12-16T10:13:51+00:00",
+    "updated": "2026-12-16T21:46:54+00:00",
     "method": "verdict v3 (forecast-first, released-only)"
   },
   "currencies": {
     "USD": {
       "verdict": "Bullish",
       "tally": {
-        "bullish": 16.5,
-        "bearish": 1.0,
+        "bullish": 15.5,
+        "bearish": 2.0,
         "neutral": 3.0
       },
       "released_points": 17,
@@ -16,10 +16,22 @@
         {
           "dataPoint": "2-Year Treasury Yield (21-day trend)",
           "title": "2-Year Treasury Yield",
-          "period": "2026-12-14T00:00:00+00:00",
-          "actual": "4.72",
-          "previous": "4.76",
+          "period": "2026-12-15T00:00:00+00:00",
+          "actual": "4.67",
+          "previous": "4.75",
           "forecast": "",
+          "direction": "higher_is_bullish",
+          "verdict": "bearish",
+          "weight": 1.0,
+          "note": ""
+        },
+        {
+          "dataPoint": "Retail Sales & Core Retail Sales (m/m)",
+          "title": "Retail Sales m/m",
+          "period": "2026-11-17T13:30+00:00",
+          "actual": "0.01",
+          "previous": "0.8%",
+          "forecast": "0.2%",
           "direction": "higher_is_bullish",
           "verdict": "bearish",
           "weight": 1.0,
@@ -191,18 +203,6 @@
           "direction": "higher_is_bullish",
           "verdict": "bullish",
           "weight": 0.5,
-          "note": ""
-        },
-        {
-          "dataPoint": "Retail Sales & Core Retail Sales (m/m)",
-          "title": "Retail Sales MoM SEP",
-          "period": "2026-10-15T17:30+00:00",
-          "actual": "0.8%",
-          "previous": "1.2%",
-          "forecast": "0.1%",
-          "direction": "higher_is_bullish",
-          "verdict": "bullish",
-          "weight": 1.0,
           "note": ""
         },
         {
@@ -1194,8 +1194,8 @@
     "yield2y_sig": -1,
     "oil_direction": "flat",
     "risk_mode": "flat",
-    "yield2y_level": 4.72,
-    "yield2y_sma": 4.761,
+    "yield2y_level": 4.67,
+    "yield2y_sma": 4.751,
     "dxy_level": 105.41,
     "gold_level": 4390.39382
   }

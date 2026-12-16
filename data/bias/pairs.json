@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-16T10:13:51+00:00",
+    "updated": "2026-12-16T21:46:54+00:00",
     "total": 82,
     "scored": 82
   },
@@ -795,8 +795,8 @@
     {
       "symbol": "XAGUSD",
       "class": "metals",
-      "verdict": "Very Bearish",
-      "base_verdict": "Very Bearish",
+      "verdict": "Neutral",
+      "base_verdict": "Neutral",
       "quote_verdict": null,
       "drivers": []
     },
@@ -811,16 +811,16 @@
     {
       "symbol": "XPDUSD",
       "class": "metals",
-      "verdict": "Neutral",
-      "base_verdict": "Neutral",
+      "verdict": "Very Bearish",
+      "base_verdict": "Very Bearish",
       "quote_verdict": null,
       "drivers": []
     },
     {
       "symbol": "OIL",
       "class": "energy",
-      "verdict": "Bearish",
-      "base_verdict": "Bearish",
+      "verdict": "Bullish",
+      "base_verdict": "Bullish",
       "quote_verdict": null,
       "drivers": []
     },
