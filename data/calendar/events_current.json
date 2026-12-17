@@ -39373,7 +39373,7 @@
     "impact": "Low",
     "forecast": "1.38M",
     "previous": "1.40M",
-    "actual": "",
+    "actual": "1191.0",
     "revision": "",
     "source": "ff-feed"
   },
@@ -39384,7 +39384,7 @@
     "impact": "Low",
     "forecast": "1.25M",
     "previous": "1.22M",
-    "actual": "",
+    "actual": "1191.0",
     "revision": "",
     "source": "ff-feed"
   },
@@ -47891,6 +47891,16 @@
     "actual": "",
     "revision": "",
     "source": "ff-feed"
+  },
+  {
+    "title": "Initial Jobless Claims",
+    "country": "USD",
+    "date_utc": "2026-12-12T00:00:00+00:00",
+    "impact": "Medium",
+    "actual": "181000.0",
+    "previous": "195000.0",
+    "source_series": "ICSA",
+    "period": "2026-12-12"
   },
   {
     "title": "BusinessNZ Services Index",

@@ -1,14 +1,14 @@
 {
   "meta": {
-    "updated": "2026-12-17T03:07:42+00:00",
+    "updated": "2026-12-17T18:26:58+00:00",
     "method": "verdict v3 (forecast-first, released-only)"
   },
   "currencies": {
     "USD": {
       "verdict": "Bullish",
       "tally": {
-        "bullish": 15.5,
-        "bearish": 2.0,
+        "bullish": 15.0,
+        "bearish": 2.5,
         "neutral": 3.0
       },
       "released_points": 17,
@@ -23,6 +23,18 @@
           "direction": "higher_is_bullish",
           "verdict": "bearish",
           "weight": 1.0,
+          "note": ""
+        },
+        {
+          "dataPoint": "Building Permits & Housing Starts",
+          "title": "Building Permits",
+          "period": "2026-11-18T13:30+00:00",
+          "actual": "1191.0",
+          "previous": "1.40M",
+          "forecast": "1.38M",
+          "direction": "higher_is_bullish",
+          "verdict": "bearish",
+          "weight": 0.5,
           "note": ""
         },
         {
@@ -191,18 +203,6 @@
           "direction": "higher_is_bullish",
           "verdict": "neutral",
           "weight": 3.0,
-          "note": ""
-        },
-        {
-          "dataPoint": "Building Permits & Housing Starts",
-          "title": "New Home Sales SEP",
-          "period": "2026-10-27T18:00+00:00",
-          "actual": "0.676M",
-          "previous": "0.684M",
-          "forecast": "0.66M",
-          "direction": "higher_is_bullish",
-          "verdict": "bullish",
-          "weight": 0.5,
           "note": ""
         },
         {
