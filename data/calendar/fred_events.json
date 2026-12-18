@@ -2510,6 +2510,16 @@
     "period": "2026-11-01"
   },
   {
+    "title": "UoM Consumer Sentiment",
+    "country": "USD",
+    "date_utc": "2026-11-01T00:00:00+00:00",
+    "impact": "Medium",
+    "actual": "51.5",
+    "previous": "48.0",
+    "source_series": "UMCSENT",
+    "period": "2026-11-01"
+  },
+  {
     "title": "Unemployment Rate",
     "country": "CAD",
     "date_utc": "2026-11-01T00:00:00+00:00",
