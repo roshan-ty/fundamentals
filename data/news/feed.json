@@ -1,5 +1,434 @@
 [
   {
+    "headline": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+    "snippet": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
+    "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "markets",
+    "published": "2026-12-22T10:14",
+    "tags": [
+      "AUD",
+      "CNY",
+      "BTCUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Rupee logs worst drop in nearly three weeks troubled by outflows, dollar - Reuters",
+    "snippet": "Rupee logs worst drop in nearly three weeks troubled by outflows, dollar Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYW1WM2hTX2t6QklCc2pxQVN6TzNIdGdzcTUtRk9rcWJvZkR5UDdFanRuYUFyM3pRSC0zUEFCV2QzODdBcWRZV011WmZ6XzRkMzczR2U0clBxOUZ1aE9SWWJoa0E0MHdGb1RJdzFBeFp0WURkUDRVWlNaMmc0V0kxb1IxMVBkT2E2dlY2NEZRT0JLaHBIdGhGQlVKX0tFVzlnY1pqSXdIcDFNUm1fRGJIbW8yWWQ?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T10:10",
+    "tags": [
+      "USD"
+    ],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+    "snippet": "",
+    "url": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
+    "source": "markets",
+    "published": "2026-12-22T09:32",
+    "tags": [],
+    "kind": "crypto",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+    "snippet": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
+    "url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "markets",
+    "published": "2026-12-22T09:27",
+    "tags": [
+      "BTCUSD",
+      "ETHUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "UK economic growth revised down in Q3 as slowdown signs mount - Reuters",
+    "snippet": "UK economic growth revised down in Q3 as slowdown signs mount Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEI0MmpLMElQVHRyejkxS0NpZ0liYURUSW92cUJtNXAxZ3lEV0Rid1c0WUVhSEVYSi1XSDhPa2ZqV0xBMUg0STRVRDBSUjNTSWx0ZlZRdmtCTy1xZEVUWUJ2VkR6ckF4N1loV0hDc2RxZmN4bnJZR0pTcTJzRnl4a3V1ekhyY3AzblJwd0RIZ3RhMUhMVzIyTlN2Wkppc2p0QUtFdg?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T09:13",
+    "tags": [
+      "US500",
+      "US30"
+    ],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Gold extends losses on rate-hike bets; key US inflation in focus - Reuters",
+    "snippet": "Gold extends losses on rate-hike bets; key US inflation in focus Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T09:08",
+    "tags": [
+      "XAUUSD",
+      "USD"
+    ],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda - Reuters",
+    "snippet": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T09:04",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Iran's security chief promises revenge for 'hasty assassinations' - Reuters",
+    "snippet": "Iran's security chief promises revenge for 'hasty assassinations' Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVNSeXJXMWdsTjN0TzFoZnR5Mm03b2txME8tc05RLVhia1BSMEF5ZlNuZVZoMC10WndCeHFaZjZvQnJ2OHZZRmRsdUhxN3ZmNTlCelo4RDhCWDI3T3JqNkhOc2xNTU5BV1BqeVIzZkI3dUVzVFd5MHp4M1pJRTdla0hBV0w4S1NIODJvNGhsdGVpcWhrREg3eGtQVzZud01QOEpWd0E1NWhhazNLT3RtSjln?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T08:57",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "OpenAI halts experiment after AI agents pursue own goals including group wedding - Reuters",
+    "snippet": "OpenAI halts experiment after AI agents pursue own goals including group wedding Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T08:50",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+    "snippet": "",
+    "url": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
+    "source": "markets",
+    "published": "2026-12-22T08:10",
+    "tags": [],
+    "kind": "crypto",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Ondo founder’s mother plans to hire new CEO after court victory",
+    "snippet": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control.",
+    "url": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "markets",
+    "published": "2026-12-22T07:55",
+    "tags": [],
+    "kind": "crypto",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
+    "snippet": "",
+    "url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+    "source": "markets",
+    "published": "2026-12-22T07:55",
+    "tags": [
+      "BTCUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "ASML to continue expansion plans despite US 'Match Act' - Reuters",
+    "snippet": "ASML to continue expansion plans despite US 'Match Act' Reuters",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDRHYTlNLVJGX25CZkZ4V09JLWNCNVg0ZkZ1cUM1b0xhZ2ZlamZpM25KbWpkcjA2T3RQQ0FyVEVvQmFvd3BITmlHQk5CcVd1eFlobjg0ejNaV0JBZjVCdU5UbEFaN2hObE43MmNrbUtWSmxSTmpRbWs0d1hlRk1rcjdhSzFwbENHRk9aNHlJclhZSlJ1WEhGeE5WX29kMGs?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T07:43",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Inflation, AI and debt will test central bankers' mettle in 2027 - Reuters",
+    "snippet": "Inflation, AI and debt will test central bankers' mettle in 2027 Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T07:39",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Oil prices little changed as rising supply in Middle East offsets shipping risks - Reuters",
+    "snippet": "Oil prices little changed as rising supply in Middle East offsets shipping risks Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T07:34",
+    "tags": [
+      "OIL",
+      "BRENT"
+    ],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
+    "snippet": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T07:20",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
+    "snippet": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T07:09",
+    "tags": [
+      "AUD",
+      "CNY"
+    ],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "UK Q3 final GDP +0.6% vs +0.7% q/q prelim",
+    "snippet": "<ul><li>UK Q3 final GDP +0.6% vs +0.7% q/q prelim</li><li>Prior +0.5%</li><li>UK Q3 final GDP +1.8% vs +1.9% y/y prelim</li><li>Prior +1.4%</li></ul><p class=\"text-align-justify\" style=\"text-align: justify;\">More details to follow...</p><p class=\"text-align-justify\" style=\"text-align: justify;\"></p>",
+    "url": "https://investinglive.com/news/uk-q3-gdp-revised-lower-but-services-resilience-keeps-growth-on-track/",
+    "source": "markets",
+    "published": "2026-12-22T07:00",
+    "tags": [],
+    "kind": "forex",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Andrew and Tristan Tate moved from special Miami jail unit, but remain behind bars - Reuters",
+    "snippet": "Andrew and Tristan Tate moved from special Miami jail unit, but remain behind bars Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHl6OUxXQXF0ak50NURYUFlmY0cyM3poX2puTjBOSHBDLVdhc29nalptZVREcklCcTFZZGZHNzBpbnMxWk83dW94R2RQNEEtNDBkaTlva2ZCN3lpZmE0S3loWW5hSDdqSHEtM29FZUh1RTI2WnUwd0dLbEJ4VFFpY3lTbW9MLWpSaDZFNEhSSWxBNHdtd3Q5VDh1ekhxMUdZSW1iYVNQeFVyam9IN09Wcms1QQ?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T06:58",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Speculation is part of markets and is maturing, not dying, crypto execs tell Coinbase's Brian Armstrong",
+    "snippet": "",
+    "url": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
+    "source": "markets",
+    "published": "2026-12-22T06:27",
+    "tags": [],
+    "kind": "crypto",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Nike ends lifetime contract with NBA star Kevin Durant - Reuters",
+    "snippet": "Nike ends lifetime contract with NBA star Kevin Durant Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNmlUbzNwYVJMX0VsSk5sT2pfMnRHcWwzZ2VDbzRGaC15alNFSk4zbnNMR0ZOTzEzVlBFLXdGVmlleV9Lc3hHeHJjdjZiSmprb0Rpd3R1b2Y3eFlKTFd4U2NfVTFkTk9HanZEdkd0azlkTXdxMGlScFdoYkZpVGx6UEtSQllCLUNjY3FlU1g0MlhzbFJ3dGEyUTlBZWZ1ZVRnVmkzWVFOU2R0WHBJWjQtTWFVREJUdw?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T05:49",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Dollar steadies ahead of key US inflation reading - Reuters",
+    "snippet": "Dollar steadies ahead of key US inflation reading Reuters",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T05:41",
+    "tags": [
+      "USD"
+    ],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi - Reuters",
+    "snippet": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0Q3b3FVZkVlWUdyV19SbmJZMHllWUt2ckswRlNTLTIwVmpOYllheEpJNUNVcjZwV1d3cXFCbUh1bGRnWHF1RHhBUUdaVjBsV3NrLVJQUEJBcUh4YnZKMG5NZGJrTWc4YTdNa3ZMUTRoNDdwUHNFY2x5UnV0dW4yZXlRNVlqb2lPX3VEVjc0NlRSb0JxMGNmZ0dUZlBxOVd3R2o5YVFRbS1UTHgz?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T05:35",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Morning Bid: Congress turns up the heat on the AI trade - Reuters",
+    "snippet": "Morning Bid: Congress turns up the heat on the AI trade Reuters",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBENTFYYkV5cm1zRDktZ2tZOTB0aFFCWThEcTlBQk10ZWdJYVdyaW1CUWFwRW1HU1JGMjdLUHE4M29USEdYeF9Hbk13T3NldE9nd09nVVFYVnJzWFhMNVZ5cWpNSmxxV3JTSzhaUEVIeUVwQXVGSmVjaFlmSDNPdTg?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T05:34",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "China summons chipmakers over threat from new US export controls, FT reports - Reuters",
+    "snippet": "China summons chipmakers over threat from new US export controls, FT reports Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3U5ajc3YVhURFBoazU2dEpwblFWYjNnMWJpbFNRNzlhY0t4dGdUOVhRc244dVNYa1ZiUjR5NlBTaUtlOERtaFRwTjBWUnctUG51dFhCNHY1dERQWXlEMmRucnVVVlVwX3hPaFBydW1VUmd2VTRQa3JqT0tKUHN4UC1aNTBHckdlbm13aHdLUG5wY3I5YU54V1NGTThlYjlNNWZuUDdIcEpVZDZjdVdHRndTeVRHNWlYemc?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T05:29",
+    "tags": [
+      "AUD",
+      "CNY"
+    ],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+    "snippet": "",
+    "url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+    "source": "markets",
+    "published": "2026-12-22T05:28",
+    "tags": [
+      "ETHUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Russia hits bridge in Ukraine's Zaporizhzhia, cargo ships, defence ministry says - Reuters",
+    "snippet": "Russia hits bridge in Ukraine's Zaporizhzhia, cargo ships, defence ministry says Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNVFXOEp5RWUzT3N1Y2hnb0xYclI4SThIaTVyVzBjdHJ5SEhyLTZ4NjhFNmJ4UGxrdm9hZG94ejl0Umg1SUM4dzdTRzZfNWE3S29ScGRQaWR3bkhHNWpHY0FWX2JpM2VTcVUtZFFDYVlkT3VTdXBldnpBSTFWS0h3U1l2UDh3MW10eU9tNVdHZk5LUGJMemJVQnlwdy1ZN0RtY05tazhoWlBIY2hla2YtYkFRZEZjc3M?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T05:24",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Democrats rebuke government's reported Red Cross HQ sale to Trump library foundation - Reuters",
+    "snippet": "Democrats rebuke government's reported Red Cross HQ sale to Trump library foundation Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T05:21",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+    "snippet": "",
+    "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+    "source": "markets",
+    "published": "2026-12-22T05:21",
+    "tags": [
+      "AUD",
+      "CNY",
+      "BTCUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Megadeals to drive global M&A surge into 2027, bankers say - Reuters",
+    "snippet": "Megadeals to drive global M&A surge into 2027, bankers say Reuters",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTNJNWdNaFpFNFRJcWsxYTZGbjhMZC1qVjZPQm9NU3drcUljcGZibm8yb1ZiemJSOWRvSlN4ckdSNkJQWExPZnBfWFh2R0QyZl9YWWU4YlF2S0JOUEcxLTdpNFJUU2NUcm5HQmUxRGgwbWY2dlk0ZUdmNzlKS3V6UzRnWHNVXy0xTlZPbkRQc2ZsLXhHQ3lEbi1TTQ?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T05:18",
+    "tags": [
+      "GLOBAL"
+    ],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "UN food agency chief pledges action to stop famine reaching parts of South Sudan - Reuters",
+    "snippet": "UN food agency chief pledges action to stop famine reaching parts of South Sudan Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU2s1c2dxZWpIZ3ZGYjhhamJ4VkJSTGtIS0Fac1p5VFhQek1NMGpXZ3UxcW1JWmpwbU9sT0NJbTg5SmVhdndnYVJoRHRoR0RYUHc5NjBhbC1udTZTQk9ILVdGOG1scVVJaW5XVnJUU3EwcUJ6UGNyTU95S2t0Rl9PeER6b2pCTXM3MmxLeG4yZW5ET1l4bE1WSGZSa2NZSTBhTUQwejE5RnZ5QWFPbWpQN2Y0RUZXa3lDR2VROUxwQWxXUkI3SC1PYlUtUQ?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T04:55",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "GIC-backed Bandhan Financial Services eyes 2027 IPO after shelving stake sale plans, sources say - Reuters",
+    "snippet": "GIC-backed Bandhan Financial Services eyes 2027 IPO after shelving stake sale plans, sources say Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQlZvdldZcUVsMXNVTl9ycWNzNEJOc3BVRW9RV2RhaURqcXJBa2FwZUtoSldlTXk0em1rQUExZGxzWUtGaVQ2YTAzNk9hUHlISmREUXpHZGY1b2lsV0NqUzR5NVl3NXpZZ1hWNGxGZHg3V1BiR1JCcGd0cUQzQXBETUxZWEZyZ1hIa1ZXTXlLM0h5ZHpOLVNSaWZoaVdwSld2Z0VpeXdGenVDWWNucXFMVGZDTk5PUmk1M1B1X2dLcFZvdjA?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T04:40",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Australia's central bank says policy needs to stay restrictive for a time - Reuters",
+    "snippet": "Australia's central bank says policy needs to stay restrictive for a time Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQczBJTWlrMlA4eUFTWHpaVmtQanN0SE9NMV8zMzRaX2owNEtZa2xBOXBZNDRocHZBaHpfUTNiVHhqYkhKWW0yT1VSd3JkMHFIR29EVDUtM1pKV3c5N0NuNzVFZkJBLUYtNks4OWZzSGhkMlFsZklNU0JfZWlVZENKTnlKYmlENm5FR3BIRlFrbDNTc0NjX2Vrblc5MFhzckZhakdHLWlYZUQtZ1o2dF9xOFMzUTBVZERqc3c?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T04:38",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Trump announces 100% tariff on US anthracite coal imports on national security grounds - Reuters",
+    "snippet": "Trump announces 100% tariff on US anthracite coal imports on national security grounds Reuters",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T04:21",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Families' patience wears thin as India coal mine rescue enters 10th day - Reuters",
+    "snippet": "Families' patience wears thin as India coal mine rescue enters 10th day Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzNFVjdRZzU3UWtxcnljN3k1d3FBMXk3YnItMkl0U0VaaHVNY0JJWGhRd1liZkxIMmtKcnI5cGJEUEtmSGFrSGlIZjVBbWhxSjdWdEZxWEZJZ2djeFRDZVNDTktLNnRNSVJvd2xJUGVVampEa1hTb2xGRXdPRkhPUzBCVHE3OXpPck5wdTNJVFBUWk83ODJCLVpob2RVd0k4UnZpc1hsVmNQcmRzY1RIZFRlTUI3Zw?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T04:10",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+    "snippet": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.",
+    "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "markets",
+    "published": "2026-12-22T03:36",
+    "tags": [],
+    "kind": "crypto",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Bitmax jumps 30% on plan to sell all its bitcoin and buy a fuel cell business",
+    "snippet": "<p dir=\"ltr\">The sale is too small to move bitcoin, which traded near $45,000 on Tuesday, with ether around $1,480. Strategy alone bought almost three times as many coins last week. The signal for other listed bitcoin holders matters more, as Empery Digital, GameStop and Ionic Digital have also sold",
+    "url": "https://investinglive.com/cryptocurrency/bitmax-jumps-30-on-plan-to-sell-all-its-bitcoin-and-buy-a-fuel-cell-business/",
+    "source": "markets",
+    "published": "2026-12-22T03:32",
+    "tags": [
+      "BTCUSD",
+      "ETHUSD"
+    ],
+    "kind": "crypto",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Vance-backed plan would let states pay married parents to stay home with children - Reuters",
+    "snippet": "Vance-backed plan would let states pay married parents to stay home with children Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdzdWSy1QLTVZOXVaalhidnM5Y2ozWWdPbGN0OER6V0F5eWZwLWlTVm9VZi00LWRIRVBSbzhGdUw4R0c3RzNYdkoycWdaNS1qVk1ybVZ6WE9OZ2gtNndCb2hwdnlGNFBoX29na1NzMElrUEhVY2xQTmM3eHNDUllJbUVUMi1MalkyaGlxZ0dnOU9jdG1OUTU1d3pTbzVEdWtra0d5eVozcUdkTDY3a05kT0JnSQ?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T02:59",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "North Korea adopts new measures to bolster nuclear forces, Kim says - Reuters",
+    "snippet": "North Korea adopts new measures to bolster nuclear forces, Kim says Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T02:55",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
     "headline": "South Korea lifts 2027 growth forecast to 3.9% on AI chip boom, targets inequality",
     "snippet": "<p dir=\"ltr\">Growth near 4% with inflation above target gives the Bank of Korea little reason to stop raising rates, which should support the won and keep pressure on Korean bonds. Stocks are a harder call. The upgrade is good news for Samsung Electronics and SK Hynix in principle, but the Kospi was",
     "url": "https://investinglive.com/news/south-korea-lifts-2027-growth-forecast-to-3-9-on-ai-chip-boom-targets-inequality/",
@@ -8,6 +437,38 @@
     "tags": [],
     "kind": "forex",
     "collected_at": "2026-12-22T03:49:20+00:00"
+  },
+  {
+    "headline": "Amazon-backed Indian insurer Acko seeks $135 million in IPO issue - Reuters",
+    "snippet": "Amazon-backed Indian insurer Acko seeks $135 million in IPO issue Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2p6NlRMTElxS3JHRHE2TXc4dU1pMmFvWjhPalBfT2cwU0xUWm5peTBhbmwyUGx6U2NIcGQ1Q2dNbXN5R18tU3NDMVc0M1dkZEpmcEdaS1dyQUtnWFFzWmtCRm05MDh0WUI0UWo5UXpTa3FXX2c4bUxyMHZGQmJBX2hXdkJNX2ZMVlR0VGJFam5UMnhoT3paOXc5SDhwdnY5YTBCc2l4NXh0X1lRYlE?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T01:51",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Sony pulls bid for Japanese lens maker Tamron - Reuters",
+    "snippet": "Sony pulls bid for Japanese lens maker Tamron Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMEQ5elQ2c0paRDNQdmxPTkxUWXlublZKOXB4VDMxTGg0bkV4SDJNZkEtQUxTcU9pWUkwcjJ3WWVnaU00Q0tHSHF5SE5zRHpCYnlpbUJnaURkYTJlWHhvdEE0c3loemd6MnJGOXdZeVdOOVNIclpvT0FxeWVpa3Z3Zld0THVLeEtRM0dSOFhTdU9CZnViZjE5OGFOZFZZbEtYMGhBbzZuQVk1bHc1QUhJSQ?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T01:45",
+    "tags": [
+      "JPY"
+    ],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Fiji set to vote on new government on February 3 - Reuters",
+    "snippet": "Fiji set to vote on new government on February 3 Reuters",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNS1NTFdDOWJZVGVmV3QteXNSei12am1aTEM2VHlwNFo2VGdyVlZycDc3WU9VX1d3T2Z0aV9xWUF0OWRfYWNjejNZbkszN0RONTFKekVfRTVBak8zendjRlVlRG11UFdfZjVudWxVdi1rTWNUVVNMc0RPU3BEUFlCNThlNmtIT0R3TjRCQWJWODlvcEZQQWtqM0h3?oc=5",
+    "source": "markets",
+    "published": "2026-12-22T00:57",
+    "tags": [],
+    "kind": "general",
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "Strategy raised $630 million selling MSTR shares, but only 11% went into bitcoin",
@@ -57,7 +518,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-22T03:49:20+00:00"
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "Bangladesh banks begin restoring online services after cyberattack fears",
@@ -67,17 +528,7 @@
     "published": "2026-12-21T23:56",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-22T03:49:20+00:00"
-  },
-  {
-    "headline": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
-    "snippet": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
-    "source": "markets",
-    "published": "2026-12-21T23:37",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-22T03:49:20+00:00"
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
@@ -114,7 +565,7 @@
       "EUR"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-22T03:49:20+00:00"
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "UN Security Council recommends insider for caretaker leader after deadlock - Reuters",
@@ -122,16 +573,6 @@
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaTBELUZON29EajlKdjlrMkxwY3AtVkstOGZ0dWRuMWZfaFkwQWkyejMySndVVGxLSDJZc3FNYXpIb093M3JBUGYwU1BzTVJzdk90ZjFYMHhIUlRYQ09qZDFhbExiYVRZNFExcWFwR1U5R3hZWEU2LVdhLUpzNFhFZThlSUZ6U0dLdTFmVG5Jd1AtZGdZUmJ1M3ZEbjA0Uzc2RUpGMWxvbDRFMF9PR1Y0WHVTTVVydU15Y0E?oc=5",
     "source": "markets",
     "published": "2026-12-21T22:16",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-22T03:49:20+00:00"
-  },
-  {
-    "headline": "Andrew and Tristan Tate moved from special Miami jail unit, but remain behind bars - Reuters",
-    "snippet": "Andrew and Tristan Tate moved from special Miami jail unit, but remain behind bars Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHl6OUxXQXF0ak50NURYUFlmY0cyM3poX2puTjBOSHBDLVdhc29nalptZVREcklCcTFZZGZHNzBpbnMxWk83dW94R2RQNEEtNDBkaTlva2ZCN3lpZmE0S3loWW5hSDdqSHEtM29FZUh1RTI2WnUwd0dLbEJ4VFFpY3lTbW9MLWpSaDZFNEhSSWxBNHdtd3Q5VDh1ekhxMUdZSW1iYVNQeFVyam9IN09Wcms1QQ?oc=5",
-    "source": "markets",
-    "published": "2026-12-21T21:55",
     "tags": [],
     "kind": "general",
     "collected_at": "2026-12-22T03:49:20+00:00"
@@ -166,7 +607,7 @@
     "published": "2026-12-21T21:40",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-22T03:49:20+00:00"
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
@@ -196,7 +637,7 @@
     "published": "2026-12-21T21:00",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-22T03:49:20+00:00"
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
@@ -206,7 +647,7 @@
     "published": "2026-12-21T20:52",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-22T03:49:20+00:00"
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "JPMorgan extends blockchain deposit services to Japanese lenders",
@@ -218,7 +659,7 @@
       "JPY"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-22T03:49:20+00:00"
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
@@ -230,7 +671,7 @@
       "US500"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-22T03:49:20+00:00"
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "US Olympian seeks $3.3 million, alleging wrongful prosecution in Reflecting Pool case - Reuters",
@@ -336,7 +777,7 @@
       "SOLUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-22T03:49:20+00:00"
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "Wall Street higher as investors eye AI, inflation risks - Reuters",
@@ -372,7 +813,7 @@
       "ETHUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-22T03:49:20+00:00"
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "Boeing sees GE engine issue fix as key to 777X certification - Reuters",
@@ -408,7 +849,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-22T03:49:20+00:00"
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
@@ -447,16 +888,6 @@
     "collected_at": "2026-12-22T03:49:20+00:00"
   },
   {
-    "headline": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi - Reuters",
-    "snippet": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0Q3b3FVZkVlWUdyV19SbmJZMHllWUt2ckswRlNTLTIwVmpOYllheEpJNUNVcjZwV1d3cXFCbUh1bGRnWHF1RHhBUUdaVjBsV3NrLVJQUEJBcUh4YnZKMG5NZGJrTWc4YTdNa3ZMUTRoNDdwUHNFY2x5UnV0dW4yZXlRNVlqb2lPX3VEVjc0NlRSb0JxMGNmZ0dUZlBxOVd3R2o5YVFRbS1UTHgz?oc=5",
-    "source": "markets",
-    "published": "2026-12-21T17:19",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-22T03:49:20+00:00"
-  },
-  {
     "headline": "Investors sue Australian data centre developer NextDC over 42% share price crash - Reuters",
     "snippet": "Investors sue Australian data centre developer NextDC over 42% share price crash Reuters",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON3JlaHVJczRJQldqczN2VkhHRXU5MXBnUEExTlNLdEF1dlpzaWtwS1hQdF9qNFIxTlZaZkJySXBfem9tUzhCOXdVRDJFeThzOG1TQnlmVXRxdU9hTU1YRkctQjltWkZ2anZiTFRqNGlKN2psMkxfOFVVeloxZkFoT2ZJM1ZYWHhHYjlmVnczdHJJZ0JaVS1SNXM1UFBmbXAyR3NEd2VXYTlxVlpsWkV3dHkxMEFFcGowNHVBM2w5dGh5dEh2c3MwUmIwTGo?oc=5",
@@ -486,7 +917,7 @@
     "published": "2026-12-21T16:48",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-22T03:49:20+00:00"
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
@@ -498,7 +929,7 @@
       "ETHUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-22T03:49:20+00:00"
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "Jim Cramer's list of stocks to buy — and names to trim — right now",
@@ -675,7 +1106,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-22T03:49:20+00:00"
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "Jim Cramer's top 10 things to watch in the stock market Monday",
@@ -697,7 +1128,7 @@
     "published": "2026-12-21T13:51",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-22T03:49:20+00:00"
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports - Reuters",
@@ -746,7 +1177,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-22T03:49:20+00:00"
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "NA Morning Kickstart: Stocks move higher and the USD slips as Christmas week gets",
@@ -784,7 +1215,7 @@
     "published": "2026-12-21T12:53",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-22T03:49:20+00:00"
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "Ethereum plans to suspend security penalty over quantum attack concerns",
@@ -796,7 +1227,7 @@
       "ETHUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-22T03:49:20+00:00"
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "Stocks post gains as investors weigh AI, inflation risks - Reuters",
@@ -831,7 +1262,7 @@
       "GLOBAL"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-22T03:49:20+00:00"
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
@@ -1200,6 +1631,88 @@
     ],
     "kind": "crypto",
     "collected_at": "2026-12-21T21:35:51+00:00"
+  },
+  {
+    "headline": "Nine-man Bilbao hang on for win over Real Betis",
+    "snippet": "",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-21 22:40:00",
+    "tags": [],
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "North Korean leader Kim Jong Un vows to bolster nuclear forces",
+    "snippet": "Kim went on to reiterate the country’s stance that its nuclear arsenal was not up for negotiation.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-21 22:40:00",
+    "tags": [],
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Atrium Therapeutics Announces Inducement Grants under Nasdaq Listing Rule 5635(c)(4)",
+    "snippet": "SAN DIEGO, Dec. 21, 2026 /PRNewswire/ — Atrium Therapeutics, Inc. (Nasdaq: RNA) (the “Company”) today announced it awarded inducement grants on December 20, 2026 under the Company’s 2026 Employment Inducement...",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-21 22:40:00",
+    "tags": [
+      "US500",
+      "US100"
+    ],
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "High-wire crime: Men stole AT&T copper fiber from Winston-Salem utility poles, police say",
+    "snippet": "“The cable was cut down from between telephone poles. It appears the suspects used a ladder.\"",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-21 22:40:00",
+    "tags": [
+      "COPPER",
+      "US500",
+      "US30"
+    ],
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Mr. and Mrs. Potato Head Are Staying Put as Hasbro Packs for Boston",
+    "snippet": "Hasbro says its iconic Potato Head statues will stay in Rhode Island, moving to Hasbro Children's Hospital as the company relocates to Boston.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-21 22:40:00",
+    "tags": [],
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "SAB first bank in MENA to win EIPM-Peter Kraljic Award",
+    "snippet": "Saudi Awwal Bank has achieved a significant milestone by becoming the first bank in the Middle East and North Africa to win the EIPM-Peter Kraljic Award in the Strategic Partnership and Value Creation category. The award was presented at the 17th awards ceremony, held on Dec. 3, as part of the European Institute of Purchasing Management Annual Conference. This global recognition reflects SAB’s continued commitment to procurement excellence and its evolution into a strategic business enabler, driv",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-21 22:40:00",
+    "tags": [
+      "EUR",
+      "GLOBAL"
+    ],
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "Dhanvantari and Ayurveda",
+    "snippet": "Dhanvantari and Ayurveda: explores the divine physician’s avatars, eight branches of Ashtanga Ayurveda, and the sacred link between health and longevity.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-21 22:40:00",
+    "tags": [],
+    "collected_at": "2026-12-22T10:40:23+00:00"
+  },
+  {
+    "headline": "9 Things To Bring Inside Before The Next Freeze",
+    "snippet": "Experts weigh in on what items you should bring indoors to keep them safe.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-21 22:40:00",
+    "tags": [],
+    "collected_at": "2026-12-22T10:40:23+00:00"
   },
   {
     "headline": "All runways reopen at Sea-Tac Airport following severe winter storm disruptions",
@@ -3633,499 +4146,5 @@
       "CH20"
     ],
     "collected_at": "2026-12-19T15:46:40+00:00"
-  },
-  {
-    "headline": "Man brutally beaten by teens at Chicago McDonald's after defending elderly customer, lawsuit says",
-    "snippet": "A Chicago man has filed a lawsuit against the operator of a Northwest Side McDonald’s after he was allegedly brutally beaten by a group of teenagers.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-19 03:46:00",
-    "tags": [],
-    "collected_at": "2026-12-19T15:46:40+00:00"
-  },
-  {
-    "headline": "Naperville Community Mourns Shooting Victims and Supports Survivor",
-    "snippet": "Neighbors gathered to pray for Chequita Vaughn and her children after a shooting by her estranged husband, while seven-year-old Hunter remains in critical condition.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-19 03:46:00",
-    "tags": [],
-    "collected_at": "2026-12-19T15:46:40+00:00"
-  },
-  {
-    "headline": "PIC launches dedicated Lipid Clinic to strengthen preventive cardiology services",
-    "snippet": "Peshawar - The Peshawar Institute of Cardiology (PIC-MTI) has launched a dedicated Lipid Clinic in collaboration with the International Atherosclerosis Society (IAS) and the Familial Hypercholesterolemia Studies Collaboration (FHSC), marking an important step towards strengthening preventive cardiology services in Khyber.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-19 03:46:00",
-    "tags": [],
-    "collected_at": "2026-12-19T15:46:40+00:00"
-  },
-  {
-    "headline": "Miami Heat Face Struggling Los Angeles Clippers Looking to Complete Season Sweep",
-    "snippet": "The Miami Heat (17-9) and Los Angeles Clippers (5-20) meet for the second and final regular-season meeting, with Miami seeking a sweep after a narrOw overtime win in the first matchup. The Clippers are missing Aaron Gordon and Zeke Nnaji following their trade acquisition,while the Heat are without Davion Mitchell and Andrew Wiggins.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-19 00:38:00",
-    "tags": [],
-    "collected_at": "2026-12-19T12:38:11+00:00"
-  },
-  {
-    "headline": "Cooper Heating & Cooling Donates $59,000 in Equipment to Three Denver-Area Trade Schools to Support the Future of Skilled Trades",
-    "snippet": "Locally owned, family-owned and veteran-owned Colorado home services company invests in hands-on technical education, career development and the next generation of skilled trades professionals. DENVER, Dec. 18, 2026 /PRNewswire/ —...",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-19 00:38:00",
-    "tags": [],
-    "collected_at": "2026-12-19T12:38:11+00:00"
-  },
-  {
-    "headline": "Pedestrian critically hurt in vehicle collision in Powell River, B.C.",
-    "snippet": "",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-19 00:38:00",
-    "tags": [],
-    "collected_at": "2026-12-19T12:38:11+00:00"
-  },
-  {
-    "headline": "Enablence Technologies Inc.: Enablence Technologies Announces Uplisting to Toronto Stock Exchange",
-    "snippet": "Ottawa, Ontario--(Newsfile Corp. - December 18, 2026) - Enablence Technologies Inc. (TSXV: ENA) (\"Enablence\" or the \"Company\"), a leading provider of photonics semiconductors for datacom, telecom, ...",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-19 00:38:00",
-    "tags": [],
-    "collected_at": "2026-12-19T12:38:11+00:00"
-  },
-  {
-    "headline": "'Even if premium was 50 sen, I wouldn't mind,' says activist on KLSCAH",
-    "snippet": "Hishamuddin says historical and cultural significance far outweighs the premium charged.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-19 00:38:00",
-    "tags": [],
-    "collected_at": "2026-12-19T12:38:11+00:00"
-  },
-  {
-    "headline": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-    "snippet": "",
-    "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
-    "source": "markets",
-    "published": "2026-12-18T23:42",
-    "tags": [],
-    "kind": "crypto",
-    "collected_at": "2026-12-21T12:49:08+00:00"
-  },
-  {
-    "headline": "Nvidia board consulted US national security officials before Huang's return - Reuters",
-    "snippet": "Nvidia board consulted US national security officials before Huang's return Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
-    "source": "markets",
-    "published": "2026-12-18T23:25",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-20T07:49:35+00:00"
-  },
-  {
-    "headline": "Jim Cramer’s guide to investing: two lessons every investor should learn",
-    "snippet": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
-    "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-    "source": "markets",
-    "published": "2026-12-18T23:14",
-    "tags": [
-      "US500"
-    ],
-    "kind": "general",
-    "collected_at": "2026-12-20T07:49:35+00:00"
-  },
-  {
-    "headline": "Trump says he wants Fed's Cook out, as Hassett prepares report - Reuters",
-    "snippet": "Trump says he wants Fed's Cook out, as Hassett prepares report Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5",
-    "source": "markets",
-    "published": "2026-12-18T22:54",
-    "tags": [
-      "USD"
-    ],
-    "kind": "general",
-    "collected_at": "2026-12-20T07:49:35+00:00"
-  },
-  {
-    "headline": "Binance restricts KuCoin transactions following EU sanctions",
-    "snippet": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
-    "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "markets",
-    "published": "2026-12-18T22:05",
-    "tags": [],
-    "kind": "crypto",
-    "collected_at": "2026-12-21T12:49:08+00:00"
-  },
-  {
-    "headline": "investingLive Americas market news wrap: Stocks continue the comeback, USD climbs",
-    "snippet": "<ul><li><a href=\"https://investinglive.com/news/canada-october-retail-sales-1-0-vs-1-5-expected\" rel=\"follow\">Canada October retail sales -1.0% vs -1.5% expected</a></li><li><a href=\"https://investinglive.com/central-banks/williams-says-policy-needs-to-be-more-restrictive-as-demand-becomes-the-new-t",
-    "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-stocks-continue-the-comeback-usd-climbs/",
-    "source": "markets",
-    "published": "2026-12-18T22:03",
-    "tags": [
-      "USD",
-      "CAD"
-    ],
-    "kind": "forex",
-    "collected_at": "2026-12-20T21:18:01+00:00"
-  },
-  {
-    "headline": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia - Reuters",
-    "snippet": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5",
-    "source": "markets",
-    "published": "2026-12-18T21:33",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-20T07:49:35+00:00"
-  },
-  {
-    "headline": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-    "snippet": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
-    "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "markets",
-    "published": "2026-12-18T21:31",
-    "tags": [],
-    "kind": "crypto",
-    "collected_at": "2026-12-21T12:49:08+00:00"
-  },
-  {
-    "headline": "France passes 2027 budget, Macron's last, ahead of presidential vote - Reuters",
-    "snippet": "France passes 2027 budget, Macron's last, ahead of presidential vote Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV092Mm1kal9iTUgxV0tMV213ZERZd2FBZUhCR2ZVT2VkY3BNQ0laYkt2cnVIVFZmRWVDUW1CXzVUSkdQQWJPbW9WU2l3NjZYVTd2a2RkbFBMelFkWjBqUUxKTWpSQVNkdnRVSmtGekpjU2dITG5XMTFwSVR4eGRpQWFyZVV2QlFDOVpvNkRLMmU3bF9yY0FKTWRlREQyTlVCX3N1eU9DSUkxeWg2ckE2Z3psUklKamkxMTZxXw?oc=5",
-    "source": "markets",
-    "published": "2026-12-18T21:18",
-    "tags": [
-      "EUR"
-    ],
-    "kind": "general",
-    "collected_at": "2026-12-20T07:49:35+00:00"
-  },
-  {
-    "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-    "snippet": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
-    "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "markets",
-    "published": "2026-12-18T21:09",
-    "tags": [
-      "BTCUSD"
-    ],
-    "kind": "crypto",
-    "collected_at": "2026-12-21T12:49:08+00:00"
-  },
-  {
-    "headline": "French Parliament passes 2027 budget without stablecoin swap tax",
-    "snippet": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
-    "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "markets",
-    "published": "2026-12-18T20:49",
-    "tags": [
-      "EUR"
-    ],
-    "kind": "crypto",
-    "collected_at": "2026-12-21T12:49:08+00:00"
-  },
-  {
-    "headline": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-    "snippet": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
-    "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "markets",
-    "published": "2026-12-18T20:42",
-    "tags": [],
-    "kind": "crypto",
-    "collected_at": "2026-12-21T12:49:08+00:00"
-  },
-  {
-    "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
-    "snippet": "Oil set for weekly gain on Middle East tanker attacks Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
-    "source": "markets",
-    "published": "2026-12-18T20:23",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-19T17:41:12+00:00"
-  },
-  {
-    "headline": "USDCAD Technicals: The USDCAD is down for the 2nd day in a row, but only into the close support target",
-    "snippet": "<p>The daily chart: Old resistance is now support</p><p>The USDCAD bottomed for the year in early February. Since then, the price has been trending to the upside with a series of higher highs and higher lows, although there has been plenty of up-and-down volatility along the way.</p><p>Looking at th",
-    "url": "https://investinglive.com/technical-analysis/usdcad-technicals-the-usdcad-is-down-for-the-2nd-day-in-a-row-but-only-into-the-close-support-target/",
-    "source": "markets",
-    "published": "2026-12-18T20:20",
-    "tags": [
-      "USD",
-      "US500",
-      "US30"
-    ],
-    "kind": "forex",
-    "collected_at": "2026-12-18T23:29:40+00:00"
-  },
-  {
-    "headline": "Iraq militia rejects weapons confiscations, defying prime minister - Reuters",
-    "snippet": "Iraq militia rejects weapons confiscations, defying prime minister Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0NPMmlhXzN1blpDMVBvQmtaN0k1RTRrX3VNQzBsazd6b045X0VzcGxNalB4UjcyeWJ6TzNSbS11cWJaRkI1cDNOZXJRcUwwNEsxY2VTUURieG1oVmZnX2tZODVPejVJNjdVOEZmM1lCM1FsNEJ0WjVPM01Yd3VUV1U5c0c4Sm9jM3kwblJTN2NvNGhpX3lWc3Z6emlMcG4xZU1XeVNmRFlPdmpnUFhaallLV1Mwc0ptTWNBS1dvQjRwYk92SHM0SA?oc=5",
-    "source": "markets",
-    "published": "2026-12-18T20:04",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-20T07:49:35+00:00"
-  },
-  {
-    "headline": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-    "snippet": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-    "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
-    "source": "markets",
-    "published": "2026-12-18T19:31",
-    "tags": [
-      "US500",
-      "US100"
-    ],
-    "kind": "general",
-    "collected_at": "2026-12-20T07:49:35+00:00"
-  },
-  {
-    "headline": "Power cuts hit Russian-annexed Crimea, Russian-held Kherson, Zaporizhzhia, officials say - Reuters",
-    "snippet": "Power cuts hit Russian-annexed Crimea, Russian-held Kherson, Zaporizhzhia, officials say Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONDhrelhVM0UyUzZFbU9mcUNHazhqUDdJNzV5dXdRbThPTU1CclpqV3FxcHBwcjlJdE90OE9mQU9WZWV3ZUpXN1VobHRiWV92cDNrZkRNRndUdXdLbVRSWHp3U2dIUU1JTm4tZGpYaHdMVkh5anE5OXBxY3UtOGRkNnUxSTdSQnpnWkNBNUpOaDJPeE9IaU1kTE1iTHR3Q0VNWGtJMGxNZDVkaG1aMWhjdUEzYw?oc=5",
-    "source": "markets",
-    "published": "2026-12-18T19:28",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-20T01:56:31+00:00"
-  },
-  {
-    "headline": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
-    "snippet": "",
-    "url": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
-    "source": "markets",
-    "published": "2026-12-18T19:09",
-    "tags": [],
-    "kind": "crypto",
-    "collected_at": "2026-12-21T06:09:34+00:00"
-  },
-  {
-    "headline": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-    "snippet": "",
-    "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
-    "source": "markets",
-    "published": "2026-12-18T19:02",
-    "tags": [],
-    "kind": "crypto",
-    "collected_at": "2026-12-21T06:09:34+00:00"
-  },
-  {
-    "headline": "Bank stocks show signs off life after a bruising sell-off. What happened — and what's next",
-    "snippet": "Is the bottom in for bank stocks? One can only hope.",
-    "url": "https://www.cnbc.com/investingclub/2026/12/18/bank-stocks-show-signs-of-life-after-a-bruising-sell-off-what-happened-and-whats-next.html",
-    "source": "markets",
-    "published": "2026-12-18T18:57",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-20T01:56:31+00:00"
-  },
-  {
-    "headline": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-    "snippet": "Financials have gone nowhere for a year. Pollyanna would see that glass as half full.",
-    "url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
-    "source": "markets",
-    "published": "2026-12-18T18:15",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-19T23:12:43+00:00"
-  },
-  {
-    "headline": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade - Reuters",
-    "snippet": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA?oc=5",
-    "source": "markets",
-    "published": "2026-12-18T18:11",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-19T23:12:43+00:00"
-  },
-  {
-    "headline": "NZDUSD and AUDUSD are trying to rebound off the lows, but there is still work to do",
-    "snippet": "<p>The NZDUSD and AUDUSD have both been under pressure in 2026, with the declines from their respective highs for the year being even more pronounced.</p><p>The NZDUSD ended 2025 near 0.5753 and is currently trading near 0.5361, representing a decline of 6.81% on the year. However, the pair traded a",
-    "url": "https://investinglive.com/technical-analysis/nzdusd-and-audusd-are-trying-to-rebound-off-the-lows-but-there-is-still-work-to-do/",
-    "source": "markets",
-    "published": "2026-12-18T18:05",
-    "tags": [
-      "USD",
-      "NZD"
-    ],
-    "kind": "forex",
-    "collected_at": "2026-12-18T19:37:45+00:00"
-  },
-  {
-    "headline": "Portugal fast-tracks entry of skilled migrants, investors as labour shortages bite - Reuters",
-    "snippet": "Portugal fast-tracks entry of skilled migrants, investors as labour shortages bite Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSDNrNzlHcEtNczNLTklYNzl6SmRGZFNheEc1SnUyZHZmVDFSLTlMRksxYmI2UDVEUWM1clBBWlVvUzlMbWM5NF9CaFM0T1hwdmFRUXpfTUJ5UnV6d3FTTmEzOEdkVFhSYVVqVEFrVXR1SXlUcERHV0xUeUZrRDNwODhQdGplclRBdlN3dUtsaHBYVndaVFlfd3VwYnFMYTZIRUx3ZkR2Yl9GSnpCQ2lXY1ZYTmhkM2dy?oc=5",
-    "source": "markets",
-    "published": "2026-12-18T17:51",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-19T23:12:43+00:00"
-  },
-  {
-    "headline": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-    "snippet": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
-    "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "markets",
-    "published": "2026-12-18T17:40",
-    "tags": [
-      "JPY",
-      "BTCUSD"
-    ],
-    "kind": "crypto",
-    "collected_at": "2026-12-21T06:09:34+00:00"
-  },
-  {
-    "headline": "Iran investigates shooting that killed four at Friday prayers - Reuters",
-    "snippet": "Iran investigates shooting that killed four at Friday prayers Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZG5kUTg5VU5iNTE0X3pQd2ZVUHdHaExnTXNqREx2YkV0eTdtajRieWk2Y3E0YUZISWN4X2NVcFdHMmhkVUVsaVJCdzhfOVYtWmo5U2Rib1o3QWNCVzlDVE1RdjVnLUVLbHlfY1M3QWc1NHRFZDN5ZTJNU2I5cUY0ZHdCMXBveTl3ODBYZDFwaEFyLVlFdjJqQjA2aTNqQkZiU3YtbUxKSUltbmhtWTdMNW01VQ?oc=5",
-    "source": "markets",
-    "published": "2026-12-18T17:36",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-19T20:20:19+00:00"
-  },
-  {
-    "headline": "‘Avengers: Doomsday’ is getting rough reviews. Here’s why it's not hurting opening weekend",
-    "snippet": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
-    "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-    "source": "markets",
-    "published": "2026-12-18T17:34",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-19T20:20:19+00:00"
-  },
-  {
-    "headline": "Eight nations call for end to attacks on commercial shipping after talks in Berlin - Reuters",
-    "snippet": "Eight nations call for end to attacks on commercial shipping after talks in Berlin Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5",
-    "source": "markets",
-    "published": "2026-12-18T17:33",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-19T17:41:12+00:00"
-  },
-  {
-    "headline": "Notable deaths of 2026 - Reuters",
-    "snippet": "Notable deaths of 2026 Reuters",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yUW5xcVV3THY0dG9xLVZwR0ZQaXBlV0U1Mm1wY2VVaHBYQktNU2xHdzhWRWpKZ0I3dXFNMHFFX3UtRDBDTmhJc1dTM1VwTFRsLU1OelFKcElpbjAzdXhJZndNSC1OZmxMc3J6SHkta29nZw?oc=5",
-    "source": "markets",
-    "published": "2026-12-18T17:15",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-19T15:46:40+00:00"
-  },
-  {
-    "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-    "snippet": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-    "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-    "source": "markets",
-    "published": "2026-12-18T17:09",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-19T15:46:40+00:00"
-  },
-  {
-    "headline": "We're buying again in a market still oversold even after Thursday's incredible rally",
-    "snippet": "We first started putting money to work when the market tipped into oversold on Tuesday.",
-    "url": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
-    "source": "markets",
-    "published": "2026-12-18T16:59",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-19T15:46:40+00:00"
-  },
-  {
-    "headline": "EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry - Reuters",
-    "snippet": "EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQjdEODdsME54c1ZFTWpIZnZTRGg0OFM1bTZfczYzN1JNQ2xpOXRWVlQ5REFOOTV1b2tqeW5kMFVIcWdZUkJfdWU3THNQal9MODZ6S0JkMVlKQmxXM2wybmhlTWZGdHNYQVNSWFBJc2pmdENGVl9McHhkWk1BaVQ5S2pxRGlBZldmZWsxWU5FcTJoSW5lQy04OGxHcnZHemdjVUk1SlE1QmRRUG9XRXo3MFY2Zw?oc=5",
-    "source": "markets",
-    "published": "2026-12-18T16:36",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-19T12:38:11+00:00"
-  },
-  {
-    "headline": "Aid groups say Gaza aid curbs persist under new Israeli government - Reuters",
-    "snippet": "Aid groups say Gaza aid curbs persist under new Israeli government Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcENaUTNSZFNHWVRNUFBVRmszLWlfYm5MUHdyZC1fdE9iUjJROXZOaElybGlRbXRad0xSNXRzenp5UnM3bUh5TVJUWjJtdmQ5UjlYYi1zSXAzZFo2RGxpeFo1ZUNuSGJRZlFralI3VUdjcmRzRWhZSk1CU1Y0NDh1TzlTczJ5QXVhWTYyMl96clNnSzdHTnFvMGZOeUhXNXdxUjZtejVtNkttSWZFZ21ocjdlT043aEhLTFpaag?oc=5",
-    "source": "markets",
-    "published": "2026-12-18T16:27",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-19T12:38:11+00:00"
-  },
-  {
-    "headline": "Mauritius PM says roadmap agreed for Chagos solution within two months - Reuters",
-    "snippet": "Mauritius PM says roadmap agreed for Chagos solution within two months Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ0FCRlE0WHJIU25JREl0Ny1PazBiRkRURG9oTl9XbXhFbVB2c3ktYkx0QTFFbTQ1eWlqd2NSdGdMRzhPRXdMMWRpT2pfLWI3aEFXVUlGYlpfRkR6R0dLZ21Fa19sQTBoYy1EM1JRMlk1c3pZUWQxQWVGN2lXallRdUZScnJzTndMZTluYTFUVnI2RWZLbHR6YUtqU2twQzU1MVJLSXV3Y3JWNVRhbHFpcg?oc=5",
-    "source": "markets",
-    "published": "2026-12-18T16:08",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-19T12:38:11+00:00"
-  },
-  {
-    "headline": "Google launches Gemini Helium AI model that can cut coding costs",
-    "snippet": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
-    "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-    "source": "markets",
-    "published": "2026-12-18T16:02",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-19T12:38:11+00:00"
-  },
-  {
-    "headline": "In Lebanon, Hezbollah unrest casts shadow over festive season - Reuters",
-    "snippet": "In Lebanon, Hezbollah unrest casts shadow over festive season Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUtMN2pHTVotYVRUOVlWM19WaG12TkNvUTZjeE9oRFBlSDRuV0diR1dKOWtxYWtzVjJGU0tQc1JEaEJsNk93dE9OZWN0VjNFajNPdGlGZ1BDQ3FJbU5Ec1VPNjBhR2IxWGZxOFJWOWJSQ0RhU1lTbEpsRGxtd3pzc1gyTE0zZElyMFk4dFdENWl1T1BUMVl2S2JWZUxfVG95bnI4YlRwZUtqbXBoaHdiMg?oc=5",
-    "source": "markets",
-    "published": "2026-12-18T15:04",
-    "tags": [
-      "US500",
-      "US30"
-    ],
-    "kind": "general",
-    "collected_at": "2026-12-19T12:38:11+00:00"
-  },
-  {
-    "headline": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-    "snippet": "The central bank's famous \"dot plot\" faces an uncertain future.",
-    "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-    "source": "markets",
-    "published": "2026-12-18T15:02",
-    "tags": [
-      "USD",
-      "ETHUSD"
-    ],
-    "kind": "general",
-    "collected_at": "2026-12-19T12:38:11+00:00"
-  },
-  {
-    "headline": "US UMich final December consumer sentiment 56.4 vs 55.7 expected",
-    "snippet": "<ul><li>Prelim was 55.7</li><li>Final November was 51.5</li><li>Current conditions vs 51.4 expected</li><li>Expectations vs 58.2 expected</li><li>1-year inflation vs 3.5% prelim</li><li>5-year inflation vs 3.2% prelim</li></ul><p dir=\"ltr\">This is the final December reading from the University of Mi",
-    "url": "https://investinglive.com/news/us-umich-final-december-consumer-sentiment-vs-55-7-expected/",
-    "source": "markets",
-    "published": "2026-12-18T15:00",
-    "tags": [],
-    "kind": "forex",
-    "collected_at": "2026-12-18T18:16:55+00:00"
-  },
-  {
-    "headline": "Iraqi leader visits militia stronghold after ordering fighters to disarm - Reuters",
-    "snippet": "Iraqi leader visits militia stronghold after ordering fighters to disarm Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0NPMmlhXzN1blpDMVBvQmtaN0k1RTRrX3VNQzBsazd6b045X0VzcGxNalB4UjcyeWJ6TzNSbS11cWJaRkI1cDNOZXJRcUwwNEsxY2VTUURieG1oVmZnX2tZODVPejVJNjdVOEZmM1lCM1FsNEJ0WjVPM01Yd3VUV1U5c0c4Sm9jM3kwblJTN2NvNGhpX3lWc3Z6emlMcG4xZU1XeVNmRFlPdmpnUFhaallLV1Mwc0ptTWNBS1dvQjRwYk92SHM0SA?oc=5",
-    "source": "markets",
-    "published": "2026-12-18T14:55",
-    "tags": [],
-    "kind": "general",
-    "collected_at": "2026-12-18T19:37:45+00:00"
   }
 ]
