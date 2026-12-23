@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-22T20:04:59+00:00",
+    "updated": "2026-12-23T03:13:35+00:00",
     "note": "COT positioning tilt (secondary bias input)"
   },
   "instruments": {
@@ -94,19 +94,19 @@
       "latest_week": "2026-12-16",
       "tilt": {
         "tilt": 1,
-        "net": -10105.0,
-        "delta": 13926.0,
-        "noncomm_long": 94399.0,
-        "noncomm_short": 104504.0,
-        "change_long": -309.0,
-        "change_short": -3584.0,
+        "net": -18743.0,
+        "delta": 5288.0,
+        "noncomm_long": 90262.0,
+        "noncomm_short": 109005.0,
+        "change_long": 72.0,
+        "change_short": -5217.0,
         "week": "2026-12-16",
         "note": "non-commercial net exposure expanded"
       },
       "positions": {
         "report_date": "2026-12-16",
-        "long": 94399.0,
-        "short": 104504.0
+        "long": 90262.0,
+        "short": 109005.0
       }
     },
     "JPY": {
