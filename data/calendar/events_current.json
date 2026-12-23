@@ -42231,7 +42231,7 @@
     "impact": "High",
     "forecast": "0.3%",
     "previous": "0.3%",
-    "actual": "",
+    "actual": "0.25",
     "revision": "",
     "source": "ff-feed"
   },
@@ -49487,17 +49487,6 @@
     "source": "ff-feed"
   },
   {
-    "title": "Foreign Direct Investment ytd/y",
-    "country": "CNY",
-    "date_utc": "2026-12-23T07:02+00:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": "-2.4%",
-    "actual": "",
-    "revision": "",
-    "source": "ff-feed"
-  },
-  {
     "title": "UBS Economic Expectations",
     "country": "CHF",
     "date_utc": "2026-12-23T09:00+00:00",
@@ -49597,6 +49586,17 @@
     "source": "ff-feed"
   },
   {
+    "title": "Unemployment Claims",
+    "country": "USD",
+    "date_utc": "2026-12-23T13:30+00:00",
+    "impact": "Low",
+    "forecast": "190K",
+    "previous": "181K",
+    "actual": "",
+    "revision": "",
+    "source": "ff-feed"
+  },
+  {
     "title": "New Home Sales",
     "country": "USD",
     "date_utc": "2026-12-23T15:00+00:00",
@@ -49658,6 +49658,17 @@
     "impact": "High",
     "forecast": "",
     "previous": "",
+    "actual": "",
+    "revision": "",
+    "source": "ff-feed"
+  },
+  {
+    "title": "Foreign Direct Investment ytd/y",
+    "country": "CNY",
+    "date_utc": "2026-12-24T07:02+00:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": "-2.4%",
     "actual": "",
     "revision": "",
     "source": "ff-feed"

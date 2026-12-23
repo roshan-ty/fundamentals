@@ -1634,7 +1634,7 @@
     "country": "USD",
     "date_utc": "2026-07-01T00:00:00+00:00",
     "impact": "High",
-    "actual": "2.29",
+    "actual": "2.28",
     "previous": "",
     "source_series": "GDPC1",
     "period": "2026-07-01"
@@ -1824,7 +1824,7 @@
     "country": "USD",
     "date_utc": "2026-08-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "0.27",
+    "actual": "0.28",
     "previous": "",
     "source_series": "PCEPILFE",
     "period": "2026-08-01"
@@ -2044,7 +2044,7 @@
     "country": "USD",
     "date_utc": "2026-09-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "0.32",
+    "actual": "0.35",
     "previous": "",
     "source_series": "PCEPILFE",
     "period": "2026-09-01"
@@ -2244,7 +2244,7 @@
     "country": "USD",
     "date_utc": "2026-10-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "0.29",
+    "actual": "0.31",
     "previous": "",
     "source_series": "PCEPILFE",
     "period": "2026-10-01"
@@ -2450,6 +2450,16 @@
     "period": "2026-11-01"
   },
   {
+    "title": "Core PCE Price Index m/m",
+    "country": "USD",
+    "date_utc": "2026-11-01T00:00:00+00:00",
+    "impact": "Medium",
+    "actual": "0.25",
+    "previous": "",
+    "source_series": "PCEPILFE",
+    "period": "2026-11-01"
+  },
+  {
     "title": "Non-Farm Employment Change",
     "country": "USD",
     "date_utc": "2026-11-01T00:00:00+00:00",
@@ -2494,7 +2504,7 @@
     "country": "USD",
     "date_utc": "2026-11-01T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "1191.0",
+    "actual": "1214.0",
     "previous": "1297.0",
     "source_series": "PERMIT",
     "period": "2026-11-01"

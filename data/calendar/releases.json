@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T03:13:35+00:00",
+  "updated": "2026-12-23T19:44:27+00:00",
   "releases": [
     {
       "country": "USD",
@@ -43,11 +43,11 @@
       "dataPoint": "Core PCE Price Index (m/m, y/y)",
       "weight": 1.5,
       "direction": "higher_is_bullish",
-      "period": "2026-10-29T16:30+00:00",
-      "title": "Core PCE Price Index MoM SEP",
-      "actual": "0.3%",
-      "previous": "0.2%",
-      "forecast": "0.2%"
+      "period": "2026-11-25T13:30+00:00",
+      "title": "Core PCE Price Index m/m",
+      "actual": "0.25",
+      "previous": "0.3%",
+      "forecast": "0.3%"
     },
     {
       "country": "USD",

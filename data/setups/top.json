@@ -1,17 +1,8 @@
 {
   "meta": {
-    "updated": "2026-12-23T03:13:35+00:00"
+    "updated": "2026-12-23T19:44:27+00:00"
   },
   "setups": [
-    {
-      "symbol": "GBPUSD",
-      "name": "GBPUSD",
-      "verdict": "Very Bearish",
-      "direction": "Sell",
-      "confidence": 1.0,
-      "importance": 2,
-      "rationale": "Very Bearish — GBP: Bearish · USD: Bullish"
-    },
     {
       "symbol": "GBPJPY",
       "name": "GBPJPY",
@@ -38,24 +29,6 @@
       "confidence": 1.0,
       "importance": 2,
       "rationale": "Very Bearish — GBP: Bearish · AUD: Bullish"
-    },
-    {
-      "symbol": "USDCAD",
-      "name": "USDCAD",
-      "verdict": "Very Bullish",
-      "direction": "Buy",
-      "confidence": 1.0,
-      "importance": 2,
-      "rationale": "Very Bullish — USD: Bullish · CAD: Bearish"
-    },
-    {
-      "symbol": "USDSGD",
-      "name": "USDSGD",
-      "verdict": "Very Bullish",
-      "direction": "Buy",
-      "confidence": 1.0,
-      "importance": 2,
-      "rationale": "Very Bullish — USD: Bullish · SGD: Bearish"
     },
     {
       "symbol": "AUDCAD",
@@ -110,6 +83,33 @@
       "confidence": 0.4,
       "importance": 2,
       "rationale": "Very Bearish"
+    },
+    {
+      "symbol": "XPDUSD",
+      "name": "XPDUSD",
+      "verdict": "Very Bearish",
+      "direction": "Sell",
+      "confidence": 0.4,
+      "importance": 2,
+      "rationale": "Very Bearish"
+    },
+    {
+      "symbol": "OIL",
+      "name": "OIL",
+      "verdict": "Very Bearish",
+      "direction": "Sell",
+      "confidence": 0.4,
+      "importance": 2,
+      "rationale": "Very Bearish"
+    },
+    {
+      "symbol": "EURGBP",
+      "name": "EURGBP",
+      "verdict": "Bullish",
+      "direction": "Buy",
+      "confidence": 1.0,
+      "importance": 1,
+      "rationale": "Bullish — EUR: Neutral · GBP: Bearish"
     }
   ]
 }
