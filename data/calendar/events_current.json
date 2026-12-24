@@ -49256,6 +49256,16 @@
     "source": "ff-feed"
   },
   {
+    "title": "Initial Jobless Claims",
+    "country": "USD",
+    "date_utc": "2026-12-19T00:00:00+00:00",
+    "impact": "Medium",
+    "actual": "181000.0",
+    "previous": "181000.0",
+    "source_series": "ICSA",
+    "period": "2026-12-19"
+  },
+  {
     "title": "Private Sector Credit m/m",
     "country": "AUD",
     "date_utc": "2026-12-21T00:30+00:00",
@@ -49654,21 +49664,10 @@
   {
     "title": "BOJ Gov Ueda Speaks",
     "country": "JPY",
-    "date_utc": "2026-12-24T01:05+00:00",
+    "date_utc": "2026-12-24T03:44+00:00",
     "impact": "High",
     "forecast": "",
     "previous": "",
-    "actual": "",
-    "revision": "",
-    "source": "ff-feed"
-  },
-  {
-    "title": "Foreign Direct Investment ytd/y",
-    "country": "CNY",
-    "date_utc": "2026-12-24T07:02+00:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": "-2.4%",
     "actual": "",
     "revision": "",
     "source": "ff-feed"
@@ -49757,6 +49756,17 @@
     "impact": "Holiday",
     "forecast": "",
     "previous": "",
+    "actual": "",
+    "revision": "",
+    "source": "ff-feed"
+  },
+  {
+    "title": "Foreign Direct Investment ytd/y",
+    "country": "CNY",
+    "date_utc": "2026-12-25T07:02+00:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": "-2.4%",
     "actual": "",
     "revision": "",
     "source": "ff-feed"
