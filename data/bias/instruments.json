@@ -1,18 +1,18 @@
 {
   "meta": {
-    "updated": "2026-12-23T19:44:27+00:00",
+    "updated": "2026-12-24T03:10:17+00:00",
     "method": "verdict v3"
   },
   "instruments": {
     "XAUUSD": {
-      "verdict": "Very Bearish",
-      "halo": "signal -3",
+      "verdict": "Bearish",
+      "halo": "signal -1",
       "notes": [
-        "institutional flow leans adverse",
+        "institutional flow leans supportive",
         "real-yield rising (headwind)",
         "2Y yield rising (headwind)"
       ],
-      "cot_tilt": -1.0
+      "cot_tilt": 1.0
     },
     "XAGUSD": {
       "verdict": "Very Bearish",
@@ -35,23 +35,23 @@
       "cot_tilt": -1.0
     },
     "XPDUSD": {
-      "verdict": "Very Bearish",
-      "halo": "signal -3",
+      "verdict": "Bearish",
+      "halo": "signal -1",
       "notes": [
-        "institutional flow leans adverse",
+        "institutional flow leans supportive",
         "real-yield rising (headwind)",
         "2Y yield rising (headwind)"
       ],
-      "cot_tilt": -1.0
+      "cot_tilt": 1.0
     },
     "OIL": {
-      "verdict": "Very Bearish",
-      "halo": "signal -2",
+      "verdict": "Neutral",
+      "halo": "signal +0",
       "notes": [
         "2Y yield rising (headwind)",
-        "institutional flow leans adverse"
+        "institutional flow leans supportive"
       ],
-      "cot_tilt": -1.0
+      "cot_tilt": 1.0
     },
     "BRENT": {
       "verdict": "Neutral",
@@ -63,13 +63,13 @@
       "cot_tilt": 1.0
     },
     "COPPER": {
-      "verdict": "Neutral",
-      "halo": "signal +0",
+      "verdict": "Very Bearish",
+      "halo": "signal -2",
       "notes": [
         "2Y yield rising (headwind)",
-        "institutional flow leans supportive"
+        "institutional flow leans adverse"
       ],
-      "cot_tilt": 1.0
+      "cot_tilt": -1.0
     },
     "US500": {
       "verdict": "Bearish",

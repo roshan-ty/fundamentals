@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-23T19:44:27+00:00"
+    "updated": "2026-12-24T03:10:17+00:00"
   },
   "setups": [
     {
@@ -58,15 +58,6 @@
       "rationale": "Very Bearish — CAD: Bearish · JPY: Bullish"
     },
     {
-      "symbol": "XAUUSD",
-      "name": "XAUUSD",
-      "verdict": "Very Bearish",
-      "direction": "Sell",
-      "confidence": 0.4,
-      "importance": 2,
-      "rationale": "Very Bearish"
-    },
-    {
       "symbol": "XAGUSD",
       "name": "XAGUSD",
       "verdict": "Very Bearish",
@@ -85,17 +76,8 @@
       "rationale": "Very Bearish"
     },
     {
-      "symbol": "XPDUSD",
-      "name": "XPDUSD",
-      "verdict": "Very Bearish",
-      "direction": "Sell",
-      "confidence": 0.4,
-      "importance": 2,
-      "rationale": "Very Bearish"
-    },
-    {
-      "symbol": "OIL",
-      "name": "OIL",
+      "symbol": "COPPER",
+      "name": "COPPER",
       "verdict": "Very Bearish",
       "direction": "Sell",
       "confidence": 0.4,
@@ -110,6 +92,24 @@
       "confidence": 1.0,
       "importance": 1,
       "rationale": "Bullish — EUR: Neutral · GBP: Bearish"
+    },
+    {
+      "symbol": "EURJPY",
+      "name": "EURJPY",
+      "verdict": "Bearish",
+      "direction": "Sell",
+      "confidence": 1.0,
+      "importance": 1,
+      "rationale": "Bearish — EUR: Neutral · JPY: Bullish"
+    },
+    {
+      "symbol": "EURCHF",
+      "name": "EURCHF",
+      "verdict": "Bearish",
+      "direction": "Sell",
+      "confidence": 1.0,
+      "importance": 1,
+      "rationale": "Bearish — EUR: Neutral · CHF: Bullish"
     }
   ]
 }
