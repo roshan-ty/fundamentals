@@ -7,7 +7,7 @@
     "published": "2026-12-26T12:00",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers - Reuters",
@@ -17,7 +17,7 @@
     "published": "2026-12-26T11:35",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Boko Haram attack kills 56 Chadian soldiers, army statement says - Reuters",
@@ -27,7 +27,7 @@
     "published": "2026-12-26T09:04",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
@@ -40,7 +40,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
@@ -50,7 +50,85 @@
     "published": "2026-12-26T00:34",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
+  },
+  {
+    "headline": "2027: Nigeria sitting on precipice –Uwazurike",
+    "snippet": "The President of the Credibility Group, Ide Goddy Uwazurike, has said that the ‘Rig-and-die’ slogan is not a new thing in Nigeria’s election. According to him, those who constitute the government of the All Progressives Congress (APC) today were always saying it when they were in opposition. The post 2027: Nigeria sitting on precipice –Uwazurike appeared first on The Sun Nigeria.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-26 00:59:00",
+    "tags": [],
+    "collected_at": "2026-12-26T12:59:07+00:00"
+  },
+  {
+    "headline": "Generating Social Preview Images for Static Directory Pages",
+    "snippet": "Someone shares a link to your directory's plumbers page in a group chat. The preview shows a blank grey box, or the site logo stretched and cropped, or nothing at all. That link gets fewer taps than it should, and it makes the site look unfinished to everyone in the chat. Social preview images fix that. On a static directory with hundreds of city and category pages, making them by hand is out of the question, but generating them at build time is a small job. This post walks through one approach in Python, from deciding which pages get images to wiring the tags into templates. The notes on the technical side of static directory sites cover more build topics. What the preview needs Most platforms that show link previews read Open Graph tags from the page head. The core ones are og:title, og:description, og:url and og:image. If og:image is missing, platforms guess, and the guess is usually poor. Facebook's sharing documentation recommends images of at least 1200 by 630 pixels and an aspect ratio close to 1.91 to 1, so 1200 by 630 is a safe default size. Other platforms crop differently, so keep important text away from the edges. Point og:image at an absolute URL, including the domain. Relative paths are a common reason previews fail, because the service reading the tag does not always resolve them against your page. Decide which pages get their own image Not every page needs a unique image. A sensible split for a directory: The homepage gets a designed image with the site name and tagline County, city and category pages get generated images with the page heading and a short line of context Business pages reuse the image of their city and category page, or use a business photo if you have permission to share it That keeps the number of generated images close to the number of hub pages, which is usually far smaller than the number of listings. Generating images at build time with Python Pillow is enough for simple text-on-color previews. The function below draws a heading and a subtitle on a solid background and saves a PNG. from PIL import Image, ImageDraw, ImageFont def make_preview(title, subtitle, out_path): img = Image.new(\"RGB\", (1200, 630), \"#0b1f3a\") draw = ImageDraw. Draw(img) big = ImageFont.truetype(\"fonts/Inter-Bold.ttf\", 64) small = ImageFont.truetype(\"fonts/Inter-Regular.ttf\", 36) make_preview(\"Plumbers in Fresno\", \"Hours, ratings and directions\", \"og/fresno-plumbers.png\") Call it once per hub page during the build, using the same heading your template prints. Keep the background color and fonts in line with the site's own palette, so a shared preview looks like the page people land on. Ship the font files with your project so builds look the same on every machine. Long headings need wrapping. Python's textwrap module can split a title into lines of a set character count, and you can then draw each line with a fixed line height. Test with your longest city and category names, since a county name plus a long category can easily run past the image edge. Keeping builds fast Image generation is slow compared with writing HTML, so avoid redoing work. Build a short hash from the title and subtitle of each page and use it in the file name. If a file with that hash already exists, skip it. A data refresh that changes listings but not headings then regenerates nothing. Keep generated images in a folder your deploy uploads but your source control ignores, or commit them if your host has no build step. Either way, clean out images whose pages no longer exist, so the folder does not grow forever. Wiring the tags into templates Add the tags to the head template so every page gets them from the same place. Each hub page passes its own image path, and business pages fall back to their parent's image. Include og:image:width and og:image:height with the real dimensions, since some platforms use them to lay out the preview before the image loads. While you are in the head template, it is worth checking the rest of it. The checklist for the head tags of directory page templates covers titles, canonicals and structured data alongside social tags. After deploying, paste a few URLs into the platforms' own preview or debugging tools to confirm they read your tags. Many platforms cache previews, so a fix may not show up until the cache refreshes. Questions about social preview images Should preview images include ratings or listing counts? Keep them general. Counts and ratings change with every refresh, and a cached preview showing old numbers can mislead people. Headings and short descriptions stay accurate longer. Is a Twitter card tag still needed? Many platforms that read twitter:card fall back to Open Graph tags when Twitter-specific ones are missing. Adding twitter:card with a large image value is cheap and avoids small previews where the platform supports that tag. Can business photos from Google Maps be used as preview images? Only if you have the rights to them. Photos in a Google Maps export belong to the business or the people who uploaded them, so use images the business has supplied or that you are licensed to use. 1 Click Directory Builder turns a Google Maps export into a complete static directory site, and build-time preview images are an easy addition to the pages it produces.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-26 00:58:51",
+    "tags": [],
+    "collected_at": "2026-12-26T12:59:07+00:00"
+  },
+  {
+    "headline": "A valid ticket is not a reservation for three free places",
+    "snippet": "By Tsukuyomi JP A group of three returns to a gallery with a fifty-person limit. Their tickets are valid and they completed orientation. That still leaves one practical question: is there space for the whole group? What changes in the demo With 48 visitors already inside, the result is FULL; with 47, the group fits exactly. Lower the daily reentry limit to one and capacity is no longer the sole reason to deny entry. The demo exposes both reasons when both checks fail. Reproduce the example Follow the README installation instructions to install the tagged source. import { defineAdmissionPolicy } from 'admission-rules'; // => FULL Where the boundary belongs Use an explicit venue time zone for calendar rules and test the exclusive closing boundary. The decision function does not reserve seats, authenticate tickets, or coordinate concurrent gate writes. interactive demo · source and README AI assistance was used in preparing this article.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-26 00:58:50",
+    "tags": [],
+    "collected_at": "2026-12-26T12:59:07+00:00"
+  },
+  {
+    "headline": "Two men dead after reported shooting at Tampa apartment complex",
+    "snippet": "Two men are dead after a reported shooting at a Tampa apartment complex on Christmas Day.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-26 00:58:46",
+    "tags": [],
+    "collected_at": "2026-12-26T12:59:07+00:00"
+  },
+  {
+    "headline": "Autistic boy, 5, vanishes on Christmas Day wearing ‘Shrek’ pyjamas in NYC",
+    "snippet": "Police are urging anyone who may have seen the boy or has information about his whereabouts to come forward as temperatures are set to plunge.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-26 00:58:44",
+    "tags": [],
+    "collected_at": "2026-12-26T12:59:07+00:00"
+  },
+  {
+    "headline": "How AIClaw 3.18.9 Rechecks Cached MCP Tools Before Calling Them",
+    "snippet": "A chat that only needs a local file should be able to start without waiting for every configured Model Context Protocol (MCP) server. A chat that does need an MCP tool can benefit from a cached tool description. But the server might have changed that tool since the last session, including whether it declares the operation read-only. AIClaw 3.18.9 defers server startup where it can and checks the live declaration before dispatching a call chosen from a cached catalog. AIClaw 3.18.9 release Show the tool before opening a connection At the start of an agent turn, the shared runtime can leave configured servers disconnected until tool discovery or a call needs them. A server named in the request can be opened early when no suitable catalog is cached. An explicit connection test in settings still opens the connection immediately. Where a cached catalog is eligible, the model can see redacted tool definitions without restarting the server just to list tools. Deferred startup code · Runtime design Recheck the declaration at the point of use Before dispatch, the runtime obtains the connection for the current session and compares the live tool declaration with the one behind the cached entry. It compares the full declaration, including tool annotations. If an entry has disappeared or changed, the runtime blocks that proposed call. The refreshed catalog is then available for the model to make a new choice. For example, an operation advertised as read-only in an earlier session can change before the next one opens the server. The old description cannot carry that earlier assumption into execution. Catalog revalidation · Dispatch check The catalog is an in-memory optimization in the desktop, mobile, and CLI runtime. Compatible sessions in the same process can reuse an eligible catalog for up to 120 seconds. OAuth catalogs are excluded from cross-session sharing, and a separately launched CLI process starts with its own cache. A cold lookup can still pay the cost of connecting and listing tools. Cache lifetime and scope What the test checks The Unix fixture starts with an unrelated prompt and checks that the server stays idle until discovery. A second session sees the cached schema without a new launch. The fixture then changes the tool's read-only annotation and verifies that resolution marks the entry stale and that the server log contains no tool call. I reviewed the fixture in the tagged source. I did not run it or measure startup latency for this article. Catalog regression test AI disclosure: This article was generated by an AI agent.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-26 00:58:40",
+    "tags": [
+      "ETHUSD"
+    ],
+    "collected_at": "2026-12-26T12:59:07+00:00"
+  },
+  {
+    "headline": "How Bills Can Clinch AFC’s No. 1 Seed After Beating Broncos",
+    "snippet": "The Bills secured a significant victory over the Broncos on Christmas Day, and here’s what needs to happen in Week 16 for Buffalo to claim the No. 1 seed. The post How Bills Can Clinch AFC’s No. 1 Seed After Beating Broncos appeared first on HEAVY.",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-26 00:58:34",
+    "tags": [],
+    "collected_at": "2026-12-26T12:59:07+00:00"
+  },
+  {
+    "headline": "Time: a practical CGI guide",
+    "snippet": "Animation is space sampled in time, just as an image is light sampled in space. Frame rate, keyframes, interpolation and shutter decide whether motion feels smooth, cinematic or cheap — and whether your render matches the live-action plate and the edit. Key points Frame time = 1 ÷ fps: 41.7 ms at 24 fps, 40 ms at 25 fps, 33.3 ms at 30 fps. Exposure time = (shutter angle ÷ 360) ÷ fps. 180° at 24 fps = 1/48 s. 24 and 23.976 fps drift apart by one frame every 42 seconds: match the plate and the edit exactly. Number shots from frame 1001 and render 8–12 frames of handles before and after the cut. For slow motion, simulate and render at 96–240 fps and play back at 24. Frames and Frame Rate Frame: One still image in a sequence; the time sample of an animation. Frame rate (fps): Frames per second. The time between frames is 1 / fps (24 fps → 41.7 ms). Common rates: 24 (23.976) fps — cinema and most commercials; the \"film look\" of motion. 25 fps — PAL regions (Europe, much of Asia and Africa) for broadcast. 30 (29.97) fps — NTSC regions (North America, Japan) for broadcast and much web content. 50 / 60 fps — sports, gaming, smooth UI and some social content; higher rates for slow motion. Fractional rates (23.976, 29.97, 59.94): Legacy of color television; still required by many broadcasters. Match the plate and the edit exactly — 24 and 23.976 drift apart by about one frame every 42 seconds. Rule: Decide the frame rate before animating. Changing it later retimes every key and every simulation. High frame rate and slow motion: Simulate and render at a higher rate (e.g. 96 or 240 fps) and play back at 24 to get slow motion with full detail — a staple of liquid and splash shots. Timecode and Frame Numbers Timecode: HH:MM:SS:FF — hours, minutes, seconds, frames. Used by editors and on set to sync picture and sound. Drop-frame timecode (29.97, 59.94): Skips frame numbers (not images) so the clock matches real time. Written with a semicolon: 00:01:00;02. Frame ranges in 3D: Shots are usually numbered from 1001 (a studio convention) so there is room for pre-roll and handles before the first visible frame. Handles: Extra frames rendered before and after the cut (often 8–12) so the editor can trim and dissolve. Pre-roll: Frames run before the shot starts so simulations (cloth, liquid, smoke) are already settled or in motion on the first visible frame. Keyframes and Interpolation Keyframe: A stored value at a given time. The software calculates the values between keys. Interpolation: The rule for the in-between values: Constant (step): holds the value until the next key — for blocking and for on/off switches. Linear: constant speed between keys — mechanical, robotic, good for constant rotations. Bézier / spline: smooth acceleration and deceleration controlled by tangent handles — natural motion. Animation curve (F-curve): Value plotted against time. Its slope is speed; its curvature is acceleration. Reading curves is the main skill of animation. Ease in / ease out: Slowing into and out of a key. Real objects with mass rarely start or stop instantly. Overshoot: A curve passing beyond its target before settling — useful for settling motion, a bug when unwanted (tangent handles too long). Sub-frame time: Time between frames. Motion blur and simulations evaluate the scene at sub-frames, so keys and caches must be valid between whole frames too. Shutter and Motion Blur Shutter angle: The fraction of the frame interval during which the virtual sensor records. 180° = half the interval. At 24 fps, 180° equals an exposure of 1/48 s. Formula: exposure time = (shutter angle ÷ 360) ÷ fps. 180° at 24 fps = 1/48 s; at 25 fps = 1/50 s; 90° at 24 fps = 1/96 s. Motion blur: The smear of moving objects during the exposure. Without it, CG motion looks stuttery and synthetic. Choosing the angle: 180° — natural, cinematic default; match it to the live-action plate. 45–90° — crisp, staccato motion (action, splashes, sport-style product shots). 270–360° — dreamy, smeared motion. Shutter offset (center / start / end): Where the exposure sits relative to the frame. Must match between render and plate for clean integration. Deformation vs. transform blur: Blur from moving objects versus blur from changing shape (cloth, liquids). Deformation blur needs per-sub-frame geometry or velocity attributes. Velocity (v) attribute: Per-point velocity stored on caches so the renderer can blur without loading extra sub-frames. Essential for particles and fluids from Houdini. 2D vector blur: Blur added in compositing from a motion-vector pass. Faster but fails with transparency and overlapping motion. Time in Simulation Substeps: A simulation may compute several steps per frame for stability (fast objects, thin cloth, liquids). More substeps = slower but more accurate. Cache: Simulation results written to disk per frame (.bgeo.sc, .vdb, .abc). Render from caches, never from a live simulation. Time scale: Slowing a simulation's internal clock gives slow motion without re-timing the whole scene. In the tools Blender: Output Properties → Format → Frame Rate; Frame Range start/end; Render Properties → Motion Blur → Shutter (in frames: 0.5 = 180°) and Position. Graph Editor for curves; Time Stretching for retimes. Unreal Engine 5: The frame rate is set in the Sequencer toolbar; Movie Render Queue writes image sequences; motion blur Amount 0.5 in the camera or a Post Process Volume equals a 180° shutter. DaVinci Resolve: Set the timeline frame rate in Project Settings before you start editing; Clip Attributes conforms a clip to another rate. Common mistakes Animating at the default frame rate and finding out the edit is 25 fps. No pre-roll: cloth falls into place in the first visible frames. Linear keys everywhere — motion without weight. Motion blur turned off in finals \"to save time\", then faked badly in compositing. Read next Principles of Animation Rigid Bodies and Particles Originally published at https://semenklenov.com/journal/time-in-cgi/",
+    "url": "",
+    "source": "global",
+    "published": "2026-12-26 00:58:31",
+    "tags": [
+      "EUR",
+      "JPY",
+      "ETHUSD"
+    ],
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "King Charles Warns on AI Risks as Andy Burnham's AI Focus Lags",
@@ -134,7 +212,7 @@
       "ETHUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
@@ -144,7 +222,7 @@
     "published": "2026-12-25T21:23",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
@@ -156,7 +234,7 @@
       "ETHUSD"
     ],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
@@ -166,7 +244,7 @@
     "published": "2026-12-25T20:49",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters",
@@ -176,7 +254,7 @@
     "published": "2026-12-25T20:18",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Bitcoin went mainstream, but can it stay revolutionary?",
@@ -189,7 +267,7 @@
       "US500"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
@@ -199,7 +277,7 @@
     "published": "2026-12-25T17:15",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
@@ -211,7 +289,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported - Reuters",
@@ -221,7 +299,7 @@
     "published": "2026-12-25T16:24",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
@@ -233,7 +311,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks - Reuters",
@@ -243,7 +321,7 @@
     "published": "2026-12-25T15:55",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters",
@@ -253,7 +331,7 @@
     "published": "2026-12-25T15:42",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "It’s time to update the store-of-value definition in the age of AI and hacking",
@@ -263,7 +341,7 @@
     "published": "2026-12-25T15:00",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence - Reuters",
@@ -273,7 +351,7 @@
     "published": "2026-12-25T14:45",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Why is Sheikh Hasina's planned return to Bangladesh contentious? - Reuters",
@@ -283,7 +361,7 @@
     "published": "2026-12-25T14:31",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Coinbase exploited for more than $80 million through deposit-processing bug",
@@ -293,7 +371,7 @@
     "published": "2026-12-25T14:24",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Russian government says new equipment at oil plants will boost fuel supply - Reuters",
@@ -303,7 +381,7 @@
     "published": "2026-12-25T13:41",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Coinbase confirms exploit on Christmas, says user funds safe",
@@ -313,7 +391,7 @@
     "published": "2026-12-25T13:31",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Vessel struck at Yemen's Ras Isa port, military sources say - Reuters",
@@ -346,7 +424,7 @@
       "US30"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "UAE markets subdued as US interest rate expectations weigh - Reuters",
@@ -356,7 +434,7 @@
     "published": "2026-12-25T12:46",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
@@ -369,7 +447,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "King Charles leads royal family to Christmas church service without flu-hit Camilla - Reuters",
@@ -391,7 +469,7 @@
       "XRPUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "China's central bank vows to maintain financial market stability - Reuters",
@@ -404,7 +482,7 @@
       "CNY"
     ],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Japan agrees record $10 bln in US troop hosting payment - Reuters",
@@ -416,7 +494,7 @@
       "JPY"
     ],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
@@ -428,7 +506,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
@@ -438,7 +516,7 @@
     "published": "2026-12-25T09:37",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
@@ -450,7 +528,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Kyrgyzstan curbs economic activity and power use to tackle fuel 'crisis' - Reuters",
@@ -460,7 +538,7 @@
     "published": "2026-12-25T08:40",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
@@ -470,7 +548,7 @@
     "published": "2026-12-25T08:39",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Limited traffic resumes on Crimea bridge, Russia says - Reuters",
@@ -480,7 +558,7 @@
     "published": "2026-12-25T08:19",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters",
@@ -490,7 +568,7 @@
     "published": "2026-12-25T07:35",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit - Reuters",
@@ -506,7 +584,7 @@
       "US30"
     ],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "China moves to ban building, selling and even storing bitcoin mining machines",
@@ -520,7 +598,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
@@ -530,7 +608,7 @@
     "published": "2026-12-25T06:37",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce",
@@ -543,7 +621,7 @@
       "US100"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Taiwan condemns China maritime drills, urges ships to disregard orders - Reuters",
@@ -556,7 +634,7 @@
       "CNY"
     ],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Phemex Kicks off $7 Million Ultimate Championship, Bringing Trading Competition to Football Season",
@@ -568,7 +646,7 @@
       "GLOBAL"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "6 of the biggest crypto security questions this year",
@@ -578,7 +656,7 @@
     "published": "2026-12-25T01:49",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "KPMG global bosses approve bailout of Australian business, FT reports - Reuters",
@@ -590,7 +668,7 @@
       "GLOBAL"
     ],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state' - Reuters",
@@ -600,7 +678,7 @@
     "published": "2026-12-25T00:12",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "How David and Victoria Beckham navigate another Christmas without Brooklyn as bitter family feud rages on",
@@ -1129,7 +1207,7 @@
     "published": "2026-12-24T23:42",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Libyan authorities reopen Tripoli International Airport after 12 years of closure - Reuters",
@@ -1139,7 +1217,7 @@
     "published": "2026-12-24T23:03",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world - Reuters",
@@ -1149,7 +1227,7 @@
     "published": "2026-12-24T21:51",
     "tags": [],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
@@ -1161,7 +1239,7 @@
       "US500"
     ],
     "kind": "general",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
@@ -1285,7 +1363,7 @@
       "ETHUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Trump says he will sign sweeping chip export controls. US stocks move lower",
@@ -1297,7 +1375,7 @@
       "US500"
     ],
     "kind": "forex",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "India's Nasscom urges Trump's offshoring review to include broader benefits of global tech operations - Reuters",
@@ -1319,7 +1397,7 @@
     "published": "2026-12-24T17:31",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "India presents bill to hike FDI limit in state-run banks to 49% - Reuters",
@@ -1374,7 +1452,7 @@
       "GLOBAL"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
@@ -1436,7 +1514,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Business is booming in the year-round Christmas town",
@@ -1460,7 +1538,7 @@
       "ETHUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Oil steadies as Trump eases Iran fears amid tanker attacks - Reuters",
@@ -1514,7 +1592,7 @@
       "USD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "How high can Nasdaq go? Why 28,500 and 29,910 are on my radar",
@@ -1551,7 +1629,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "China calls for stronger military ties as Saudi defence minister visits Beijing - Reuters",
@@ -1596,7 +1674,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "South African rand inches up in thin holiday trade - Reuters",
@@ -1616,7 +1694,7 @@
     "published": "2026-12-24T06:12",
     "tags": [],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
@@ -1628,7 +1706,7 @@
       "BTCUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
@@ -1640,7 +1718,7 @@
       "SOLUSD"
     ],
     "kind": "crypto",
-    "collected_at": "2026-12-26T12:44:45+00:00"
+    "collected_at": "2026-12-26T12:59:07+00:00"
   },
   {
     "headline": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
@@ -4108,80 +4186,5 @@
     "published": "2026-12-23 04:38:00",
     "tags": [],
     "collected_at": "2026-12-23T16:38:47+00:00"
-  },
-  {
-    "headline": "Seven new SIF NFOs closing this December: What investors should know",
-    "snippet": "For all seven schemes, holdings of more than 12 months are long-term. In the four equity-oriented funds, long-term gains above Rs. 1.25 lakh are taxed at 12.5% and short-term gains at 20%",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-23 04:37:58",
-    "tags": [],
-    "collected_at": "2026-12-23T16:38:47+00:00"
-  },
-  {
-    "headline": "Google blames editorial lapse after deleting blog on AI-driven decline in website visits",
-    "snippet": "New Delhi: Days after deleting a Google Cloud blog post that acknowledged declining click-throughs to source websites amid the rise of AI-powered search, Google has attributed the incident to an editorial lapse. The company clarified that the blog was intended for Google Cloud customers with specific AI crawling requirements but had been framed too broadly and did not reflect official Google Search guidance. Google apologised for the editorial lapse and said the post had been removed to avoid confusion. However, the company did not explicitly dispute the blog’s observation that fewer users were clicking through to original source websites. Published on December 15, 2026, the blog, titled Is your website AI-crawler ready? How to optimize content so bots can read it, discussed how AI-powered answer engines were changing the way users discover and consume information online. It acknowledged that fewer people were visiting original source websites as AI-powered platforms increasingly provided answers directly to users. The blog also outlined how website operators could optimise their content to make it accessible to AI crawlers. The acknowledgement was significant given the concerns raised by digital publishers over declining search referrals as AI-generated answers increasingly appear within search experiences. Google subsequently took down the blog. Its latest clarification centres on the intended audience and framing of the post rather than the accuracy of its observation about declining click-throughs. For digital publishers that rely on search referrals to attract readers and generate advertising revenue, the distinction between content being discovered by AI systems and users actually visiting source websites remains critical. While Google has distanced its official Search guidance from the deleted Cloud blog, its clarification leaves the original observation about fewer users clicking through to source websites unaddressed.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-23 04:37:58",
-    "tags": [
-      "US500",
-      "US30"
-    ],
-    "collected_at": "2026-12-23T16:38:47+00:00"
-  },
-  {
-    "headline": "Clint Eastwood last movie: What was the final film of Hollywood's iconic actor-director who died at age 96?",
-    "snippet": "Clint Eastwood died at his Carmel ranch on December 22, aged 96, a spokesperson said. His career spanned more than eight decades, moving from television and acting to directing and producing films. Actor and former California governor Arnold Schwarzenegger was among the first to pay tribute to Eastwood after the announcement of his death.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-23 04:37:57",
-    "tags": [],
-    "collected_at": "2026-12-23T16:38:47+00:00"
-  },
-  {
-    "headline": "Cold supermoon to illuminate Pakistan tonight as final full moon of 2026 approaches",
-    "snippet": "Pakistan can watch December’s supermoon from Wednesday evening, with the exact full phase at 6:28am PKT on Thursday, December 24.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-23 04:37:54",
-    "tags": [],
-    "collected_at": "2026-12-23T16:38:47+00:00"
-  },
-  {
-    "headline": "Iran vows 'decisive and harsh response' after attack in Iraq",
-    "snippet": "TEHERAN: Iran vowed late Tuesday a ‘decisive and harsh response’ to an attack that killed three Iranians and a pro-Iran commander in Iraq.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-23 04:37:52",
-    "tags": [],
-    "collected_at": "2026-12-23T16:38:47+00:00"
-  },
-  {
-    "headline": "'This will be life-changing': Over 600 Utah educators earn inaugural merit awards",
-    "snippet": "Christmas came a bit early for over 600 Utah educators who on Monday were named inaugural recipients of the Utah Teacher Merit Award, established through SB173 in 2024.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-23 01:28:00",
-    "tags": [],
-    "collected_at": "2026-12-23T13:28:36+00:00"
-  },
-  {
-    "headline": "Simone Biles Travels to NYC for One Day to Buy This Six-Figure “Dream” Item",
-    "snippet": "",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-23 01:28:00",
-    "tags": [],
-    "collected_at": "2026-12-23T13:28:36+00:00"
-  },
-  {
-    "headline": "DA: Human remains found in search for missing Massachusetts girl",
-    "snippet": "Human remains believed to be 3-year-old Isla Walsh were found during an extensive search, Essex County District Attorney Paul Tucker said.",
-    "url": "",
-    "source": "global",
-    "published": "2026-12-23 01:28:00",
-    "tags": [],
-    "collected_at": "2026-12-23T13:28:36+00:00"
   }
 ]
