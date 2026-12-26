@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-25T19:26:17+00:00",
+    "updated": "2026-12-26T02:53:54+00:00",
     "note": "COT positioning tilt (secondary bias input)"
   },
   "instruments": {
@@ -65,48 +65,6 @@
         "report_date": "2026-12-21",
         "long": 52295.0,
         "short": 31807.0
-      }
-    },
-    "EUR": {
-      "sym": "EUR",
-      "market": "EURO FX/JAPANESE YEN XRATE",
-      "latest_week": "2026-12-21",
-      "tilt": {
-        "tilt": -1,
-        "net": -125342.0,
-        "delta": -3162.0,
-        "noncomm_long": 180505.0,
-        "noncomm_short": 305847.0,
-        "change_long": -1749.0,
-        "change_short": 1412.0,
-        "week": "2026-12-21",
-        "note": "non-commercial net exposure shrank"
-      },
-      "positions": {
-        "report_date": "2026-12-21",
-        "long": 180505.0,
-        "short": 305847.0
-      }
-    },
-    "JPY": {
-      "sym": "JPY",
-      "market": "EURO FX/JAPANESE YEN XRATE",
-      "latest_week": "2026-12-21",
-      "tilt": {
-        "tilt": 1,
-        "net": 18608.0,
-        "delta": 14088.0,
-        "noncomm_long": 166533.0,
-        "noncomm_short": 147925.0,
-        "change_long": 8199.0,
-        "change_short": -5890.0,
-        "week": "2026-12-21",
-        "note": "non-commercial net exposure expanded"
-      },
-      "positions": {
-        "report_date": "2026-12-21",
-        "long": 166533.0,
-        "short": 147925.0
       }
     },
     "BRENT": {
@@ -338,6 +296,48 @@
         "report_date": "2026-12-21",
         "long": 88662.0,
         "short": 119000.0
+      }
+    },
+    "JPY": {
+      "sym": "JPY",
+      "market": "JAPANESE YEN",
+      "latest_week": "2026-12-21",
+      "tilt": {
+        "tilt": 1,
+        "net": 18608.0,
+        "delta": 14088.0,
+        "noncomm_long": 166533.0,
+        "noncomm_short": 147925.0,
+        "change_long": 8199.0,
+        "change_short": -5890.0,
+        "week": "2026-12-21",
+        "note": "non-commercial net exposure expanded"
+      },
+      "positions": {
+        "report_date": "2026-12-21",
+        "long": 166533.0,
+        "short": 147925.0
+      }
+    },
+    "EUR": {
+      "sym": "EUR",
+      "market": "EURO FX",
+      "latest_week": "2026-12-21",
+      "tilt": {
+        "tilt": 1,
+        "net": -83079.0,
+        "delta": 39101.0,
+        "noncomm_long": 219442.0,
+        "noncomm_short": 302521.0,
+        "change_long": 401.0,
+        "change_short": 3186.0,
+        "week": "2026-12-21",
+        "note": "non-commercial net exposure expanded"
+      },
+      "positions": {
+        "report_date": "2026-12-21",
+        "long": 219442.0,
+        "short": 302521.0
       }
     },
     "CNY": {
