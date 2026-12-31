@@ -2574,7 +2574,7 @@
     "country": "USD",
     "date_utc": "2026-12-12T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "181000.0",
+    "actual": "180000.0",
     "previous": "195000.0",
     "source_series": "ICSA",
     "period": "2026-12-12"
@@ -2584,9 +2584,19 @@
     "country": "USD",
     "date_utc": "2026-12-19T00:00:00+00:00",
     "impact": "Medium",
-    "actual": "181000.0",
-    "previous": "181000.0",
+    "actual": "182000.0",
+    "previous": "180000.0",
     "source_series": "ICSA",
     "period": "2026-12-19"
+  },
+  {
+    "title": "Initial Jobless Claims",
+    "country": "USD",
+    "date_utc": "2026-12-26T00:00:00+00:00",
+    "impact": "Medium",
+    "actual": "188000.0",
+    "previous": "182000.0",
+    "source_series": "ICSA",
+    "period": "2026-12-26"
   }
 ]
