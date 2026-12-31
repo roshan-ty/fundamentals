@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-30T20:19:19+00:00",
+    "updated": "2026-12-31T03:27:34+00:00",
     "total": 82,
     "scored": 82
   },
@@ -787,29 +787,21 @@
     {
       "symbol": "XAUUSD",
       "class": "metals",
-      "verdict": "Bearish",
-      "base_verdict": "Bearish",
+      "verdict": "Very Bearish",
+      "base_verdict": "Very Bearish",
       "quote_verdict": null,
       "drivers": []
     },
     {
       "symbol": "XAGUSD",
       "class": "metals",
-      "verdict": "Very Bearish",
-      "base_verdict": "Very Bearish",
+      "verdict": "Bearish",
+      "base_verdict": "Bearish",
       "quote_verdict": null,
       "drivers": []
     },
     {
       "symbol": "XPTUSD",
-      "class": "metals",
-      "verdict": "Very Bearish",
-      "base_verdict": "Very Bearish",
-      "quote_verdict": null,
-      "drivers": []
-    },
-    {
-      "symbol": "XPDUSD",
       "class": "metals",
       "verdict": "Bearish",
       "base_verdict": "Bearish",
@@ -817,10 +809,18 @@
       "drivers": []
     },
     {
+      "symbol": "XPDUSD",
+      "class": "metals",
+      "verdict": "Very Bearish",
+      "base_verdict": "Very Bearish",
+      "quote_verdict": null,
+      "drivers": []
+    },
+    {
       "symbol": "OIL",
       "class": "energy",
-      "verdict": "Neutral",
-      "base_verdict": "Neutral",
+      "verdict": "Very Bearish",
+      "base_verdict": "Very Bearish",
       "quote_verdict": null,
       "drivers": []
     },
@@ -835,8 +835,8 @@
     {
       "symbol": "COPPER",
       "class": "energy",
-      "verdict": "Very Bearish",
-      "base_verdict": "Very Bearish",
+      "verdict": "Neutral",
+      "base_verdict": "Neutral",
       "quote_verdict": null,
       "drivers": []
     },

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-30T20:19:19+00:00"
+    "updated": "2026-12-31T03:27:34+00:00"
   },
   "setups": [
     {
@@ -58,8 +58,8 @@
       "rationale": "Very Bearish — CAD: Bearish · JPY: Bullish"
     },
     {
-      "symbol": "XAGUSD",
-      "name": "XAGUSD",
+      "symbol": "XAUUSD",
+      "name": "XAUUSD",
       "verdict": "Very Bearish",
       "direction": "Sell",
       "confidence": 0.4,
@@ -67,8 +67,8 @@
       "rationale": "Very Bearish"
     },
     {
-      "symbol": "XPTUSD",
-      "name": "XPTUSD",
+      "symbol": "XPDUSD",
+      "name": "XPDUSD",
       "verdict": "Very Bearish",
       "direction": "Sell",
       "confidence": 0.4,
@@ -76,8 +76,8 @@
       "rationale": "Very Bearish"
     },
     {
-      "symbol": "COPPER",
-      "name": "COPPER",
+      "symbol": "OIL",
+      "name": "OIL",
       "verdict": "Very Bearish",
       "direction": "Sell",
       "confidence": 0.4,

@@ -1,40 +1,20 @@
 {
   "meta": {
-    "updated": "2026-12-30T20:19:19+00:00",
+    "updated": "2026-12-31T03:27:34+00:00",
     "method": "verdict v3"
   },
   "instruments": {
     "XAUUSD": {
-      "verdict": "Bearish",
-      "halo": "signal -1",
+      "verdict": "Very Bearish",
+      "halo": "signal -3",
       "notes": [
-        "institutional flow leans supportive",
+        "institutional flow leans adverse",
         "real-yield rising (headwind)",
         "2Y yield rising (headwind)"
       ],
-      "cot_tilt": 1.0
+      "cot_tilt": -1.0
     },
     "XAGUSD": {
-      "verdict": "Very Bearish",
-      "halo": "signal -3",
-      "notes": [
-        "institutional flow leans adverse",
-        "real-yield rising (headwind)",
-        "2Y yield rising (headwind)"
-      ],
-      "cot_tilt": -1.0
-    },
-    "XPTUSD": {
-      "verdict": "Very Bearish",
-      "halo": "signal -3",
-      "notes": [
-        "institutional flow leans adverse",
-        "real-yield rising (headwind)",
-        "2Y yield rising (headwind)"
-      ],
-      "cot_tilt": -1.0
-    },
-    "XPDUSD": {
       "verdict": "Bearish",
       "halo": "signal -1",
       "notes": [
@@ -44,14 +24,34 @@
       ],
       "cot_tilt": 1.0
     },
-    "OIL": {
-      "verdict": "Neutral",
-      "halo": "signal +0",
+    "XPTUSD": {
+      "verdict": "Bearish",
+      "halo": "signal -1",
       "notes": [
-        "2Y yield rising (headwind)",
-        "institutional flow leans supportive"
+        "institutional flow leans supportive",
+        "real-yield rising (headwind)",
+        "2Y yield rising (headwind)"
       ],
       "cot_tilt": 1.0
+    },
+    "XPDUSD": {
+      "verdict": "Very Bearish",
+      "halo": "signal -3",
+      "notes": [
+        "institutional flow leans adverse",
+        "real-yield rising (headwind)",
+        "2Y yield rising (headwind)"
+      ],
+      "cot_tilt": -1.0
+    },
+    "OIL": {
+      "verdict": "Very Bearish",
+      "halo": "signal -2",
+      "notes": [
+        "2Y yield rising (headwind)",
+        "institutional flow leans adverse"
+      ],
+      "cot_tilt": -1.0
     },
     "BRENT": {
       "verdict": "Neutral",
@@ -63,13 +63,13 @@
       "cot_tilt": 1.0
     },
     "COPPER": {
-      "verdict": "Very Bearish",
-      "halo": "signal -2",
+      "verdict": "Neutral",
+      "halo": "signal +0",
       "notes": [
         "2Y yield rising (headwind)",
-        "institutional flow leans adverse"
+        "institutional flow leans supportive"
       ],
-      "cot_tilt": -1.0
+      "cot_tilt": 1.0
     },
     "US500": {
       "verdict": "Bearish",
