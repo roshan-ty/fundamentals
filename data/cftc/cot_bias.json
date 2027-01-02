@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2027-01-01T20:55:43+00:00",
+    "updated": "2027-01-02T03:11:53+00:00",
     "note": "COT positioning tilt (secondary bias input)"
   },
   "instruments": {
@@ -44,69 +44,6 @@
         "report_date": "2026-12-28",
         "long": 60810.0,
         "short": 160612.0
-      }
-    },
-    "BRL": {
-      "sym": "BRL",
-      "market": "BRAZILIAN REAL",
-      "latest_week": "2026-12-28",
-      "tilt": {
-        "tilt": -1,
-        "net": 16671.0,
-        "delta": -3817.0,
-        "noncomm_long": 55568.0,
-        "noncomm_short": 38897.0,
-        "change_long": 2893.0,
-        "change_short": 6710.0,
-        "week": "2026-12-28",
-        "note": "non-commercial net exposure shrank"
-      },
-      "positions": {
-        "report_date": "2026-12-28",
-        "long": 55568.0,
-        "short": 38897.0
-      }
-    },
-    "EUR": {
-      "sym": "EUR",
-      "market": "EURO FX/BRITISH POUND XRATE",
-      "latest_week": "2026-12-28",
-      "tilt": {
-        "tilt": -1,
-        "net": -128605.0,
-        "delta": -45526.0,
-        "noncomm_long": 185513.0,
-        "noncomm_short": 314118.0,
-        "change_long": 5009.0,
-        "change_short": 8272.0,
-        "week": "2026-12-28",
-        "note": "non-commercial net exposure shrank"
-      },
-      "positions": {
-        "report_date": "2026-12-28",
-        "long": 185513.0,
-        "short": 314118.0
-      }
-    },
-    "GBP": {
-      "sym": "GBP",
-      "market": "EURO FX/BRITISH POUND XRATE",
-      "latest_week": "2026-12-28",
-      "tilt": {
-        "tilt": 1,
-        "net": -18493.0,
-        "delta": 11845.0,
-        "noncomm_long": 88784.0,
-        "noncomm_short": 107277.0,
-        "change_long": 122.0,
-        "change_short": -11723.0,
-        "week": "2026-12-28",
-        "note": "non-commercial net exposure expanded"
-      },
-      "positions": {
-        "report_date": "2026-12-28",
-        "long": 88784.0,
-        "short": 107277.0
       }
     },
     "BRENT": {
@@ -319,6 +256,27 @@
         "short": 82286.0
       }
     },
+    "GBP": {
+      "sym": "GBP",
+      "market": "BRITISH POUND",
+      "latest_week": "2026-12-28",
+      "tilt": {
+        "tilt": 1,
+        "net": -18493.0,
+        "delta": 11845.0,
+        "noncomm_long": 88784.0,
+        "noncomm_short": 107277.0,
+        "change_long": 122.0,
+        "change_short": -11723.0,
+        "week": "2026-12-28",
+        "note": "non-commercial net exposure expanded"
+      },
+      "positions": {
+        "report_date": "2026-12-28",
+        "long": 88784.0,
+        "short": 107277.0
+      }
+    },
     "JPY": {
       "sym": "JPY",
       "market": "JAPANESE YEN",
@@ -338,6 +296,48 @@
         "report_date": "2026-12-28",
         "long": 159028.0,
         "short": 157919.0
+      }
+    },
+    "EUR": {
+      "sym": "EUR",
+      "market": "EURO FX/JAPANESE YEN XRATE",
+      "latest_week": "2026-12-28",
+      "tilt": {
+        "tilt": -1,
+        "net": -128605.0,
+        "delta": -45526.0,
+        "noncomm_long": 185513.0,
+        "noncomm_short": 314118.0,
+        "change_long": 5009.0,
+        "change_short": 8272.0,
+        "week": "2026-12-28",
+        "note": "non-commercial net exposure shrank"
+      },
+      "positions": {
+        "report_date": "2026-12-28",
+        "long": 185513.0,
+        "short": 314118.0
+      }
+    },
+    "BRL": {
+      "sym": "BRL",
+      "market": "BRAZILIAN REAL",
+      "latest_week": "2026-12-28",
+      "tilt": {
+        "tilt": -1,
+        "net": 16671.0,
+        "delta": -3817.0,
+        "noncomm_long": 55147.0,
+        "noncomm_short": 38476.0,
+        "change_long": 2852.0,
+        "change_short": 6669.0,
+        "week": "2026-12-28",
+        "note": "non-commercial net exposure shrank"
+      },
+      "positions": {
+        "report_date": "2026-12-28",
+        "long": 55147.0,
+        "short": 38476.0
       }
     },
     "CNY": {
